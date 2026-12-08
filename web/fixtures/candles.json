@@ -1,0 +1,770 @@
+[
+  {
+    "slot": 0,
+    "wickTop": "26.28%",
+    "wickHeight": "8.36%",
+    "bodyTop": "29.09%",
+    "bodyHeight": "max(1px, 4.68%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 1,
+    "wickTop": "30.91%",
+    "wickHeight": "3.85%",
+    "bodyTop": "32.52%",
+    "bodyHeight": "max(1px, 1.24%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 2,
+    "wickTop": "29.42%",
+    "wickHeight": "5.18%",
+    "bodyTop": "31.07%",
+    "bodyHeight": "max(1px, 1.46%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 3,
+    "wickTop": "28.37%",
+    "wickHeight": "3.83%",
+    "bodyTop": "29.11%",
+    "bodyHeight": "max(1px, 1.96%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 4,
+    "wickTop": "27.94%",
+    "wickHeight": "3.25%",
+    "bodyTop": "28.11%",
+    "bodyHeight": "max(1px, 1%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 5,
+    "wickTop": "22.79%",
+    "wickHeight": "5.69%",
+    "bodyTop": "25.28%",
+    "bodyHeight": "max(1px, 2.83%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 6,
+    "wickTop": "20.29%",
+    "wickHeight": "6.96%",
+    "bodyTop": "22.42%",
+    "bodyHeight": "max(1px, 2.85%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 7,
+    "wickTop": "16.82%",
+    "wickHeight": "6.75%",
+    "bodyTop": "19.64%",
+    "bodyHeight": "max(1px, 2.78%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 8,
+    "wickTop": "16.44%",
+    "wickHeight": "3.68%",
+    "bodyTop": "17.47%",
+    "bodyHeight": "max(1px, 2.17%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 9,
+    "wickTop": "16.55%",
+    "wickHeight": "5.06%",
+    "bodyTop": "17.47%",
+    "bodyHeight": "max(1px, 1.22%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 10,
+    "wickTop": "14.67%",
+    "wickHeight": "4.2%",
+    "bodyTop": "17.41%",
+    "bodyHeight": "max(1px, 1.28%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 11,
+    "wickTop": "15.82%",
+    "wickHeight": "3.02%",
+    "bodyTop": "17.41%",
+    "bodyHeight": "max(1px, 0.12%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 12,
+    "wickTop": "14.58%",
+    "wickHeight": "4.09%",
+    "bodyTop": "14.75%",
+    "bodyHeight": "max(1px, 2.78%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 13,
+    "wickTop": "11.1%",
+    "wickHeight": "5.27%",
+    "bodyTop": "14%",
+    "bodyHeight": "max(1px, 0.75%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 14,
+    "wickTop": "13.11%",
+    "wickHeight": "3.45%",
+    "bodyTop": "14%",
+    "bodyHeight": "max(1px, 1.42%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 15,
+    "wickTop": "13.76%",
+    "wickHeight": "5.61%",
+    "bodyTop": "15.42%",
+    "bodyHeight": "max(1px, 2.03%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 16,
+    "wickTop": "13.25%",
+    "wickHeight": "6.89%",
+    "bodyTop": "14.69%",
+    "bodyHeight": "max(1px, 2.76%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 17,
+    "wickTop": "12.57%",
+    "wickHeight": "3.7%",
+    "bodyTop": "14.19%",
+    "bodyHeight": "max(1px, 0.5%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 18,
+    "wickTop": "9.89%",
+    "wickHeight": "6.53%",
+    "bodyTop": "11.14%",
+    "bodyHeight": "max(1px, 3.05%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 19,
+    "wickTop": "9.93%",
+    "wickHeight": "2.25%",
+    "bodyTop": "11.04%",
+    "bodyHeight": "max(1px, 0.1%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 20,
+    "wickTop": "6.41%",
+    "wickHeight": "4.98%",
+    "bodyTop": "9.19%",
+    "bodyHeight": "max(1px, 1.85%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 21,
+    "wickTop": "7.9%",
+    "wickHeight": "5.98%",
+    "bodyTop": "9.19%",
+    "bodyHeight": "max(1px, 4.2%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 22,
+    "wickTop": "9.16%",
+    "wickHeight": "6.22%",
+    "bodyTop": "9.86%",
+    "bodyHeight": "max(1px, 3.53%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 23,
+    "wickTop": "7.98%",
+    "wickHeight": "3.31%",
+    "bodyTop": "9.86%",
+    "bodyHeight": "max(1px, 1%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 24,
+    "wickTop": "5.42%",
+    "wickHeight": "8.23%",
+    "bodyTop": "8.25%",
+    "bodyHeight": "max(1px, 2.61%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 25,
+    "wickTop": "5.79%",
+    "wickHeight": "2.49%",
+    "bodyTop": "6.67%",
+    "bodyHeight": "max(1px, 1.58%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 26,
+    "wickTop": "6.67%",
+    "wickHeight": "6.19%",
+    "bodyTop": "6.67%",
+    "bodyHeight": "max(1px, 4.24%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 27,
+    "wickTop": "7.96%",
+    "wickHeight": "5.12%",
+    "bodyTop": "9.51%",
+    "bodyHeight": "max(1px, 1.4%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 28,
+    "wickTop": "6.17%",
+    "wickHeight": "4.53%",
+    "bodyTop": "6.91%",
+    "bodyHeight": "max(1px, 2.59%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 29,
+    "wickTop": "5.36%",
+    "wickHeight": "5.44%",
+    "bodyTop": "6.91%",
+    "bodyHeight": "max(1px, 3.88%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 30,
+    "wickTop": "7.35%",
+    "wickHeight": "3.51%",
+    "bodyTop": "10.27%",
+    "bodyHeight": "max(1px, 0.52%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 31,
+    "wickTop": "7.2%",
+    "wickHeight": "13.78%",
+    "bodyTop": "10.27%",
+    "bodyHeight": "max(1px, 8.96%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 32,
+    "wickTop": "18.54%",
+    "wickHeight": "9.49%",
+    "bodyTop": "19.23%",
+    "bodyHeight": "max(1px, 8.16%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 33,
+    "wickTop": "25.03%",
+    "wickHeight": "14.23%",
+    "bodyTop": "27.39%",
+    "bodyHeight": "max(1px, 9.78%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 34,
+    "wickTop": "37.06%",
+    "wickHeight": "6.44%",
+    "bodyTop": "37.16%",
+    "bodyHeight": "max(1px, 6.02%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 35,
+    "wickTop": "41.14%",
+    "wickHeight": "13.49%",
+    "bodyTop": "43.18%",
+    "bodyHeight": "max(1px, 8.85%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 36,
+    "wickTop": "49.52%",
+    "wickHeight": "8.23%",
+    "bodyTop": "52.03%",
+    "bodyHeight": "max(1px, 2.85%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 37,
+    "wickTop": "53.67%",
+    "wickHeight": "5.67%",
+    "bodyTop": "54.88%",
+    "bodyHeight": "max(1px, 3.75%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 38,
+    "wickTop": "57.49%",
+    "wickHeight": "4.63%",
+    "bodyTop": "58.63%",
+    "bodyHeight": "max(1px, 2.82%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 39,
+    "wickTop": "59.85%",
+    "wickHeight": "5.36%",
+    "bodyTop": "61.45%",
+    "bodyHeight": "max(1px, 2.77%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 40,
+    "wickTop": "63.26%",
+    "wickHeight": "6.9%",
+    "bodyTop": "64.21%",
+    "bodyHeight": "max(1px, 3.9%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 41,
+    "wickTop": "67.24%",
+    "wickHeight": "11.5%",
+    "bodyTop": "68.11%",
+    "bodyHeight": "max(1px, 7.9%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 42,
+    "wickTop": "73.6%",
+    "wickHeight": "9.49%",
+    "bodyTop": "76.01%",
+    "bodyHeight": "max(1px, 4.56%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 43,
+    "wickTop": "80.2%",
+    "wickHeight": "6.14%",
+    "bodyTop": "80.57%",
+    "bodyHeight": "max(1px, 4.42%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 44,
+    "wickTop": "82.43%",
+    "wickHeight": "7.33%",
+    "bodyTop": "84.99%",
+    "bodyHeight": "max(1px, 3.47%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 45,
+    "wickTop": "88.01%",
+    "wickHeight": "3.15%",
+    "bodyTop": "88.46%",
+    "bodyHeight": "max(1px, 0.92%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 46,
+    "wickTop": "88.02%",
+    "wickHeight": "3.49%",
+    "bodyTop": "89.38%",
+    "bodyHeight": "max(1px, 0.1%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 47,
+    "wickTop": "88.15%",
+    "wickHeight": "2.13%",
+    "bodyTop": "88.22%",
+    "bodyHeight": "max(1px, 1.26%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 48,
+    "wickTop": "86.27%",
+    "wickHeight": "5.4%",
+    "bodyTop": "88.22%",
+    "bodyHeight": "max(1px, 2.68%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 49,
+    "wickTop": "89.14%",
+    "wickHeight": "1.96%",
+    "bodyTop": "90.29%",
+    "bodyHeight": "max(1px, 0.6%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 50,
+    "wickTop": "86.05%",
+    "wickHeight": "6.68%",
+    "bodyTop": "88.51%",
+    "bodyHeight": "max(1px, 1.77%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 51,
+    "wickTop": "85.69%",
+    "wickHeight": "4.88%",
+    "bodyTop": "85.76%",
+    "bodyHeight": "max(1px, 2.76%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 52,
+    "wickTop": "82.24%",
+    "wickHeight": "3.62%",
+    "bodyTop": "84.68%",
+    "bodyHeight": "max(1px, 1.08%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 53,
+    "wickTop": "84.39%",
+    "wickHeight": "4.11%",
+    "bodyTop": "84.68%",
+    "bodyHeight": "max(1px, 3.58%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 54,
+    "wickTop": "85.5%",
+    "wickHeight": "3.28%",
+    "bodyTop": "88.05%",
+    "bodyHeight": "max(1px, 0.22%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 55,
+    "wickTop": "86.23%",
+    "wickHeight": "5.15%",
+    "bodyTop": "88.05%",
+    "bodyHeight": "max(1px, 2.68%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 56,
+    "wickTop": "86.59%",
+    "wickHeight": "5.94%",
+    "bodyTop": "87.73%",
+    "bodyHeight": "max(1px, 3%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 57,
+    "wickTop": "86.61%",
+    "wickHeight": "2.57%",
+    "bodyTop": "87.73%",
+    "bodyHeight": "max(1px, 1.28%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 58,
+    "wickTop": "84.71%",
+    "wickHeight": "4.71%",
+    "bodyTop": "87.35%",
+    "bodyHeight": "max(1px, 1.67%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 59,
+    "wickTop": "87.02%",
+    "wickHeight": "1.37%",
+    "bodyTop": "87.35%",
+    "bodyHeight": "max(1px, 0.48%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 60,
+    "wickTop": "87.61%",
+    "wickHeight": "3.85%",
+    "bodyTop": "87.82%",
+    "bodyHeight": "max(1px, 2.91%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 61,
+    "wickTop": "89.45%",
+    "wickHeight": "4.09%",
+    "bodyTop": "90.73%",
+    "bodyHeight": "max(1px, 0.14%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 62,
+    "wickTop": "90.03%",
+    "wickHeight": "2.01%",
+    "bodyTop": "90.87%",
+    "bodyHeight": "max(1px, 1.15%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 63,
+    "wickTop": "91.78%",
+    "wickHeight": "2.02%",
+    "bodyTop": "92.02%",
+    "bodyHeight": "max(1px, 1.15%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 64,
+    "wickTop": "89.69%",
+    "wickHeight": "4.65%",
+    "bodyTop": "91.74%",
+    "bodyHeight": "max(1px, 1.44%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 65,
+    "wickTop": "86.82%",
+    "wickHeight": "6.69%",
+    "bodyTop": "88.97%",
+    "bodyHeight": "max(1px, 2.76%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 66,
+    "wickTop": "87.88%",
+    "wickHeight": "4.06%",
+    "bodyTop": "88.97%",
+    "bodyHeight": "max(1px, 1.63%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 67,
+    "wickTop": "88.67%",
+    "wickHeight": "3.77%",
+    "bodyTop": "90.6%",
+    "bodyHeight": "max(1px, 0.05%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 68,
+    "wickTop": "87.18%",
+    "wickHeight": "5.74%",
+    "bodyTop": "89.55%",
+    "bodyHeight": "max(1px, 1.1%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 69,
+    "wickTop": "88.25%",
+    "wickHeight": "4.86%",
+    "bodyTop": "89.55%",
+    "bodyHeight": "max(1px, 0.98%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 70,
+    "wickTop": "90.32%",
+    "wickHeight": "2.68%",
+    "bodyTop": "90.54%",
+    "bodyHeight": "max(1px, 1.55%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 71,
+    "wickTop": "87.95%",
+    "wickHeight": "6.69%",
+    "bodyTop": "89.94%",
+    "bodyHeight": "max(1px, 2.15%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 72,
+    "wickTop": "89.3%",
+    "wickHeight": "4.2%",
+    "bodyTop": "89.94%",
+    "bodyHeight": "max(1px, 1.43%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 73,
+    "wickTop": "85.57%",
+    "wickHeight": "7.5%",
+    "bodyTop": "87.73%",
+    "bodyHeight": "max(1px, 3.64%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 74,
+    "wickTop": "85.6%",
+    "wickHeight": "4.48%",
+    "bodyTop": "86.79%",
+    "bodyHeight": "max(1px, 0.93%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 75,
+    "wickTop": "82.69%",
+    "wickHeight": "5.97%",
+    "bodyTop": "83.42%",
+    "bodyHeight": "max(1px, 3.37%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 76,
+    "wickTop": "82.91%",
+    "wickHeight": "2.2%",
+    "bodyTop": "83.42%",
+    "bodyHeight": "max(1px, 0.08%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 77,
+    "wickTop": "77.67%",
+    "wickHeight": "6.76%",
+    "bodyTop": "79.93%",
+    "bodyHeight": "max(1px, 3.58%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 78,
+    "wickTop": "76.16%",
+    "wickHeight": "4.61%",
+    "bodyTop": "76.48%",
+    "bodyHeight": "max(1px, 3.45%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 79,
+    "wickTop": "76.11%",
+    "wickHeight": "4.44%",
+    "bodyTop": "76.48%",
+    "bodyHeight": "max(1px, 2.99%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 80,
+    "wickTop": "74.88%",
+    "wickHeight": "5.06%",
+    "bodyTop": "77.36%",
+    "bodyHeight": "max(1px, 2.1%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 81,
+    "wickTop": "71.43%",
+    "wickHeight": "6.42%",
+    "bodyTop": "73.38%",
+    "bodyHeight": "max(1px, 3.98%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 82,
+    "wickTop": "71.7%",
+    "wickHeight": "3.94%",
+    "bodyTop": "71.74%",
+    "bodyHeight": "max(1px, 1.64%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 83,
+    "wickTop": "68.81%",
+    "wickHeight": "3.86%",
+    "bodyTop": "69.17%",
+    "bodyHeight": "max(1px, 2.57%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 84,
+    "wickTop": "63.51%",
+    "wickHeight": "7.32%",
+    "bodyTop": "65.06%",
+    "bodyHeight": "max(1px, 4.11%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 85,
+    "wickTop": "60.73%",
+    "wickHeight": "6.02%",
+    "bodyTop": "62.82%",
+    "bodyHeight": "max(1px, 2.24%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 86,
+    "wickTop": "61.07%",
+    "wickHeight": "5.12%",
+    "bodyTop": "62.82%",
+    "bodyHeight": "max(1px, 2.74%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 87,
+    "wickTop": "64.93%",
+    "wickHeight": "3.56%",
+    "bodyTop": "65.56%",
+    "bodyHeight": "max(1px, 1.17%)",
+    "color": "var(--loss)"
+  },
+  {
+    "slot": 88,
+    "wickTop": "62.99%",
+    "wickHeight": "6.3%",
+    "bodyTop": "63.67%",
+    "bodyHeight": "max(1px, 3.06%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 89,
+    "wickTop": "60.35%",
+    "wickHeight": "5.57%",
+    "bodyTop": "61.51%",
+    "bodyHeight": "max(1px, 2.16%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 90,
+    "wickTop": "58.18%",
+    "wickHeight": "5.96%",
+    "bodyTop": "58.48%",
+    "bodyHeight": "max(1px, 3.03%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 91,
+    "wickTop": "54.06%",
+    "wickHeight": "6.91%",
+    "bodyTop": "55.29%",
+    "bodyHeight": "max(1px, 3.19%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 92,
+    "wickTop": "50.17%",
+    "wickHeight": "7.6%",
+    "bodyTop": "52.81%",
+    "bodyHeight": "max(1px, 2.48%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 93,
+    "wickTop": "49.93%",
+    "wickHeight": "3.25%",
+    "bodyTop": "50.38%",
+    "bodyHeight": "max(1px, 2.43%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 94,
+    "wickTop": "45.94%",
+    "wickHeight": "4.67%",
+    "bodyTop": "46.1%",
+    "bodyHeight": "max(1px, 4.28%)",
+    "color": "var(--profit)"
+  },
+  {
+    "slot": 95,
+    "wickTop": "39.31%",
+    "wickHeight": "9.61%",
+    "bodyTop": "41.9%",
+    "bodyHeight": "max(1px, 4.2%)",
+    "color": "var(--profit)"
+  }
+]

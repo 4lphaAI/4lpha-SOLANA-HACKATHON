@@ -1,0 +1,171 @@
+/* Demo Mode bar and entry points: design-system tokens only (warning tint, hairline, sans 12px). */
+/* The bar is fixed at the top and takes its own room: DemoModeBar sets --demo-bar-h (its measured height) and the class
+   demo-bar-on on <html>, and the rules below move the sticky header, the fixed Trade screen and the chat rail below
+   it. Layer: above the header (40) and its menus (50), below modal scrims (60) and drawers (100). */
+:root {
+  --demo-bar-h: 0px;
+}
+html.demo-bar-on body {
+  padding-top: var(--demo-bar-h);
+}
+/* Pages that scroll the document: the sticky header sticks under the bar. */
+html.demo-bar-on .fl-header {
+  top: var(--demo-bar-h);
+}
+html.demo-bar-on .sol-chatrail {
+  top: calc(var(--header-height) + var(--demo-bar-h));
+  height: calc(100vh - var(--header-height) - 37px - var(--demo-bar-h));
+}
+/* Screens that fill the window and scroll inside (Trade, Sigma chat): the whole screen moves down and gets shorter by
+   the bar, and its header stays at the top of it. */
+html.demo-bar-on .sol-trade-root {
+  top: var(--demo-bar-h);
+}
+html.demo-bar-on .sw-page {
+  height: calc(100dvh / var(--sw-zoom, 1) - var(--demo-bar-h));
+  max-height: calc(100dvh / var(--sw-zoom, 1) - var(--demo-bar-h));
+}
+html.demo-bar-on .sol-trade-root .fl-header,
+html.demo-bar-on .sw-page .fl-header {
+  top: 0;
+}
+/* Minimum heights that fill the window: the bar's room comes off them, so a short page does not scroll. */
+html.demo-bar-on .wallpaper-shell {
+  min-height: calc(100dvh / var(--app-zoom, 1) - var(--demo-bar-h));
+}
+html.demo-bar-on .run-view {
+  min-height: calc(100dvh - var(--demo-bar-h));
+}
+html.demo-bar-on [style*="min-height: 100vh"] {
+  min-height: calc(100vh / var(--app-zoom, 1) - var(--demo-bar-h)) !important;
+}
+/* Small windows: the Trade screen becomes a normal scrolling page, so its header sticks under the bar again. */
+@media (max-width: 960px), (max-height: 620px) {
+  html.demo-bar-on .sol-trade-root {
+    min-height: calc(100vh - var(--demo-bar-h));
+  }
+  html.demo-bar-on .sol-trade-root .fl-header {
+    top: var(--demo-bar-h);
+  }
+}
+.demo-mode-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 55;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--space-2, 8px);
+  padding: 6px var(--space-4, 16px);
+  /* Content scrolls under the fixed bar: the header background under the warning tint keeps the text readable. */
+  background-color: var(--bg-header, rgb(14 16 20 / 0.86));
+  background-image: linear-gradient(var(--warn-tint, rgb(245 185 65 / 0.14)), var(--warn-tint, rgb(245 185 65 / 0.14)));
+  border-bottom: 1px solid var(--line-1, rgb(255 255 255 / 0.07));
+  backdrop-filter: blur(10px);
+  color: var(--ink-1, #e8eaed);
+  font: 500 12px/1.4 var(--font-sans);
+  text-align: center;
+}
+.demo-mode-bar__short {
+  display: none;
+}
+@media (max-width: 640px) {
+  .demo-mode-bar {
+    gap: 6px;
+    padding: 5px var(--space-3, 12px);
+  }
+  .demo-mode-bar__long {
+    display: none;
+  }
+  .demo-mode-bar__short {
+    display: inline;
+  }
+}
+.demo-mode-bar__dot {
+  flex: 0 0 auto;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--warn, #f5b941);
+}
+.demo-mode-bar__actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 4px;
+}
+.demo-mode-bar__btn {
+  height: 22px;
+  padding: 0 9px;
+  border: 1px solid var(--warn, #f5b941);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ink-1, #e8eaed);
+  font: 600 11px/1 var(--font-sans);
+  cursor: pointer;
+}
+.demo-mode-bar__btn--quiet {
+  border-color: var(--line-2, rgb(255 255 255 / 0.14));
+}
+.demo-mode-bar__btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.demo-try-header {
+  height: 34px;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+/* Beside a connected wallet on a narrow header there is no room: the wallet menu offers Try demo instead. */
+@media (max-width: 960px) {
+  .demo-try-header--wallet {
+    display: none;
+  }
+}
+.demo-try-modal {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.demo-try-modal__btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 52px;
+  padding: 8px 14px;
+  border: 1px dashed var(--warn, #f5b941);
+  border-radius: 10px;
+  background: var(--raised-2, rgb(255 255 255 / 0.04));
+  color: var(--ink-1, #e8eaed);
+  font: 600 14px/1.2 var(--font-sans);
+  cursor: pointer;
+  text-align: left;
+}
+.demo-try-modal__icon {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  background: var(--warn-tint, rgb(245 185 65 / 0.14));
+  color: var(--warn, #f5b941);
+  font: 700 14px/1 var(--font-sans);
+}
+.demo-try-modal__text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex: 1;
+}
+.demo-try-modal__sub {
+  font: 400 12px/1.3 var(--font-sans);
+  color: var(--ink-3, #8a9099);
+}
+.demo-try-modal__error {
+  font-size: 12px;
+  color: var(--loss, #f6465d);
+}

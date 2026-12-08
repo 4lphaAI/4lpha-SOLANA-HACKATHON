@@ -1,0 +1,7 @@
+{ "data": { "strategyId": "neutral-carry", "source": "backtest", "markets": [ {
+  "symbol": "SOL", "fundingSource": "hyperliquid", "from": "2023-05-12", "to": "2026-12-03",
+  "byYear": { "2023": "0.096", "2024": "0.276", "2025": "0.034", "2026": "0.013" },
+  "apr": "0.113", "maxDrawdown": "0.019", "timeInMarket": "0.689",
+  "equity": [ { "t": "2023-05-12", "v": "10000" } ],
+  "phoenix": { "from": "2025-11-18", "apr": "0.013" }
+} ] } }

@@ -1,0 +1,17 @@
+/* Demo notice: design-system tokens only (warning tint, hairline, sans 12px). */
+.demo-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2, 8px);
+  padding: 6px var(--space-4, 16px);
+  background: var(--warn-tint, rgb(245 185 65 / 0.12));
+  border-bottom: 1px solid var(--line-1, rgb(255 255 255 / 0.07));
+  color: var(--ink-2, #c9cdd1);
+  font: 500 12px/1.4 var(--font-sans);
+  text-align: center;
+}
+.demo-banner__icon {
+  flex: 0 0 auto;
+  color: var(--warn, #f5b941);
+}

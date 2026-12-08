@@ -1,0 +1,1 @@
+{ "data": { "ok": false, "errors": [ { "field": "amountMicro", "rule": "min", "message": "The minimum is 50 USDC.", "nearestValid": "50000000" } ] } }

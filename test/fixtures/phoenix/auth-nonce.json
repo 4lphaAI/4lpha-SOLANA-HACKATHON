@@ -1,0 +1,10 @@
+{
+  "note": "Public GET /v1/auth/nonce?wallet_pubkey=<gate burner owner>, captured 2026-12-04 to fix the message pattern (docs/specs/phoenix-owner-session.md section 3). The nonce expired 5 minutes after capture.",
+  "capturedAt": "2026-12-04T09:31:08.275Z",
+  "walletPubkey": "ApeZymhUYVFWQociq17Yhi9JxFSySV5dY56SUBSCrojm",
+  "response": {
+    "nonce_id": "nonce-dd370507-eb3e-48dc-a06a-3c598144ee23",
+    "message": "phoenix-wallet-login-v1\nwallet:ApeZymhUYVFWQociq17Yhi9JxFSySV5dY56SUBSCrojm\nnonce:nonce-dd370507-eb3e-48dc-a06a-3c598144ee23\nexpires_at:2026-12-04T09:35:56.423504011+00:00",
+    "expires_at": "2026-12-04T09:35:56.423504011+00:00"
+  }
+}

@@ -1,0 +1,40 @@
+.wrap {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-self: flex-start;
+  font: inherit;
+  color: var(--ink-3);
+}
+.wrap[data-small] { font-size: 11px; }
+.trigger {
+  appearance: none;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  white-space: nowrap;
+  cursor: help;
+}
+.trigger:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; border-radius: 2px; }
+.tip {
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 0;
+  width: max-content;
+  max-width: min(185px, 70vw);
+  box-sizing: border-box;
+  padding: 7px 10px;
+  border: 1px solid var(--line-2);
+  border-radius: 6px;
+  background: var(--void);
+  color: var(--ink-1);
+  box-shadow: 0 3px 10px rgb(0 0 0 / 22%);
+  font: 500 11px/1.4 var(--font-sans);
+  text-align: left;
+  white-space: normal;
+}
+.tip::after { content: ""; position: absolute; top: 100%; inset-inline: 0; height: 7px; }
+.wrap[data-align="middle"] .tip { left: 50%; transform: translateX(-50%); }
+.wrap[data-align="end"] .tip { left: auto; right: 0; }

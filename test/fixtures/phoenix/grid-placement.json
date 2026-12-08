@@ -1,0 +1,82 @@
+{
+  "source": "Synthetic offline RPC and indexer responses. Wire built with Rise 0.12.1 and signed by ephemeral test keys. No chain or network. Rows updated 2026-12-04 to the indexer shape recorded by gate G9 live (Phoenix-instruction ordinal, hex client ids, intended.priceInTicks).",
+  "owner": "DuVVuN8drddHhfXMgXnzATzhzHrMd4SJaPMD2N91yBcB",
+  "signature": "3Au3GsiG6MQG3FbbtecHby2DNbXEzixRvnNw72WPEuemsmWJk1qLcRAvPic2UKmokFA4G4VWeZuvGKfa6ivg93Yk",
+  "hash": "94f740d154fd4ab230d73e9fa5b6e28e07f669a0df4d80710a8e13282bb909e8",
+  "slot": 1000,
+  "transaction": {
+    "slot": 1000,
+    "transaction": [
+      "AmyRqVcOWG2DRpP/lzzi6IUuoyHSA0QrE6GR0GUaATd8yqu8zFLTPR5NPCnG9rjS/tR6vLC0tUKwX4dx7pjZ7AnRCYjiEJZkVrbiakF3oOZKqRVU+gztzUzOUnuz6g83cqS99DjYKVvGuTtpDvzz+dHDJwC+BcsJEOjX5dHrDN0JgAIBAwzJJte5tPt6DMC8i7xWT2hpSXmC7GSH1O5mB9D93xs7fovbr/beae7XJlcWM7vPrm2zkzn611K6cpU0RHZMDnWbGnU10dwJ7uj5To0+eKrnJFKs7dDQ7Jva5dA/0DMlSNEVyKqSPeNhD5lhLzv3uGRMNwyQ8bvtiQhmF/6lLlCOEx2vL1wz0mybVf+Y+Td63C/GEgKfySMNWSWo4aRaTkfKWUMwVMWyS6jqqCF/3/kDb7mcS8GRGalxqkgz7GBMIx/IgkaK+mgFQmpMbN0yUcXnMMgv83TppzMO+FRHvUalWPDEOSjoIa38jp5GFJoec1voPjH2H8hpD4XW7k4ivrRaDKeUTh3dDo9JeJ9MMDhDGBJ7y0C5Nka1bcMF+5Tv3goDBkZv5SEXMv/srbpyw5vnvIzlu8X3EmssQ5s6QAAAAM5w1vtWjkPr/JZKkBVsO+lWOwgXBnyraU68g+/ds36G6FcmwLK1vPr2Zot8G4Np+wHJmF/MFn8LQpm/HX0ewqXjMtr5L6vs6LY/96RABeX9/Zr6FYdWthxalfkEs7jQgQQJAAUCkF8BAAkACQMKAAAAAAAAAAoKCgsEAQgCBwMFBjZssCG6kuUBxQAArCYAAAAAAAABAAAAAAAAAAEAAAAAAAAAAAAAABAAAAAAAaAPAAAAAAAAAAAKCgoLBAEIAgcDBQY2bLAhupLlAcUAAXQnAAAAAAAAAQAAAAAAAAACAAAAAAAAAAAAAAAQAAAAAAGgDwAAAAAAAAAAAA==",
+      "base64"
+    ],
+    "meta": {
+      "err": null,
+      "logMessages": [],
+      "innerInstructions": []
+    }
+  },
+  "block": {
+    "signatures": [
+      "1111111111111111111111111111111111111111111111111111111111111111",
+      "3Au3GsiG6MQG3FbbtecHby2DNbXEzixRvnNw72WPEuemsmWJk1qLcRAvPic2UKmokFA4G4VWeZuvGKfa6ivg93Yk"
+    ]
+  },
+  "page": {
+    "data": [
+      {
+        "traderPdaIndex": 0,
+        "traderSubaccountIndex": 0,
+        "marketSymbol": "SOL",
+        "slot": 1000,
+        "slotIndex": 1,
+        "instructionIndex": 0,
+        "intended": {
+          "clientOrderId": "01000000000000000000000010000000",
+          "priceInTicks": 9900
+        },
+        "placedOrder": {
+          "clientOrderId": "01000000000000000000000010000000",
+          "orderSequenceNumber": 101,
+          "price": "99",
+          "side": "bid",
+          "baseQty": "0.01",
+          "lastValidSlot": 4000
+        }
+      },
+      {
+        "traderPdaIndex": 0,
+        "traderSubaccountIndex": 0,
+        "marketSymbol": "SOL",
+        "slot": 1000,
+        "slotIndex": 1,
+        "instructionIndex": 1,
+        "intended": {
+          "clientOrderId": "02000000000000000000000010000000",
+          "priceInTicks": 10100
+        },
+        "placedOrder": {
+          "clientOrderId": "02000000000000000000000010000000",
+          "orderSequenceNumber": 102,
+          "price": "101",
+          "side": "ask",
+          "baseQty": "0.01",
+          "lastValidSlot": 4000
+        }
+      }
+    ],
+    "prevCursor": "p",
+    "nextCursor": null,
+    "hasMore": false
+  },
+  "placed": [
+    {
+      "clientOrderId": "1267650600228229401496703205377",
+      "orderSeq": "18446744073709551514"
+    },
+    {
+      "clientOrderId": "1267650600228229401496703205378",
+      "orderSeq": "102"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+/* Smart Switch Manual form: the read-only switch rules under the investment, in the Trade ticket's tokens. */
+.grid-ticket .switch-caption { margin: 0; font-size: 11px; line-height: 1.4; }
+.grid-ticket .switch-rules { display: grid; gap: 4px; margin: 0; padding-left: 16px; color: var(--ink-2); font-size: 11px; line-height: 1.4; }
+.grid-ticket .switch-rules li::marker { color: var(--ink-3); }

@@ -1,0 +1,49 @@
+/* Quick guide: the trigger in the Ask AI / Manual tab row, the popup, and the explainer frame (after 4lpha Base). */
+.qg-trigger { margin-left: auto; display: inline-flex; align-items: center; gap: 6px; height: 26px; padding: 0 9px; border: 1px solid var(--line-2); border-radius: 999px; background: transparent; color: var(--ink-2); font: 500 12px/1 var(--font-sans); cursor: pointer; white-space: nowrap; transition: color .15s ease, border-color .15s ease, background .15s ease; }
+.qg-trigger:hover { color: var(--brand); border-color: var(--brand); background: var(--raised-3); }
+.qg-trigger:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.qg-trigger svg { flex: 0 0 auto; }
+.qg-trigger--btn { display: inline-flex; align-items: center; gap: 6px; }
+
+.qg-scrim { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 16px; background: rgb(0 0 0 / 0.66); animation: qg-fade 180ms ease-out; }
+.qg-dialog { width: min(760px, 100%); max-height: calc(100vh - 32px); overflow: auto; padding: 16px; border: 1px solid var(--line-2); border-radius: 14px; background: var(--raised-2); box-shadow: var(--shadow-modal); transform-origin: 50% 40%; animation: qg-pop 260ms cubic-bezier(.2, .9, .3, 1.15); }
+@keyframes qg-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes qg-pop { from { opacity: 0; transform: translateY(10px) scale(.94); } to { opacity: 1; transform: none; } }
+.qg-dialog__head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.qg-dialog__head h2 { margin: 4px 0 0; color: var(--ink-1); font: 600 17px/1.2 var(--font-sans); letter-spacing: -0.02em; }
+.qg-dialog__close { display: grid; place-items: center; width: 28px; height: 28px; padding: 0; border: none; border-radius: 6px; background: transparent; color: var(--ink-2); cursor: pointer; }
+.qg-dialog__close:hover { background: var(--raised-3); color: var(--ink-1); }
+.qg-dialog__note { margin: 10px 2px 0; color: var(--text-subtle); font-size: 12px; line-height: 1.45; }
+.qg-eyebrow { font: var(--type-mono-xs); color: var(--text-subtle); letter-spacing: .04em; }
+.qg-loading { height: 420px; border-radius: var(--radius-md); background: var(--surface-card); }
+
+.qg-shell { border: 1px solid var(--border-card); border-radius: var(--radius-md); background: var(--surface-card); overflow: hidden; }
+.qg-shell__head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 16px; border-bottom: 1px solid var(--line-1); }
+.qg-shell__title { font: var(--type-card-title); color: var(--ink-1); }
+.qg-shell__meta { display: flex; align-items: center; gap: 12px; font: var(--type-mono-xs); color: var(--text-subtle); }
+.qg-shell__play { font: var(--type-mono-xs); color: var(--text-muted); background: none; border: 1px solid var(--line-2); border-radius: 999px; padding: 3px 10px; cursor: pointer; }
+.qg-shell__play:hover { color: var(--ink-1); border-color: var(--line-3); }
+.qg-shell__visual { padding: 8px 12px 0; }
+.qg-shell__visual svg { display: block; width: 100%; height: auto; }
+.qg-shell__feed { display: flex; flex-wrap: wrap; align-content: flex-start; gap: 8px; min-height: 34px; padding: 4px 16px 0; }
+.qg-chip { display: inline-flex; align-items: baseline; gap: 8px; padding: 5px 10px; border: 1px solid transparent; border-radius: var(--radius-sm); font: var(--type-mono-xs); color: var(--ink-1); animation: qg-chip 260ms var(--ease-out); }
+.qg-chip span { color: var(--text-subtle); }
+@keyframes qg-chip { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.qg-shell__step { display: grid; gap: 6px; min-height: 104px; padding: 14px 16px 12px; }
+.qg-shell__steptitle { font: var(--type-card-title); color: var(--ink-1); }
+.qg-shell__step p { margin: 0; max-width: 70ch; font: var(--type-body-md); color: var(--text-muted); text-wrap: pretty; }
+.qg-shell__bar { display: grid; gap: 6px; padding: 0 16px 14px; }
+.qg-shell__bar button { height: 3px; padding: 0; border: none; border-radius: 999px; background: var(--line-2); cursor: pointer; transition: background .3s ease; }
+.qg-shell__bar button.on { background: var(--brand); }
+.qg-shell__foot { display: flex; flex-wrap: wrap; gap: 8px 20px; padding: 12px 16px; border-top: 1px solid var(--line-1); font: var(--type-mono-xs); color: var(--text-subtle); }
+.qg-shell__foot b { font-weight: 400; color: var(--ink-1); }
+.qg-shell__foot b.qg-profit { color: var(--profit); }
+.qg-big { font: var(--weight-semibold) 20px/1 var(--font-mono); fill: var(--ink-1); }
+
+@media (max-width: 640px) {
+  .qg-scrim { place-items: end stretch; padding: 0; }
+  .qg-dialog { width: 100%; max-height: 92vh; border-radius: 14px 14px 0 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .qg-scrim, .qg-dialog, .qg-chip { animation: none; }
+}

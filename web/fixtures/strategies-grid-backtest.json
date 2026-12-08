@@ -1,0 +1,8 @@
+{ "data": {
+  "strategyId": "grid",
+  "source": "backtest",
+  "status": "pending",
+  "stopRule": "2 steps outside the range",
+  "note": "The outcome distribution with the product's stop rule has not been run yet. No figures until it exists.",
+  "presets": []
+} }

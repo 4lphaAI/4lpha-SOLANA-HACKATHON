@@ -1,0 +1,28 @@
+# secrets: only .env.example is committed
+.env*
+!.env.example
+*.local*
+
+# dependencies and builds
+node_modules/
+dist/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# large or derived files
+docs/internal/research/backtest/data/
+design-system/*.zip
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# gate burner keys and run records (scripts/gates)
+.gates/
+scripts/gates/out/
+/web/.data/
+web/test/stress/REPORT.md

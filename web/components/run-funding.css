@@ -1,0 +1,14 @@
+/* The Funding tab: agent run page and the strategy screens. */
+.run-view-funding{min-width:0}
+.run-view-funding-sum{display:flex;flex-wrap:wrap;gap:clamp(16px,3vw,40px);margin:0;padding:4px 18px 10px}
+.run-view-funding-sum dd{margin:4px 0 0;font-size:14px;font-weight:650;font-variant-numeric:tabular-nums}
+.run-view-funding-sum dd[data-tone=up]{color:var(--profit)}
+.run-view-funding-sum dd[data-tone=down]{color:var(--loss)}
+.run-view-note{margin:0;padding:0 18px 12px;font-size:12px;color:var(--ink-2)}
+.run-view-funding .acct-more{margin:10px 18px}
+.run-view-funding-sum dt{color:var(--ink-2);font-size:12px}
+.owner-funding{flex:1;min-height:0;overflow:auto}
+.owner-funding-agent+.owner-funding-agent{border-top:1px solid var(--line-1)}
+.owner-funding-agent h4{margin:0;padding:12px 18px 6px;font-size:13px;font-weight:650;color:var(--ink-1)}
+.owner-funding-agent h4 small{margin-left:8px;color:var(--ink-2);font-weight:500;font-size:12px}
+.owner-funding-empty{padding:16px 18px;font-size:13px;color:var(--ink-2)}

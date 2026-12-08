@@ -1,0 +1,28 @@
+.pet {
+  display: inline-block;
+  flex-shrink: 0;
+  background-image: var(--pet-sheet);
+  background-repeat: no-repeat;
+  background-size: var(--pet-bg-size);
+  background-position: 0 var(--pet-y);
+  image-rendering: auto;
+}
+
+.animated {
+  animation: petFrames var(--pet-dur) steps(var(--pet-steps)) var(--pet-iter);
+}
+
+@keyframes petFrames {
+  from {
+    background-position: 0 var(--pet-y);
+  }
+  to {
+    background-position: var(--pet-strip) var(--pet-y);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animated {
+    animation: none;
+  }
+}

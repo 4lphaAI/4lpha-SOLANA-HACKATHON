@@ -1,0 +1,9 @@
+button.pnl-share-trigger { display:inline-grid; place-items:center; min-width:28px; min-height:28px; margin-inline-start:6px; padding:4px; color:var(--ink-2); background:transparent; border:1px solid var(--line-2); border-radius:5px; vertical-align:middle; cursor:pointer }
+button.pnl-share-trigger:hover { color:var(--ink-1); background:var(--raised-2) }
+.pnl-share-dialog { box-sizing:border-box; width:min(740px,calc(100% - 24px)); max-height:90dvh; overflow:auto; padding:0; border:1px solid var(--line-2); border-radius:12px; background:var(--void); color:var(--ink-1); margin:auto }
+.pnl-share-dialog::backdrop { background:rgb(0 0 0 / 74%) }
+.pnl-share-content { display:grid; gap:14px; padding:16px }
+.pnl-share-content header,.pnl-share-actions { display:flex; align-items:center; justify-content:space-between; gap:12px }
+.pnl-share-image,.pnl-share-placeholder { display:block; width:100%; aspect-ratio:1672/941; border-radius:6px }
+.pnl-share-placeholder { display:grid; place-content:center; gap:8px; background:var(--raised-2) }
+.pnl-share-actions { justify-content:flex-end; flex-wrap:wrap }

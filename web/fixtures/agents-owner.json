@@ -1,0 +1,10 @@
+{ "data": {
+  "agentId": "ag_sample0001", "owner": "7xKX...gAsU", "account": { "portfolioIndex": 0, "subaccountIndex": 0 }, "agentKey": "4dfE...9pQ2", "state": "running", "heldReason": null,
+  "strategyId": "neutral-carry", "market": "SOL", "preset": "standard", "params": { "bufferBps": 2000 },
+  "startedAt": "2026-12-05T03:00:00Z",
+  "depositedMicro": "100000000", "equityMicro": "100420000", "fundingEarnedMicro": "520000", "feesPaidMicro": "100000",
+  "bufferMicro": "20000000", "marginHealth": "ok",
+  "positions": [ { "symbol": "SOL", "side": "short", "size": "1.19", "entryPrice": "71.40", "markPrice": "71.06", "unrealizedPnlMicro": "404600" } ],
+  "collateral": [ { "symbol": "SOL", "amount": "1.19" } ],
+  "asOf": "2026-12-05T09:00:00Z"
+} }

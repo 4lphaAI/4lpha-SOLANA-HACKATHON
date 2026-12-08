@@ -1,0 +1,6414 @@
+{
+ "recordedAt": "2026-12-03T09:40:25.574Z",
+ "apiOrigin": "https://perp-api.phoenix.trade",
+ "records": [
+  {
+   "method": "GET",
+   "path": "/v1/view/exchange/markets",
+   "query": {},
+   "status": 200,
+   "body": [
+    {
+     "symbol": "HYPE",
+     "assetId": 4,
+     "marketStatus": "active",
+     "metadata": {
+      "earningsDates": [],
+      "earningsDatesV2": [],
+      "name": "Hyperliquid",
+      "description": "HYPE is the native token of the Hyperliquid blockchain. It is used for staking, governance, and gas on HyperEVM.",
+      "classifications": [
+       "featured"
+      ],
+      "assetClass": "crypto",
+      "logoUri": "https://phoenixcdn.trade/logos/HYPE/0ba96f4a860cc1ae0486a06c9a426be2ebe84bab967d473157fd3b5a24e28bc1.svg",
+      "coinGeckoId": "hyperliquid",
+      "coinMarketCapId": 32196,
+      "tokensXyzAssetId": null,
+      "displayColor": "#50D2C1",
+      "circulatingSupply": 222445714.07414135
+     },
+     "marketPubkey": "CEx9Mgz5cAmWwy6D5H2xGrhmwKeC5L7KtYhFhVGtiBaZ",
+     "splinePubkey": "8QFRzJQHcUbVmedQv6TN35ppawVGSPn2k6sFFE8qVzGx",
+     "tickSize": 10,
+     "baseLotsDecimals": 2,
+     "takerFee": 0.00035,
+     "makerFee": 0.00005,
+     "leverageTiers": [
+      {
+       "maxLeverage": 10,
+       "maxSizeBaseLots": 4455534,
+       "limitOrderRiskFactor": 100,
+       "limitOrderRiskFactorBps": 10000
+      },
+      {
+       "maxLeverage": 1,
+       "maxSizeBaseLots": 4455535,
+       "limitOrderRiskFactor": 100,
+       "limitOrderRiskFactorBps": 10000
+      },
+      {
+       "maxLeverage": 1,
+       "maxSizeBaseLots": 4455536,
+       "limitOrderRiskFactor": 100,
+       "limitOrderRiskFactorBps": 10000
+      },
+      {
+       "maxLeverage": 1,
+       "maxSizeBaseLots": 4455537,
+       "limitOrderRiskFactor": 100,
+       "limitOrderRiskFactorBps": 10000
+      }
+     ],
+     "riskFactors": {
+      "maintenance": 50,
+      "maintenanceBps": 5000,
+      "backstop": 20,
+      "backstopBps": 2000,
+      "highRisk": 10,
+      "highRiskBps": 1000,
+      "upnl": 100,
+      "upnlBps": 10000,
+      "upnlForWithdrawals": 1,
+      "upnlForWithdrawalsBps": 100,
+      "cancelOrder": 75,
+      "cancelOrderBps": 7500
+     },
+     "fundingIntervalSeconds": 3600,
+     "fundingPeriodSeconds": 28800,
+     "maxFundingRatePerInterval": 1466,
+     "maxFundingRatePerIntervalPercentage": 0.24436591545539407,
+     "openInterestCapBaseLots": "4455534",
+     "maxLiquidationSizeBaseLots": "200000",
+     "isolatedOnly": false,
+     "statsSnapshot": {
+      "slot": 476924052,
+      "slotIndex": 982,
+      "openInterestBaseLots": "449271",
+      "fundingStartIntervalTimestamp": "1796288400",
+      "cumulativeFundingRate": "42934"
+     }
+    },
+    {
+     "symbol": "SOL",
+     "assetId": 0,
+     "marketStatus": "active",
+     "metadata": {
+      "earningsDates": [],
+      "earningsDatesV2": [],
+      "name": "Solana",
+      "description": "Solana is a blockchain for smart contracts and decentralized applications with a focus on scalability.",
+      "classifications": [
+       "solana",
+       "l1",
+       "featured"
+      ],
+      "assetClass": "crypto",
+      "logoUri": "https://phoenixcdn.trade/logos/SOL/b82944495839f0a92b535eaa8923ea68283b875e8c444840b9eff4fac8819c01.svg",
+      "coinGeckoId": "solana",
+      "coinMarketCapId": 5426,
+      "tokensXyzAssetId": null,
+      "displayColor": "#9945FF",
+      "circulatingSupply": 587296838.8226068
+     },
+     "marketPubkey": "71Si24E4uc3oCaPbPZTozC1ptSNNqygjjebxSmErSsC2",
+     "splinePubkey": "EVhkquLbfm5rDRXtZu9FoyDSXX5mYq2EYU6yD8zfKEqM",
+     "tickSize": 100,
+     "baseLotsDecimals": 2,
+     "takerFee": 0.00035,
+     "makerFee": 0.00005,
+     "leverageTiers": [
+      {
+       "maxLeverage": 25,
+       "maxSizeBaseLots": 32164684,
+       "limitOrderRiskFactor": 100,
+       "limitOrderRiskFactorBps": 10000
+      },
+      {
+       "maxLeverage": 1,
+       "maxSizeBaseLots": 32164685,
+       "limitOrderRiskFactor": 100,
+       "limitOrderRiskFactorBps": 10000
+      },
+      {
+       "maxLeverage": 1,
+       "maxSizeBaseLots": 32164686,
+       "limitOrderRiskFactor": 100,
+       "limitOrderRiskFactorBps": 10000
+      },
+      {
+       "maxLeverage": 1,
+       "maxSizeBaseLots": 32164687,
+       "limitOrderRiskFactor": 100,
+       "limitOrderRiskFactorBps": 10000
+      }
+     ],
+     "riskFactors": {
+      "maintenance": 50,
+      "maintenanceBps": 5000,
+      "backstop": 20,
+      "backstopBps": 2000,
+      "highRisk": 10,
+      "highRiskBps": 1000,
+      "upnl": 100,
+      "upnlBps": 10000,
+      "upnlForWithdrawals": 70,
+      "upnlForWithdrawalsBps": 7000,
+      "cancelOrder": 75,
+      "cancelOrderBps": 7500
+     },
+     "fundingIntervalSeconds": 3600,
+     "fundingPeriodSeconds": 28800,
+     "maxFundingRatePerInterval": 1605,
+     "maxFundingRatePerIntervalPercentage": 0.24650591307018893,
+     "openInterestCapBaseLots": "32164684",
+     "maxLiquidationSizeBaseLots": "500000",
+     "isolatedOnly": false,
+     "statsSnapshot": {
+      "slot": 476924052,
+      "slotIndex": 982,
+      "openInterestBaseLots": "2469322",
+      "fundingStartIntervalTimestamp": "1796288400",
+      "cumulativeFundingRate": "51489"
+     }
+    },
+    {
+     "symbol": "ETH",
+     "assetId": 2,
+     "marketStatus": "active",
+     "metadata": {
+      "earningsDates": [],
+      "earningsDatesV2": [],
+      "name": "Ethereum",
+      "description": "Ethereum is an open-source blockchain for smart contracts and decentralized applications. It was founded in 2013 by Vitalik Buterin. Users built on top of the network using smart contracts, which led to the popularization of DeFi, NFTs, DAOs, and more.",
+      "classifications": [
+       "l1",
+       "featured"
+      ],
+      "assetClass": "crypto",
+      "logoUri": "https://phoenixcdn.trade/logos/ETH/b3e3b01e539aed5885ba95670767e8a88bb5c43f1db39c7cbeccec1aeb1899a7.svg",
+      "coinGeckoId": "ethereum",
+      "coinMarketCapId": 1027,
+      "tokensXyzAssetId": null,
+      "displayColor": "#627EEA",
+      "circulatingSupply": 122058930.79155314
+     },
+     "marketPubkey": "9u7aqptdRFbsnnoHtjK13E5JkeM14EW5fAKTRPidVF88",
+     "splinePubkey": "DN7uE4FBSs9Uy6V3GNvAbTdUMufY1hBkdy3JV1UfYdg",
+     "tickSize": 100,
+     "baseLotsDecimals": 3,
+     "takerFee": 0.00035,
+     "makerFee": 0.00005,
+     "leverageTiers": [
+      {
+       "maxLeverage": 25,
+       "maxSizeBaseLots": 24146424,
+       "limitOrderRiskFactor": 100,
+       "limitOrderRiskFactorBps": 10000
+      },
+      {
+       "maxLeverage": 1,
+       "maxSizeBaseLots": 24146425,
+       "limitOrderRiskFactor": 100,
+       "limitOrderRiskFactorBps": 10000
+      },
+      {
+       "maxLeverage": 1,
+       "maxSizeBaseLots": 24146426,
+       "limitOrderRiskFactor": 100,
+       "limitOrderRiskFactorBps": 10000
+      },
+      {
+       "maxLeverage": 1,
+       "maxSizeBaseLots": 24146427,
+       "limitOrderRiskFactor": 100,
+       "limitOrderRiskFactorBps": 10000
+      }
+     ],
+     "riskFactors": {
+      "maintenance": 50,
+      "maintenanceBps": 5000,
+      "backstop": 20,
+      "backstopBps": 2000,
+      "highRisk": 10,
+      "highRiskBps": 1000,
+      "upnl": 100,
+      "upnlBps": 10000,
+      "upnlForWithdrawals": 70,
+      "upnlForWithdrawalsBps": 7000,
+      "cancelOrder": 70,
+      "cancelOrderBps": 7000
+     },
+     "fundingIntervalSeconds": 3600,
+     "fundingPeriodSeconds": 28800,
+     "maxFundingRatePerInterval": 3837,
+     "maxFundingRatePerIntervalPercentage": 0.2502608922515001,
+     "openInterestCapBaseLots": "24146424",
+     "maxLiquidationSizeBaseLots": "241464",
+     "isolatedOnly": false,
+     "statsSnapshot": {
+      "slot": 476924052,
+      "slotIndex": 982,
+      "openInterestBaseLots": "484509",
+      "fundingStartIntervalTimestamp": "1796288400",
+      "cumulativeFundingRate": "-21079"
+     }
+    },
+    {
+     "symbol": "JUP",
+     "assetId": 25,
+     "marketStatus": "active",
+     "metadata": {
+      "earningsDates": [],
+      "earningsDatesV2": [],
+      "name": "Jupiter",
+      "description": "Jupiter Exchange is an onchain spot aggregator on Solana.",
+      "classifications": [
+       "solana",
+       "defi"
+      ],
+      "assetClass": "crypto",
+      "logoUri": "https://phoenixcdn.trade/logos/JUP/83139e852e26e9d32c0c8d4c059697a55bc0ac35419187495c2e503602ee2112.svg",
+      "coinGeckoId": "jupiter-exchange-solana",
+      "coinMarketCapId": 29210,
+      "tokensXyzAssetId": null,
+      "displayColor": "#C7F284",
+      "circulatingSupply": 3319369204.37
+     },
+     "marketPubkey": "9vhQ2yo3b23vQ75iK7qQTRcVkqtpLjaWuphkZ2TQiYEE",
+     "splinePubkey": "FCLk7BZ4anY3dv3HeBqjnG2C9PhudP7MpBsvULBBWRjV",
+     "tickSize": 10,
+     "baseLotsDecimals": 0,
+     "takerFee": 0.00035,
+     "makerFee": 0.00005,
+     "leverageTiers": [
+      {
+       "maxLeverage": 10,
+       "maxSizeBaseLots": 6572030,
+       "limitOrderRiskFactor": 100,
+       "limitOrderRiskFactorBps": 10000
+      },
+      {
+       "maxLeverage": 1,
+       "maxSizeBaseLots": 6572031,
+       "limitOrderRiskFactor": 100,
+       "limitOrderRiskFactorBps": 10000
+      },
+      {
+       "maxLeverage": 1,
+       "maxSizeBaseLots": 6572032,
+       "limitOrderRiskFactor": 100,
+       "limitOrderRiskFactorBps": 10000
+      },
+      {
+       "maxLeverage": 1,
+       "maxSizeBaseLots": 6572033,
+       "limitOrderRiskFactor": 100,
+       "limitOrderRiskFactorBps": 10000
+      }
+     ],
+     "riskFactors": {
+      "maintenance": 50,
+      "maintenanceBps": 5000,
+      "backstop": 20,
+      "backstopBps": 2000,
+      "highRisk": 10,
+      "highRiskBps": 1000,
+      "upnl": 100,
+      "upnlBps": 10000,
+      "upnlForWithdrawals": 1,
+      "upnlForWithdrawalsBps": 100,
+      "cancelOrder": 75,
+      "cancelOrderBps": 7500
+     },
+     "fundingIntervalSeconds": 3600,
+     "fundingPeriodSeconds": 28800,
+     "maxFundingRatePerInterval": 512,
+     "maxFundingRatePerIntervalPercentage": 0.24092983859583078,
+     "openInterestCapBaseLots": "6572030",
+     "maxLiquidationSizeBaseLots": "207060",
+     "isolatedOnly": false,
+     "statsSnapshot": {
+      "slot": 476924052,
+      "slotIndex": 982,
+      "openInterestBaseLots": "493996",
+      "fundingStartIntervalTimestamp": "1796288400",
+      "cumulativeFundingRate": "-13687"
+     }
+    },
+    {
+     "symbol": "BTC",
+     "assetId": 1,
+     "marketStatus": "active",
+     "metadata": {
+      "earningsDates": [],
+      "earningsDatesV2": [],
+      "name": "Bitcoin",
+      "description": "Bitcoin is a decentralized digital currency that allows for peer-to-peer transactions without the need for a central authority or intermediary. It operates on a blockchain that launched in 2009 and was founded by the anonymous Satoshi Nakamoto. It was the first blockchain that gained popularity.",
+      "classifications": [
+       "l1",
+       "featured"
+      ],
+      "assetClass": "crypto",
+      "logoUri": "https://phoenixcdn.trade/logos/BTC/29e92755162f3146841609e71d09b81142196df38b3d7301c82d4cb51dd692dd.svg",
+      "coinGeckoId": "bitcoin",
+      "coinMarketCapId": 1,
+      "tokensXyzAssetId": null,
+      "displayColor": "#F7931A",
+      "circulatingSupply": 20086206
+     },
+     "marketPubkey": "AXFz1MuzMUBHi5UKJuK3FDCQ73o3rSzubGU2mPr4LLU7",
+     "splinePubkey": "Dh9NrYjzzdvcYgFSbrkATQ1rPkPjDovXWnFVhfWmD2ZF",
+     "tickSize": 100,
+     "baseLotsDecimals": 4,
+     "takerFee": 0.00035,
+     "makerFee": 0.00005,
+     "leverageTiers": [
+      {
+       "maxLeverage": 40,
+       "maxSizeBaseLots": 7350672,
+       "limitOrderRiskFactor": 100,
+       "limitOrderRiskFactorBps": 10000
+      },
+      {
+       "maxLeverage": 1,
+       "maxSizeBaseLots": 7350673,
+       "limitOrderRiskFactor": 100,
+       "limitOrderRiskFactorBps": 10000
+      },
+      {
+       "maxLeverage": 1,
+       "maxSizeBaseLots": 7350674,
+       "limitOrderRiskFactor": 100,
+       "limitOrderRiskFactorBps": 10000
+      },
+      {
+       "maxLeverage": 1,
+       "maxSizeBaseLots": 7350675,
+       "limitOrderRiskFactor": 100,
+       "limitOrderRiskFactorBps": 10000
+      }
+     ],
+     "riskFactors": {
+      "maintenance": 50,
+      "maintenanceBps": 5000,
+      "backstop": 20,
+      "backstopBps": 2000,
+      "highRisk": 10,
+      "highRiskBps": 1000,
+      "upnl": 100,
+      "upnlBps": 10000,
+      "upnlForWithdrawals": 70,
+      "upnlForWithdrawalsBps": 7000,
+      "cancelOrder": 70,
+      "cancelOrderBps": 7000
+     },
+     "fundingIntervalSeconds": 3600,
+     "fundingPeriodSeconds": 28800,
+     "maxFundingRatePerInterval": 13279,
+     "maxFundingRatePerIntervalPercentage": 0.24649625958307808,
+     "openInterestCapBaseLots": "7350672",
+     "maxLiquidationSizeBaseLots": "73507",
+     "isolatedOnly": false,
+     "statsSnapshot": {
+      "slot": 476924052,
+      "slotIndex": 982,
+      "openInterestBaseLots": "365596",
+      "fundingStartIntervalTimestamp": "1796288400",
+      "cumulativeFundingRate": "73950"
+     }
+    }
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/v1/markets/stats/latest",
+   "query": {},
+   "status": 200,
+   "body": {
+    "markets": [
+     {
+      "symbol": "BTC",
+      "timestamp_ms": "1796290826000",
+      "mark_price": 53871,
+      "oracle_price": 53911,
+      "prev_day_mark_price": 59766,
+      "open_interest": 36.5596,
+      "day_volume_usd": 10781360.32,
+      "day_volume_base": 187.6217,
+      "current_funding_rate": 0.00093678004451,
+      "eight_hour_funding_rate": 0.00749424035608,
+      "annualized_funding_rate": 8.2061931899,
+      "circulating_supply": 20086206,
+      "market_cap": 1082867451666
+     },
+     {
+      "symbol": "ETH",
+      "timestamp_ms": "1796290826000",
+      "mark_price": 1533.2,
+      "oracle_price": 1533.9,
+      "prev_day_mark_price": 1670.9,
+      "open_interest": 484.509,
+      "day_volume_usd": 1472812.94,
+      "day_volume_base": 893.086,
+      "current_funding_rate": 0.000996916398527,
+      "eight_hour_funding_rate": 0.00797533118822,
+      "annualized_funding_rate": 8.7329876511,
+      "circulating_supply": 122058930.79155314,
+      "market_cap": 187226193941.16336
+     },
+     {
+      "symbol": "HYPE",
+      "timestamp_ms": "1796290826000",
+      "mark_price": 59.992,
+      "oracle_price": 60.006,
+      "prev_day_mark_price": 66.434,
+      "open_interest": 4492.71,
+      "day_volume_usd": 1375369.91,
+      "day_volume_base": 21662.2,
+      "current_funding_rate": 0.00122122764517,
+      "eight_hour_funding_rate": 0.00976982116134,
+      "annualized_funding_rate": 10.6979541717,
+      "circulating_supply": 222445714.07414135,
+      "market_cap": 13348077518.732925
+     },
+     {
+      "symbol": "JUP",
+      "timestamp_ms": "1796290826000",
+      "mark_price": 0.21251,
+      "oracle_price": 0.2126,
+      "prev_day_mark_price": 0.23986,
+      "open_interest": 493996,
+      "day_volume_usd": 63412.65,
+      "day_volume_base": 280891,
+      "current_funding_rate": -0.0043690754422,
+      "eight_hour_funding_rate": -0.0349526035376,
+      "annualized_funding_rate": -38.2731008737,
+      "circulating_supply": 3319369204.37,
+      "market_cap": 705697892.849062
+     },
+     {
+      "symbol": "SOL",
+      "timestamp_ms": "1796290826000",
+      "mark_price": 65.11,
+      "oracle_price": 65.15,
+      "prev_day_mark_price": 72.46,
+      "open_interest": 24693.22,
+      "day_volume_usd": 4456800.39,
+      "day_volume_base": 64203.26,
+      "current_funding_rate": -0.000871388590249,
+      "eight_hour_funding_rate": -0.00697110872199,
+      "annualized_funding_rate": -7.63336405058,
+      "circulating_supply": 587296838.8226068,
+      "market_cap": 38262389049.29284
+     }
+    ]
+   }
+  },
+  {
+   "method": "GET",
+   "path": "/v1/collateral/assets",
+   "query": {},
+   "status": 200,
+   "body": {
+    "slot": "476924054",
+    "assets": [
+     {
+      "assetIndex": 4294967295,
+      "symbol": "USDC",
+      "decimals": 6,
+      "metadata": {
+       "logoUri": "https://phoenixcdn.trade/logos/USDC/8d920cfe1ed3f3ca888c09a7a65ee356cd3d76005bc764f599201e2f9af38b9a.svg",
+       "displayColor": "#0B53BF"
+      }
+     },
+     {
+      "assetIndex": 4294901760,
+      "symbol": "SOL",
+      "decimals": 9,
+      "spot": {
+       "isActive": true,
+       "perpAssetIndex": 0,
+       "perpMarketSymbol": "SOL",
+       "maxPerTraderBalance": "1000000000000",
+       "maxGlobalBalance": "50000000000000",
+       "currGlobalBalance": "7663624838457",
+       "minMarginDiscountBps": 2000,
+       "maxMarginDiscountBps": 2000,
+       "maxLiquidationDiscountBps": 150,
+       "minLiquidationSlippageBps": 20,
+       "maxLiquidationSize": "1000000000000"
+      }
+     },
+     {
+      "assetIndex": 4294836323,
+      "symbol": "cbBTC",
+      "decimals": 8,
+      "spot": {
+       "mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+       "isActive": true,
+       "perpAssetIndex": 1,
+       "perpMarketSymbol": "BTC",
+       "maxPerTraderBalance": "100000000",
+       "maxGlobalBalance": "2500000000",
+       "currGlobalBalance": "70813119",
+       "minMarginDiscountBps": 2000,
+       "maxMarginDiscountBps": 2000,
+       "maxLiquidationDiscountBps": 150,
+       "minLiquidationSlippageBps": 50,
+       "maxLiquidationSize": "100000000"
+      },
+      "metadata": {
+       "logoUri": "https://phoenixcdn.trade/logos/cbBTC/16e88e58cdc54b4770e8ce9f42fe3d1b2b164953b0479298985d6493f59319f6.svg",
+       "displayColor": "#F7931A"
+      }
+     },
+     {
+      "assetIndex": 4294852707,
+      "symbol": "wETH",
+      "decimals": 8,
+      "spot": {
+       "mint": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+       "isActive": true,
+       "perpAssetIndex": 2,
+       "perpMarketSymbol": "ETH",
+       "maxPerTraderBalance": "3500000000",
+       "maxGlobalBalance": "85000000000",
+       "currGlobalBalance": "9270660",
+       "minMarginDiscountBps": 2500,
+       "maxMarginDiscountBps": 2500,
+       "maxLiquidationDiscountBps": 150,
+       "minLiquidationSlippageBps": 50,
+       "maxLiquidationSize": "10000000000"
+      },
+      "metadata": {
+       "logoUri": "https://phoenixcdn.trade/logos/ETH/b3e3b01e539aed5885ba95670767e8a88bb5c43f1db39c7cbeccec1aeb1899a7.svg",
+       "displayColor": "#627EEA"
+      }
+     },
+     {
+      "assetIndex": 4294869091,
+      "symbol": "wHYPE",
+      "decimals": 9,
+      "spot": {
+       "mint": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
+       "isActive": true,
+       "perpAssetIndex": 4,
+       "perpMarketSymbol": "HYPE",
+       "maxPerTraderBalance": "1000000000000",
+       "maxGlobalBalance": "7500000000000",
+       "currGlobalBalance": "999285275",
+       "minMarginDiscountBps": 3500,
+       "maxMarginDiscountBps": 3500,
+       "maxLiquidationDiscountBps": 150,
+       "minLiquidationSlippageBps": 50,
+       "maxLiquidationSize": "3000000000000"
+      },
+      "metadata": {
+       "displaySymbol": "HYPE",
+       "logoUri": "https://phoenixcdn.trade/logos/HYPE/0ba96f4a860cc1ae0486a06c9a426be2ebe84bab967d473157fd3b5a24e28bc1.svg",
+       "displayColor": "#50D2C1"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "method": "GET",
+   "path": "/v1/funding/SOL/rates",
+   "query": {
+    "startTime": "1795599625574",
+    "endTime": "1796290825574",
+    "limit": "1000"
+   },
+   "status": 200,
+   "body": {
+    "marketId": 1,
+    "symbol": "SOL",
+    "rates": [
+     {
+      "timestamp": 1795600800,
+      "fundingRatePercentage": "-0.002956"
+     },
+     {
+      "timestamp": 1795604400,
+      "fundingRatePercentage": "-0.001475"
+     },
+     {
+      "timestamp": 1795608000,
+      "fundingRatePercentage": "-0.001185"
+     },
+     {
+      "timestamp": 1795611600,
+      "fundingRatePercentage": "-0.001769"
+     },
+     {
+      "timestamp": 1795615200,
+      "fundingRatePercentage": "-0.001197"
+     },
+     {
+      "timestamp": 1795618801,
+      "fundingRatePercentage": "0.000000"
+     },
+     {
+      "timestamp": 1795622400,
+      "fundingRatePercentage": "0.000000"
+     },
+     {
+      "timestamp": 1795626000,
+      "fundingRatePercentage": "0.000000"
+     },
+     {
+      "timestamp": 1795629600,
+      "fundingRatePercentage": "-0.000576"
+     },
+     {
+      "timestamp": 1795633200,
+      "fundingRatePercentage": "-0.000860"
+     },
+     {
+      "timestamp": 1795636800,
+      "fundingRatePercentage": "0.000000"
+     },
+     {
+      "timestamp": 1795640400,
+      "fundingRatePercentage": "0.000993"
+     },
+     {
+      "timestamp": 1795644000,
+      "fundingRatePercentage": "0.000425"
+     },
+     {
+      "timestamp": 1795647600,
+      "fundingRatePercentage": "0.000425"
+     },
+     {
+      "timestamp": 1795651200,
+      "fundingRatePercentage": "0.000568"
+     },
+     {
+      "timestamp": 1795654800,
+      "fundingRatePercentage": "-0.000282"
+     },
+     {
+      "timestamp": 1795658400,
+      "fundingRatePercentage": "0.001125"
+     },
+     {
+      "timestamp": 1795662000,
+      "fundingRatePercentage": "0.000281"
+     },
+     {
+      "timestamp": 1795665600,
+      "fundingRatePercentage": "-0.000282"
+     },
+     {
+      "timestamp": 1795669200,
+      "fundingRatePercentage": "-0.000422"
+     },
+     {
+      "timestamp": 1795672801,
+      "fundingRatePercentage": "-0.000282"
+     },
+     {
+      "timestamp": 1795676400,
+      "fundingRatePercentage": "0.000142"
+     },
+     {
+      "timestamp": 1795680000,
+      "fundingRatePercentage": "0.000141"
+     },
+     {
+      "timestamp": 1795683600,
+      "fundingRatePercentage": "0.001267"
+     },
+     {
+      "timestamp": 1795687202,
+      "fundingRatePercentage": "0.001266"
+     },
+     {
+      "timestamp": 1795690800,
+      "fundingRatePercentage": "0.001276"
+     },
+     {
+      "timestamp": 1795694400,
+      "fundingRatePercentage": "0.000282"
+     },
+     {
+      "timestamp": 1795698000,
+      "fundingRatePercentage": "0.000987"
+     },
+     {
+      "timestamp": 1795701600,
+      "fundingRatePercentage": "0.000562"
+     },
+     {
+      "timestamp": 1795705200,
+      "fundingRatePercentage": "0.001267"
+     },
+     {
+      "timestamp": 1795708802,
+      "fundingRatePercentage": "0.001267"
+     },
+     {
+      "timestamp": 1795712401,
+      "fundingRatePercentage": "0.001268"
+     },
+     {
+      "timestamp": 1795716000,
+      "fundingRatePercentage": "0.000704"
+     },
+     {
+      "timestamp": 1795719600,
+      "fundingRatePercentage": "0.000842"
+     },
+     {
+      "timestamp": 1795723200,
+      "fundingRatePercentage": "0.000140"
+     },
+     {
+      "timestamp": 1795726800,
+      "fundingRatePercentage": "0.000702"
+     },
+     {
+      "timestamp": 1795730400,
+      "fundingRatePercentage": "0.000559"
+     },
+     {
+      "timestamp": 1795734000,
+      "fundingRatePercentage": "0.000141"
+     },
+     {
+      "timestamp": 1795737601,
+      "fundingRatePercentage": "0.000282"
+     },
+     {
+      "timestamp": 1795741201,
+      "fundingRatePercentage": "0.000421"
+     },
+     {
+      "timestamp": 1795744804,
+      "fundingRatePercentage": "0.000280"
+     },
+     {
+      "timestamp": 1795748402,
+      "fundingRatePercentage": "0.001244"
+     },
+     {
+      "timestamp": 1795752001,
+      "fundingRatePercentage": "0.000688"
+     },
+     {
+      "timestamp": 1795755601,
+      "fundingRatePercentage": "0.000962"
+     },
+     {
+      "timestamp": 1795759203,
+      "fundingRatePercentage": "0.001369"
+     },
+     {
+      "timestamp": 1795762801,
+      "fundingRatePercentage": "0.000411"
+     },
+     {
+      "timestamp": 1795766402,
+      "fundingRatePercentage": "-0.000409"
+     },
+     {
+      "timestamp": 1795770001,
+      "fundingRatePercentage": "0.000818"
+     },
+     {
+      "timestamp": 1795773602,
+      "fundingRatePercentage": "0.000816"
+     },
+     {
+      "timestamp": 1795777202,
+      "fundingRatePercentage": "0.000682"
+     },
+     {
+      "timestamp": 1795780802,
+      "fundingRatePercentage": "0.000820"
+     },
+     {
+      "timestamp": 1795784402,
+      "fundingRatePercentage": "0.001230"
+     },
+     {
+      "timestamp": 1795788002,
+      "fundingRatePercentage": "0.001227"
+     },
+     {
+      "timestamp": 1795791602,
+      "fundingRatePercentage": "0.000282"
+     },
+     {
+      "timestamp": 1795795202,
+      "fundingRatePercentage": "-0.002219"
+     },
+     {
+      "timestamp": 1795798802,
+      "fundingRatePercentage": "-0.001389"
+     },
+     {
+      "timestamp": 1795802400,
+      "fundingRatePercentage": "0.000000"
+     },
+     {
+      "timestamp": 1795806000,
+      "fundingRatePercentage": "0.000139"
+     },
+     {
+      "timestamp": 1795809600,
+      "fundingRatePercentage": "0.001111"
+     },
+     {
+      "timestamp": 1795813200,
+      "fundingRatePercentage": "0.001251"
+     },
+     {
+      "timestamp": 1795816800,
+      "fundingRatePercentage": "0.000834"
+     },
+     {
+      "timestamp": 1795820401,
+      "fundingRatePercentage": "0.000839"
+     },
+     {
+      "timestamp": 1795824000,
+      "fundingRatePercentage": "0.000977"
+     },
+     {
+      "timestamp": 1795827600,
+      "fundingRatePercentage": "0.000977"
+     },
+     {
+      "timestamp": 1795831201,
+      "fundingRatePercentage": "0.001248"
+     },
+     {
+      "timestamp": 1795834801,
+      "fundingRatePercentage": "0.001116"
+     },
+     {
+      "timestamp": 1795838401,
+      "fundingRatePercentage": "0.000418"
+     },
+     {
+      "timestamp": 1795842000,
+      "fundingRatePercentage": "0.000978"
+     },
+     {
+      "timestamp": 1795845600,
+      "fundingRatePercentage": "0.000141"
+     },
+     {
+      "timestamp": 1795849200,
+      "fundingRatePercentage": "0.000280"
+     },
+     {
+      "timestamp": 1795852800,
+      "fundingRatePercentage": "0.000702"
+     },
+     {
+      "timestamp": 1795856400,
+      "fundingRatePercentage": "0.001127"
+     },
+     {
+      "timestamp": 1795860000,
+      "fundingRatePercentage": "0.001267"
+     },
+     {
+      "timestamp": 1795863600,
+      "fundingRatePercentage": "0.001273"
+     },
+     {
+      "timestamp": 1795867200,
+      "fundingRatePercentage": "0.001269"
+     },
+     {
+      "timestamp": 1795870800,
+      "fundingRatePercentage": "0.000988"
+     },
+     {
+      "timestamp": 1795874400,
+      "fundingRatePercentage": "0.001139"
+     },
+     {
+      "timestamp": 1795878000,
+      "fundingRatePercentage": "0.000000"
+     },
+     {
+      "timestamp": 1795881600,
+      "fundingRatePercentage": "-0.000142"
+     },
+     {
+      "timestamp": 1795885200,
+      "fundingRatePercentage": "0.000283"
+     },
+     {
+      "timestamp": 1795888800,
+      "fundingRatePercentage": "0.001281"
+     },
+     {
+      "timestamp": 1795892400,
+      "fundingRatePercentage": "0.000994"
+     },
+     {
+      "timestamp": 1795896000,
+      "fundingRatePercentage": "0.001276"
+     },
+     {
+      "timestamp": 1795899600,
+      "fundingRatePercentage": "0.001278"
+     },
+     {
+      "timestamp": 1795903200,
+      "fundingRatePercentage": "0.001280"
+     },
+     {
+      "timestamp": 1795906800,
+      "fundingRatePercentage": "0.001275"
+     },
+     {
+      "timestamp": 1795910400,
+      "fundingRatePercentage": "0.000709"
+     },
+     {
+      "timestamp": 1795914000,
+      "fundingRatePercentage": "-0.000142"
+     },
+     {
+      "timestamp": 1795917600,
+      "fundingRatePercentage": "-0.000568"
+     },
+     {
+      "timestamp": 1795921200,
+      "fundingRatePercentage": "0.000568"
+     },
+     {
+      "timestamp": 1795924800,
+      "fundingRatePercentage": "0.000000"
+     },
+     {
+      "timestamp": 1795928400,
+      "fundingRatePercentage": "-0.000569"
+     },
+     {
+      "timestamp": 1795932000,
+      "fundingRatePercentage": "0.001129"
+     },
+     {
+      "timestamp": 1795935600,
+      "fundingRatePercentage": "0.000141"
+     },
+     {
+      "timestamp": 1795939200,
+      "fundingRatePercentage": "0.000424"
+     },
+     {
+      "timestamp": 1795942800,
+      "fundingRatePercentage": "0.000000"
+     },
+     {
+      "timestamp": 1795946400,
+      "fundingRatePercentage": "-0.000431"
+     },
+     {
+      "timestamp": 1795950000,
+      "fundingRatePercentage": "-0.000288"
+     },
+     {
+      "timestamp": 1795953600,
+      "fundingRatePercentage": "0.000568"
+     },
+     {
+      "timestamp": 1795957200,
+      "fundingRatePercentage": "0.001275"
+     },
+     {
+      "timestamp": 1795960800,
+      "fundingRatePercentage": "0.000977"
+     },
+     {
+      "timestamp": 1795964400,
+      "fundingRatePercentage": "0.001252"
+     },
+     {
+      "timestamp": 1795968000,
+      "fundingRatePercentage": "0.001249"
+     },
+     {
+      "timestamp": 1795971600,
+      "fundingRatePercentage": "0.001247"
+     },
+     {
+      "timestamp": 1795975200,
+      "fundingRatePercentage": "0.001250"
+     },
+     {
+      "timestamp": 1795978800,
+      "fundingRatePercentage": "0.001241"
+     },
+     {
+      "timestamp": 1795982400,
+      "fundingRatePercentage": "0.000554"
+     },
+     {
+      "timestamp": 1795986000,
+      "fundingRatePercentage": "0.001251"
+     },
+     {
+      "timestamp": 1795989600,
+      "fundingRatePercentage": "0.000000"
+     },
+     {
+      "timestamp": 1795993200,
+      "fundingRatePercentage": "0.000851"
+     },
+     {
+      "timestamp": 1795996800,
+      "fundingRatePercentage": "0.000000"
+     },
+     {
+      "timestamp": 1796000400,
+      "fundingRatePercentage": "0.001260"
+     },
+     {
+      "timestamp": 1796004000,
+      "fundingRatePercentage": "0.000281"
+     },
+     {
+      "timestamp": 1796007600,
+      "fundingRatePercentage": "0.000418"
+     },
+     {
+      "timestamp": 1796011200,
+      "fundingRatePercentage": "0.001250"
+     },
+     {
+      "timestamp": 1796014800,
+      "fundingRatePercentage": "0.001251"
+     },
+     {
+      "timestamp": 1796018400,
+      "fundingRatePercentage": "0.001253"
+     },
+     {
+      "timestamp": 1796022000,
+      "fundingRatePercentage": "0.001249"
+     },
+     {
+      "timestamp": 1796025602,
+      "fundingRatePercentage": "0.001255"
+     },
+     {
+      "timestamp": 1796029201,
+      "fundingRatePercentage": "0.001257"
+     },
+     {
+      "timestamp": 1796032803,
+      "fundingRatePercentage": "0.001264"
+     },
+     {
+      "timestamp": 1796036401,
+      "fundingRatePercentage": "0.001255"
+     },
+     {
+      "timestamp": 1796040000,
+      "fundingRatePercentage": "0.000704"
+     },
+     {
+      "timestamp": 1796043600,
+      "fundingRatePercentage": "0.000140"
+     },
+     {
+      "timestamp": 1796047200,
+      "fundingRatePercentage": "0.000708"
+     },
+     {
+      "timestamp": 1796050800,
+      "fundingRatePercentage": "0.000848"
+     },
+     {
+      "timestamp": 1796054400,
+      "fundingRatePercentage": "0.001273"
+     },
+     {
+      "timestamp": 1796058001,
+      "fundingRatePercentage": "0.001270"
+     },
+     {
+      "timestamp": 1796061600,
+      "fundingRatePercentage": "0.001268"
+     },
+     {
+      "timestamp": 1796065200,
+      "fundingRatePercentage": "0.001278"
+     },
+     {
+      "timestamp": 1796068802,
+      "fundingRatePercentage": "0.001138"
+     },
+     {
+      "timestamp": 1796072400,
+      "fundingRatePercentage": "0.001273"
+     },
+     {
+      "timestamp": 1796076002,
+      "fundingRatePercentage": "0.001260"
+     },
+     {
+      "timestamp": 1796079602,
+      "fundingRatePercentage": "0.001251"
+     },
+     {
+      "timestamp": 1796083202,
+      "fundingRatePercentage": "0.001241"
+     },
+     {
+      "timestamp": 1796086802,
+      "fundingRatePercentage": "0.001246"
+     },
+     {
+      "timestamp": 1796090403,
+      "fundingRatePercentage": "0.001248"
+     },
+     {
+      "timestamp": 1796094003,
+      "fundingRatePercentage": "0.001222"
+     },
+     {
+      "timestamp": 1796097601,
+      "fundingRatePercentage": "0.001353"
+     },
+     {
+      "timestamp": 1796101203,
+      "fundingRatePercentage": "0.001225"
+     },
+     {
+      "timestamp": 1796104802,
+      "fundingRatePercentage": "0.001226"
+     },
+     {
+      "timestamp": 1796108402,
+      "fundingRatePercentage": "0.001232"
+     },
+     {
+      "timestamp": 1796112002,
+      "fundingRatePercentage": "0.001231"
+     },
+     {
+      "timestamp": 1796115600,
+      "fundingRatePercentage": "0.001364"
+     },
+     {
+      "timestamp": 1796119201,
+      "fundingRatePercentage": "0.001226"
+     },
+     {
+      "timestamp": 1796122800,
+      "fundingRatePercentage": "0.001221"
+     },
+     {
+      "timestamp": 1796126401,
+      "fundingRatePercentage": "0.001223"
+     },
+     {
+      "timestamp": 1796130001,
+      "fundingRatePercentage": "0.001218"
+     },
+     {
+      "timestamp": 1796133601,
+      "fundingRatePercentage": "0.001366"
+     },
+     {
+      "timestamp": 1796137201,
+      "fundingRatePercentage": "0.001223"
+     },
+     {
+      "timestamp": 1796140800,
+      "fundingRatePercentage": "0.001226"
+     },
+     {
+      "timestamp": 1796144401,
+      "fundingRatePercentage": "0.001229"
+     },
+     {
+      "timestamp": 1796148000,
+      "fundingRatePercentage": "0.001232"
+     },
+     {
+      "timestamp": 1796151600,
+      "fundingRatePercentage": "0.001221"
+     },
+     {
+      "timestamp": 1796155200,
+      "fundingRatePercentage": "0.001357"
+     },
+     {
+      "timestamp": 1796158800,
+      "fundingRatePercentage": "0.001222"
+     },
+     {
+      "timestamp": 1796162400,
+      "fundingRatePercentage": "0.001229"
+     },
+     {
+      "timestamp": 1796166001,
+      "fundingRatePercentage": "0.001242"
+     },
+     {
+      "timestamp": 1796169600,
+      "fundingRatePercentage": "0.001104"
+     },
+     {
+      "timestamp": 1796173200,
+      "fundingRatePercentage": "0.000276"
+     },
+     {
+      "timestamp": 1796176800,
+      "fundingRatePercentage": "0.000416"
+     },
+     {
+      "timestamp": 1796180400,
+      "fundingRatePercentage": "0.000277"
+     },
+     {
+      "timestamp": 1796184000,
+      "fundingRatePercentage": "0.000414"
+     },
+     {
+      "timestamp": 1796187600,
+      "fundingRatePercentage": "0.000137"
+     },
+     {
+      "timestamp": 1796191200,
+      "fundingRatePercentage": "0.000829"
+     },
+     {
+      "timestamp": 1796194800,
+      "fundingRatePercentage": "0.001243"
+     },
+     {
+      "timestamp": 1796198401,
+      "fundingRatePercentage": "0.001236"
+     },
+     {
+      "timestamp": 1796202000,
+      "fundingRatePercentage": "0.001234"
+     },
+     {
+      "timestamp": 1796205600,
+      "fundingRatePercentage": "0.001244"
+     },
+     {
+      "timestamp": 1796209200,
+      "fundingRatePercentage": "0.000830"
+     },
+     {
+      "timestamp": 1796212800,
+      "fundingRatePercentage": "0.001241"
+     },
+     {
+      "timestamp": 1796216400,
+      "fundingRatePercentage": "0.001381"
+     },
+     {
+      "timestamp": 1796220000,
+      "fundingRatePercentage": "0.001242"
+     },
+     {
+      "timestamp": 1796223600,
+      "fundingRatePercentage": "0.001246"
+     },
+     {
+      "timestamp": 1796227200,
+      "fundingRatePercentage": "0.001246"
+     },
+     {
+      "timestamp": 1796230800,
+      "fundingRatePercentage": "0.001242"
+     },
+     {
+      "timestamp": 1796234400,
+      "fundingRatePercentage": "0.001248"
+     },
+     {
+      "timestamp": 1796238000,
+      "fundingRatePercentage": "0.001250"
+     },
+     {
+      "timestamp": 1796241600,
+      "fundingRatePercentage": "0.001238"
+     },
+     {
+      "timestamp": 1796245200,
+      "fundingRatePercentage": "0.001242"
+     },
+     {
+      "timestamp": 1796248800,
+      "fundingRatePercentage": "-0.000279"
+     },
+     {
+      "timestamp": 1796252400,
+      "fundingRatePercentage": "-0.001402"
+     },
+     {
+      "timestamp": 1796256000,
+      "fundingRatePercentage": "-0.002979"
+     },
+     {
+      "timestamp": 1796259600,
+      "fundingRatePercentage": "-0.002397"
+     },
+     {
+      "timestamp": 1796263200,
+      "fundingRatePercentage": "0.000841"
+     },
+     {
+      "timestamp": 1796266800,
+      "fundingRatePercentage": "0.001268"
+     },
+     {
+      "timestamp": 1796270400,
+      "fundingRatePercentage": "0.001263"
+     },
+     {
+      "timestamp": 1796274000,
+      "fundingRatePercentage": "0.001275"
+     },
+     {
+      "timestamp": 1796277600,
+      "fundingRatePercentage": "-0.000590"
+     },
+     {
+      "timestamp": 1796281200,
+      "fundingRatePercentage": "0.000000"
+     },
+     {
+      "timestamp": 1796284800,
+      "fundingRatePercentage": "0.000448"
+     },
+     {
+      "timestamp": 1796288400,
+      "fundingRatePercentage": "-0.000747"
+     }
+    ]
+   }
+  },
+  {
+   "method": "GET",
+   "path": "/v1/funding/BTC/rates",
+   "query": {
+    "startTime": "1795599625574",
+    "endTime": "1796290825574",
+    "limit": "1000"
+   },
+   "status": 200,
+   "body": {
+    "marketId": 2,
+    "symbol": "BTC",
+    "rates": [
+     {
+      "timestamp": 1795600800,
+      "fundingRatePercentage": "0.001016"
+     },
+     {
+      "timestamp": 1795604400,
+      "fundingRatePercentage": "0.001257"
+     },
+     {
+      "timestamp": 1795608000,
+      "fundingRatePercentage": "0.001246"
+     },
+     {
+      "timestamp": 1795611600,
+      "fundingRatePercentage": "0.001158"
+     },
+     {
+      "timestamp": 1795615200,
+      "fundingRatePercentage": "0.001068"
+     },
+     {
+      "timestamp": 1795618801,
+      "fundingRatePercentage": "0.001254"
+     },
+     {
+      "timestamp": 1795622400,
+      "fundingRatePercentage": "0.001234"
+     },
+     {
+      "timestamp": 1795626000,
+      "fundingRatePercentage": "0.001263"
+     },
+     {
+      "timestamp": 1795629600,
+      "fundingRatePercentage": "0.001242"
+     },
+     {
+      "timestamp": 1795633200,
+      "fundingRatePercentage": "0.001255"
+     },
+     {
+      "timestamp": 1795636800,
+      "fundingRatePercentage": "0.001252"
+     },
+     {
+      "timestamp": 1795640400,
+      "fundingRatePercentage": "0.001245"
+     },
+     {
+      "timestamp": 1795644000,
+      "fundingRatePercentage": "0.001245"
+     },
+     {
+      "timestamp": 1795647600,
+      "fundingRatePercentage": "0.001264"
+     },
+     {
+      "timestamp": 1795651200,
+      "fundingRatePercentage": "0.001241"
+     },
+     {
+      "timestamp": 1795654800,
+      "fundingRatePercentage": "0.001256"
+     },
+     {
+      "timestamp": 1795658400,
+      "fundingRatePercentage": "0.001249"
+     },
+     {
+      "timestamp": 1795662000,
+      "fundingRatePercentage": "0.001252"
+     },
+     {
+      "timestamp": 1795665600,
+      "fundingRatePercentage": "0.001250"
+     },
+     {
+      "timestamp": 1795669200,
+      "fundingRatePercentage": "0.001246"
+     },
+     {
+      "timestamp": 1795672801,
+      "fundingRatePercentage": "0.001250"
+     },
+     {
+      "timestamp": 1795676400,
+      "fundingRatePercentage": "0.001255"
+     },
+     {
+      "timestamp": 1795680000,
+      "fundingRatePercentage": "0.001239"
+     },
+     {
+      "timestamp": 1795683600,
+      "fundingRatePercentage": "0.001248"
+     },
+     {
+      "timestamp": 1795687202,
+      "fundingRatePercentage": "0.001264"
+     },
+     {
+      "timestamp": 1795690800,
+      "fundingRatePercentage": "0.001240"
+     },
+     {
+      "timestamp": 1795694400,
+      "fundingRatePercentage": "0.001252"
+     },
+     {
+      "timestamp": 1795698000,
+      "fundingRatePercentage": "0.001250"
+     },
+     {
+      "timestamp": 1795701600,
+      "fundingRatePercentage": "0.001249"
+     },
+     {
+      "timestamp": 1795705200,
+      "fundingRatePercentage": "0.001252"
+     },
+     {
+      "timestamp": 1795708802,
+      "fundingRatePercentage": "0.001254"
+     },
+     {
+      "timestamp": 1795712401,
+      "fundingRatePercentage": "0.001256"
+     },
+     {
+      "timestamp": 1795716000,
+      "fundingRatePercentage": "0.001239"
+     },
+     {
+      "timestamp": 1795719600,
+      "fundingRatePercentage": "0.001257"
+     },
+     {
+      "timestamp": 1795723200,
+      "fundingRatePercentage": "0.001252"
+     },
+     {
+      "timestamp": 1795726800,
+      "fundingRatePercentage": "0.001251"
+     },
+     {
+      "timestamp": 1795730400,
+      "fundingRatePercentage": "0.001250"
+     },
+     {
+      "timestamp": 1795734000,
+      "fundingRatePercentage": "0.001239"
+     },
+     {
+      "timestamp": 1795737601,
+      "fundingRatePercentage": "0.001255"
+     },
+     {
+      "timestamp": 1795741201,
+      "fundingRatePercentage": "0.001252"
+     },
+     {
+      "timestamp": 1795744800,
+      "fundingRatePercentage": "0.001252"
+     },
+     {
+      "timestamp": 1795748401,
+      "fundingRatePercentage": "0.001256"
+     },
+     {
+      "timestamp": 1795752001,
+      "fundingRatePercentage": "0.001238"
+     },
+     {
+      "timestamp": 1795755600,
+      "fundingRatePercentage": "0.001254"
+     },
+     {
+      "timestamp": 1795759200,
+      "fundingRatePercentage": "0.001246"
+     },
+     {
+      "timestamp": 1795762801,
+      "fundingRatePercentage": "0.001264"
+     },
+     {
+      "timestamp": 1795766400,
+      "fundingRatePercentage": "0.001249"
+     },
+     {
+      "timestamp": 1795770000,
+      "fundingRatePercentage": "0.001247"
+     },
+     {
+      "timestamp": 1795773601,
+      "fundingRatePercentage": "0.001250"
+     },
+     {
+      "timestamp": 1795777200,
+      "fundingRatePercentage": "0.001249"
+     },
+     {
+      "timestamp": 1795780802,
+      "fundingRatePercentage": "0.001249"
+     },
+     {
+      "timestamp": 1795784400,
+      "fundingRatePercentage": "0.001249"
+     },
+     {
+      "timestamp": 1795788000,
+      "fundingRatePercentage": "0.001253"
+     },
+     {
+      "timestamp": 1795791600,
+      "fundingRatePercentage": "0.001250"
+     },
+     {
+      "timestamp": 1795795200,
+      "fundingRatePercentage": "0.001248"
+     },
+     {
+      "timestamp": 1795798800,
+      "fundingRatePercentage": "0.001251"
+     },
+     {
+      "timestamp": 1795802400,
+      "fundingRatePercentage": "0.001251"
+     },
+     {
+      "timestamp": 1795806000,
+      "fundingRatePercentage": "0.001252"
+     },
+     {
+      "timestamp": 1795809600,
+      "fundingRatePercentage": "0.001252"
+     },
+     {
+      "timestamp": 1795813200,
+      "fundingRatePercentage": "0.001237"
+     },
+     {
+      "timestamp": 1795816800,
+      "fundingRatePercentage": "0.001254"
+     },
+     {
+      "timestamp": 1795820401,
+      "fundingRatePercentage": "0.001255"
+     },
+     {
+      "timestamp": 1795824000,
+      "fundingRatePercentage": "0.001252"
+     },
+     {
+      "timestamp": 1795827600,
+      "fundingRatePercentage": "0.001252"
+     },
+     {
+      "timestamp": 1795831201,
+      "fundingRatePercentage": "0.001246"
+     },
+     {
+      "timestamp": 1795834801,
+      "fundingRatePercentage": "0.001251"
+     },
+     {
+      "timestamp": 1795838401,
+      "fundingRatePercentage": "0.001249"
+     },
+     {
+      "timestamp": 1795842000,
+      "fundingRatePercentage": "0.001250"
+     },
+     {
+      "timestamp": 1795845600,
+      "fundingRatePercentage": "0.001239"
+     },
+     {
+      "timestamp": 1795849200,
+      "fundingRatePercentage": "0.001255"
+     },
+     {
+      "timestamp": 1795852800,
+      "fundingRatePercentage": "0.001253"
+     },
+     {
+      "timestamp": 1795856400,
+      "fundingRatePercentage": "0.001243"
+     },
+     {
+      "timestamp": 1795860000,
+      "fundingRatePercentage": "0.001091"
+     },
+     {
+      "timestamp": 1795863600,
+      "fundingRatePercentage": "0.001249"
+     },
+     {
+      "timestamp": 1795867200,
+      "fundingRatePercentage": "0.001250"
+     },
+     {
+      "timestamp": 1795870800,
+      "fundingRatePercentage": "0.001250"
+     },
+     {
+      "timestamp": 1795874400,
+      "fundingRatePercentage": "0.001253"
+     },
+     {
+      "timestamp": 1795878000,
+      "fundingRatePercentage": "0.001248"
+     },
+     {
+      "timestamp": 1795881600,
+      "fundingRatePercentage": "0.001244"
+     },
+     {
+      "timestamp": 1795885200,
+      "fundingRatePercentage": "0.001259"
+     },
+     {
+      "timestamp": 1795888800,
+      "fundingRatePercentage": "0.001246"
+     },
+     {
+      "timestamp": 1795892400,
+      "fundingRatePercentage": "0.001244"
+     },
+     {
+      "timestamp": 1795896000,
+      "fundingRatePercentage": "0.001247"
+     },
+     {
+      "timestamp": 1795899600,
+      "fundingRatePercentage": "0.001265"
+     },
+     {
+      "timestamp": 1795903200,
+      "fundingRatePercentage": "0.001248"
+     },
+     {
+      "timestamp": 1795906800,
+      "fundingRatePercentage": "0.001246"
+     },
+     {
+      "timestamp": 1795910400,
+      "fundingRatePercentage": "0.001247"
+     },
+     {
+      "timestamp": 1795914000,
+      "fundingRatePercentage": "0.001249"
+     },
+     {
+      "timestamp": 1795917600,
+      "fundingRatePercentage": "0.001249"
+     },
+     {
+      "timestamp": 1795921200,
+      "fundingRatePercentage": "0.001247"
+     },
+     {
+      "timestamp": 1795924800,
+      "fundingRatePercentage": "0.001265"
+     },
+     {
+      "timestamp": 1795928400,
+      "fundingRatePercentage": "0.001248"
+     },
+     {
+      "timestamp": 1795932000,
+      "fundingRatePercentage": "0.001242"
+     },
+     {
+      "timestamp": 1795935600,
+      "fundingRatePercentage": "0.001262"
+     },
+     {
+      "timestamp": 1795939200,
+      "fundingRatePercentage": "0.001247"
+     },
+     {
+      "timestamp": 1795942800,
+      "fundingRatePercentage": "0.001243"
+     },
+     {
+      "timestamp": 1795946400,
+      "fundingRatePercentage": "0.001245"
+     },
+     {
+      "timestamp": 1795950000,
+      "fundingRatePercentage": "0.001265"
+     },
+     {
+      "timestamp": 1795953600,
+      "fundingRatePercentage": "0.001235"
+     },
+     {
+      "timestamp": 1795957200,
+      "fundingRatePercentage": "0.001255"
+     },
+     {
+      "timestamp": 1795960800,
+      "fundingRatePercentage": "0.001257"
+     },
+     {
+      "timestamp": 1795964400,
+      "fundingRatePercentage": "0.001251"
+     },
+     {
+      "timestamp": 1795968000,
+      "fundingRatePercentage": "0.001250"
+     },
+     {
+      "timestamp": 1795971600,
+      "fundingRatePercentage": "0.001248"
+     },
+     {
+      "timestamp": 1795975200,
+      "fundingRatePercentage": "0.001249"
+     },
+     {
+      "timestamp": 1795978800,
+      "fundingRatePercentage": "0.001253"
+     },
+     {
+      "timestamp": 1795982400,
+      "fundingRatePercentage": "0.001240"
+     },
+     {
+      "timestamp": 1795986000,
+      "fundingRatePercentage": "0.001262"
+     },
+     {
+      "timestamp": 1795989600,
+      "fundingRatePercentage": "0.001244"
+     },
+     {
+      "timestamp": 1795993200,
+      "fundingRatePercentage": "0.001246"
+     },
+     {
+      "timestamp": 1795996800,
+      "fundingRatePercentage": "0.001250"
+     },
+     {
+      "timestamp": 1796000400,
+      "fundingRatePercentage": "0.001246"
+     },
+     {
+      "timestamp": 1796004000,
+      "fundingRatePercentage": "0.001252"
+     },
+     {
+      "timestamp": 1796007600,
+      "fundingRatePercentage": "0.001258"
+     },
+     {
+      "timestamp": 1796011200,
+      "fundingRatePercentage": "0.001241"
+     },
+     {
+      "timestamp": 1796014800,
+      "fundingRatePercentage": "0.001260"
+     },
+     {
+      "timestamp": 1796018400,
+      "fundingRatePercentage": "0.001248"
+     },
+     {
+      "timestamp": 1796022000,
+      "fundingRatePercentage": "0.001248"
+     },
+     {
+      "timestamp": 1796025602,
+      "fundingRatePercentage": "0.001257"
+     },
+     {
+      "timestamp": 1796029200,
+      "fundingRatePercentage": "0.001243"
+     },
+     {
+      "timestamp": 1796032800,
+      "fundingRatePercentage": "0.001249"
+     },
+     {
+      "timestamp": 1796036401,
+      "fundingRatePercentage": "0.001257"
+     },
+     {
+      "timestamp": 1796040000,
+      "fundingRatePercentage": "0.001246"
+     },
+     {
+      "timestamp": 1796043600,
+      "fundingRatePercentage": "0.001258"
+     },
+     {
+      "timestamp": 1796047200,
+      "fundingRatePercentage": "0.001234"
+     },
+     {
+      "timestamp": 1796050800,
+      "fundingRatePercentage": "0.001252"
+     },
+     {
+      "timestamp": 1796054400,
+      "fundingRatePercentage": "0.001256"
+     },
+     {
+      "timestamp": 1796058000,
+      "fundingRatePercentage": "0.001256"
+     },
+     {
+      "timestamp": 1796061600,
+      "fundingRatePercentage": "0.001239"
+     },
+     {
+      "timestamp": 1796065200,
+      "fundingRatePercentage": "0.001253"
+     },
+     {
+      "timestamp": 1796068800,
+      "fundingRatePercentage": "0.001256"
+     },
+     {
+      "timestamp": 1796072400,
+      "fundingRatePercentage": "0.001252"
+     },
+     {
+      "timestamp": 1796076000,
+      "fundingRatePercentage": "0.001237"
+     },
+     {
+      "timestamp": 1796079600,
+      "fundingRatePercentage": "0.001264"
+     },
+     {
+      "timestamp": 1796083202,
+      "fundingRatePercentage": "0.001241"
+     },
+     {
+      "timestamp": 1796086802,
+      "fundingRatePercentage": "0.001260"
+     },
+     {
+      "timestamp": 1796090400,
+      "fundingRatePercentage": "0.001246"
+     },
+     {
+      "timestamp": 1796094000,
+      "fundingRatePercentage": "0.001245"
+     },
+     {
+      "timestamp": 1796097600,
+      "fundingRatePercentage": "0.001254"
+     },
+     {
+      "timestamp": 1796101200,
+      "fundingRatePercentage": "0.001238"
+     },
+     {
+      "timestamp": 1796104801,
+      "fundingRatePercentage": "0.001257"
+     },
+     {
+      "timestamp": 1796108401,
+      "fundingRatePercentage": "0.001254"
+     },
+     {
+      "timestamp": 1796112000,
+      "fundingRatePercentage": "0.001252"
+     },
+     {
+      "timestamp": 1796115600,
+      "fundingRatePercentage": "0.001248"
+     },
+     {
+      "timestamp": 1796119200,
+      "fundingRatePercentage": "0.001247"
+     },
+     {
+      "timestamp": 1796122800,
+      "fundingRatePercentage": "0.001256"
+     },
+     {
+      "timestamp": 1796126401,
+      "fundingRatePercentage": "0.001241"
+     },
+     {
+      "timestamp": 1796130001,
+      "fundingRatePercentage": "0.001258"
+     },
+     {
+      "timestamp": 1796133601,
+      "fundingRatePercentage": "0.001236"
+     },
+     {
+      "timestamp": 1796137201,
+      "fundingRatePercentage": "0.001260"
+     },
+     {
+      "timestamp": 1796140800,
+      "fundingRatePercentage": "0.001245"
+     },
+     {
+      "timestamp": 1796144400,
+      "fundingRatePercentage": "0.001252"
+     },
+     {
+      "timestamp": 1796148000,
+      "fundingRatePercentage": "0.001256"
+     },
+     {
+      "timestamp": 1796151600,
+      "fundingRatePercentage": "0.001251"
+     },
+     {
+      "timestamp": 1796155200,
+      "fundingRatePercentage": "0.001236"
+     },
+     {
+      "timestamp": 1796158800,
+      "fundingRatePercentage": "0.001257"
+     },
+     {
+      "timestamp": 1796162400,
+      "fundingRatePercentage": "0.001242"
+     },
+     {
+      "timestamp": 1796166001,
+      "fundingRatePercentage": "0.001253"
+     },
+     {
+      "timestamp": 1796169600,
+      "fundingRatePercentage": "0.001256"
+     },
+     {
+      "timestamp": 1796173200,
+      "fundingRatePercentage": "0.001253"
+     },
+     {
+      "timestamp": 1796176800,
+      "fundingRatePercentage": "0.001240"
+     },
+     {
+      "timestamp": 1796180400,
+      "fundingRatePercentage": "0.001254"
+     },
+     {
+      "timestamp": 1796184000,
+      "fundingRatePercentage": "0.001253"
+     },
+     {
+      "timestamp": 1796187600,
+      "fundingRatePercentage": "0.001247"
+     },
+     {
+      "timestamp": 1796191200,
+      "fundingRatePercentage": "0.001252"
+     },
+     {
+      "timestamp": 1796194800,
+      "fundingRatePercentage": "0.001252"
+     },
+     {
+      "timestamp": 1796198401,
+      "fundingRatePercentage": "0.001246"
+     },
+     {
+      "timestamp": 1796202000,
+      "fundingRatePercentage": "0.001248"
+     },
+     {
+      "timestamp": 1796205600,
+      "fundingRatePercentage": "0.001256"
+     },
+     {
+      "timestamp": 1796209200,
+      "fundingRatePercentage": "0.001241"
+     },
+     {
+      "timestamp": 1796212800,
+      "fundingRatePercentage": "0.001249"
+     },
+     {
+      "timestamp": 1796216400,
+      "fundingRatePercentage": "0.001249"
+     },
+     {
+      "timestamp": 1796220000,
+      "fundingRatePercentage": "0.001253"
+     },
+     {
+      "timestamp": 1796223600,
+      "fundingRatePercentage": "0.001258"
+     },
+     {
+      "timestamp": 1796227200,
+      "fundingRatePercentage": "0.001240"
+     },
+     {
+      "timestamp": 1796230800,
+      "fundingRatePercentage": "0.001255"
+     },
+     {
+      "timestamp": 1796234400,
+      "fundingRatePercentage": "0.001259"
+     },
+     {
+      "timestamp": 1796238000,
+      "fundingRatePercentage": "0.001246"
+     },
+     {
+      "timestamp": 1796241600,
+      "fundingRatePercentage": "0.001254"
+     },
+     {
+      "timestamp": 1796245200,
+      "fundingRatePercentage": "0.001241"
+     },
+     {
+      "timestamp": 1796248800,
+      "fundingRatePercentage": "0.001250"
+     },
+     {
+      "timestamp": 1796252400,
+      "fundingRatePercentage": "0.001250"
+     },
+     {
+      "timestamp": 1796256000,
+      "fundingRatePercentage": "0.001256"
+     },
+     {
+      "timestamp": 1796259600,
+      "fundingRatePercentage": "0.001249"
+     },
+     {
+      "timestamp": 1796263200,
+      "fundingRatePercentage": "0.001243"
+     },
+     {
+      "timestamp": 1796266800,
+      "fundingRatePercentage": "0.001247"
+     },
+     {
+      "timestamp": 1796270400,
+      "fundingRatePercentage": "0.001263"
+     },
+     {
+      "timestamp": 1796274000,
+      "fundingRatePercentage": "0.001244"
+     },
+     {
+      "timestamp": 1796277600,
+      "fundingRatePercentage": "0.001250"
+     },
+     {
+      "timestamp": 1796281200,
+      "fundingRatePercentage": "0.000649"
+     },
+     {
+      "timestamp": 1796284800,
+      "fundingRatePercentage": "0.001247"
+     },
+     {
+      "timestamp": 1796288400,
+      "fundingRatePercentage": "0.001252"
+     }
+    ]
+   }
+  },
+  {
+   "method": "GET",
+   "path": "/v1/funding/ETH/rates",
+   "query": {
+    "startTime": "1795599625574",
+    "endTime": "1796290825574",
+    "limit": "1000"
+   },
+   "status": 200,
+   "body": {
+    "marketId": 3,
+    "symbol": "ETH",
+    "rates": [
+     {
+      "timestamp": 1795600800,
+      "fundingRatePercentage": "0.001277"
+     },
+     {
+      "timestamp": 1795604400,
+      "fundingRatePercentage": "0.001214"
+     },
+     {
+      "timestamp": 1795608000,
+      "fundingRatePercentage": "0.001282"
+     },
+     {
+      "timestamp": 1795611600,
+      "fundingRatePercentage": "0.000789"
+     },
+     {
+      "timestamp": 1795615200,
+      "fundingRatePercentage": "0.001226"
+     },
+     {
+      "timestamp": 1795618801,
+      "fundingRatePercentage": "0.001276"
+     },
+     {
+      "timestamp": 1795622400,
+      "fundingRatePercentage": "0.001274"
+     },
+     {
+      "timestamp": 1795626000,
+      "fundingRatePercentage": "0.001216"
+     },
+     {
+      "timestamp": 1795629600,
+      "fundingRatePercentage": "0.001191"
+     },
+     {
+      "timestamp": 1795633200,
+      "fundingRatePercentage": "0.001250"
+     },
+     {
+      "timestamp": 1795636800,
+      "fundingRatePercentage": "0.001247"
+     },
+     {
+      "timestamp": 1795640400,
+      "fundingRatePercentage": "0.001243"
+     },
+     {
+      "timestamp": 1795644000,
+      "fundingRatePercentage": "0.001246"
+     },
+     {
+      "timestamp": 1795647600,
+      "fundingRatePercentage": "0.001304"
+     },
+     {
+      "timestamp": 1795651200,
+      "fundingRatePercentage": "0.001241"
+     },
+     {
+      "timestamp": 1795654800,
+      "fundingRatePercentage": "0.001238"
+     },
+     {
+      "timestamp": 1795658400,
+      "fundingRatePercentage": "0.001234"
+     },
+     {
+      "timestamp": 1795662000,
+      "fundingRatePercentage": "0.001237"
+     },
+     {
+      "timestamp": 1795665600,
+      "fundingRatePercentage": "0.001296"
+     },
+     {
+      "timestamp": 1795669200,
+      "fundingRatePercentage": "0.001234"
+     },
+     {
+      "timestamp": 1795672801,
+      "fundingRatePercentage": "0.001240"
+     },
+     {
+      "timestamp": 1795676400,
+      "fundingRatePercentage": "0.001245"
+     },
+     {
+      "timestamp": 1795680000,
+      "fundingRatePercentage": "0.001243"
+     },
+     {
+      "timestamp": 1795683600,
+      "fundingRatePercentage": "0.001294"
+     },
+     {
+      "timestamp": 1795687202,
+      "fundingRatePercentage": "0.001233"
+     },
+     {
+      "timestamp": 1795690800,
+      "fundingRatePercentage": "0.001239"
+     },
+     {
+      "timestamp": 1795694400,
+      "fundingRatePercentage": "0.001235"
+     },
+     {
+      "timestamp": 1795698000,
+      "fundingRatePercentage": "0.001289"
+     },
+     {
+      "timestamp": 1795701600,
+      "fundingRatePercentage": "0.001233"
+     },
+     {
+      "timestamp": 1795705200,
+      "fundingRatePercentage": "0.001237"
+     },
+     {
+      "timestamp": 1795708802,
+      "fundingRatePercentage": "0.001241"
+     },
+     {
+      "timestamp": 1795712401,
+      "fundingRatePercentage": "0.001241"
+     },
+     {
+      "timestamp": 1795716000,
+      "fundingRatePercentage": "0.001299"
+     },
+     {
+      "timestamp": 1795719600,
+      "fundingRatePercentage": "0.001235"
+     },
+     {
+      "timestamp": 1795723200,
+      "fundingRatePercentage": "0.001232"
+     },
+     {
+      "timestamp": 1795726800,
+      "fundingRatePercentage": "0.001291"
+     },
+     {
+      "timestamp": 1795730400,
+      "fundingRatePercentage": "0.001232"
+     },
+     {
+      "timestamp": 1795734000,
+      "fundingRatePercentage": "0.001240"
+     },
+     {
+      "timestamp": 1795737601,
+      "fundingRatePercentage": "0.001243"
+     },
+     {
+      "timestamp": 1795741201,
+      "fundingRatePercentage": "0.001234"
+     },
+     {
+      "timestamp": 1795744800,
+      "fundingRatePercentage": "0.001293"
+     },
+     {
+      "timestamp": 1795748401,
+      "fundingRatePercentage": "0.001220"
+     },
+     {
+      "timestamp": 1795752001,
+      "fundingRatePercentage": "0.001273"
+     },
+     {
+      "timestamp": 1795755600,
+      "fundingRatePercentage": "0.001212"
+     },
+     {
+      "timestamp": 1795759200,
+      "fundingRatePercentage": "0.001264"
+     },
+     {
+      "timestamp": 1795762801,
+      "fundingRatePercentage": "0.001268"
+     },
+     {
+      "timestamp": 1795766400,
+      "fundingRatePercentage": "0.001268"
+     },
+     {
+      "timestamp": 1795770000,
+      "fundingRatePercentage": "0.001213"
+     },
+     {
+      "timestamp": 1795773601,
+      "fundingRatePercentage": "0.001273"
+     },
+     {
+      "timestamp": 1795777200,
+      "fundingRatePercentage": "0.001214"
+     },
+     {
+      "timestamp": 1795780802,
+      "fundingRatePercentage": "0.001276"
+     },
+     {
+      "timestamp": 1795784400,
+      "fundingRatePercentage": "0.001276"
+     },
+     {
+      "timestamp": 1795788000,
+      "fundingRatePercentage": "0.001218"
+     },
+     {
+      "timestamp": 1795791600,
+      "fundingRatePercentage": "0.001270"
+     },
+     {
+      "timestamp": 1795795200,
+      "fundingRatePercentage": "-0.001316"
+     },
+     {
+      "timestamp": 1795798800,
+      "fundingRatePercentage": "0.001198"
+     },
+     {
+      "timestamp": 1795802400,
+      "fundingRatePercentage": "0.001197"
+     },
+     {
+      "timestamp": 1795806000,
+      "fundingRatePercentage": "0.001257"
+     },
+     {
+      "timestamp": 1795809600,
+      "fundingRatePercentage": "0.001257"
+     },
+     {
+      "timestamp": 1795813200,
+      "fundingRatePercentage": "0.001260"
+     },
+     {
+      "timestamp": 1795816800,
+      "fundingRatePercentage": "0.001263"
+     },
+     {
+      "timestamp": 1795820401,
+      "fundingRatePercentage": "0.001268"
+     },
+     {
+      "timestamp": 1795824000,
+      "fundingRatePercentage": "0.001203"
+     },
+     {
+      "timestamp": 1795827600,
+      "fundingRatePercentage": "0.001264"
+     },
+     {
+      "timestamp": 1795831201,
+      "fundingRatePercentage": "0.001258"
+     },
+     {
+      "timestamp": 1795834801,
+      "fundingRatePercentage": "0.001262"
+     },
+     {
+      "timestamp": 1795838401,
+      "fundingRatePercentage": "0.001261"
+     },
+     {
+      "timestamp": 1795842000,
+      "fundingRatePercentage": "0.001203"
+     },
+     {
+      "timestamp": 1795845600,
+      "fundingRatePercentage": "0.001268"
+     },
+     {
+      "timestamp": 1795849200,
+      "fundingRatePercentage": "0.001267"
+     },
+     {
+      "timestamp": 1795852800,
+      "fundingRatePercentage": "0.001267"
+     },
+     {
+      "timestamp": 1795856400,
+      "fundingRatePercentage": "0.001211"
+     },
+     {
+      "timestamp": 1795860000,
+      "fundingRatePercentage": "0.001271"
+     },
+     {
+      "timestamp": 1795863600,
+      "fundingRatePercentage": "0.001215"
+     },
+     {
+      "timestamp": 1795867200,
+      "fundingRatePercentage": "0.001274"
+     },
+     {
+      "timestamp": 1795870800,
+      "fundingRatePercentage": "0.001275"
+     },
+     {
+      "timestamp": 1795874400,
+      "fundingRatePercentage": "0.001219"
+     },
+     {
+      "timestamp": 1795878000,
+      "fundingRatePercentage": "0.001275"
+     },
+     {
+      "timestamp": 1795881600,
+      "fundingRatePercentage": "0.001212"
+     },
+     {
+      "timestamp": 1795885200,
+      "fundingRatePercentage": "0.001270"
+     },
+     {
+      "timestamp": 1795888800,
+      "fundingRatePercentage": "0.001277"
+     },
+     {
+      "timestamp": 1795892400,
+      "fundingRatePercentage": "0.001213"
+     },
+     {
+      "timestamp": 1795896000,
+      "fundingRatePercentage": "0.001275"
+     },
+     {
+      "timestamp": 1795899600,
+      "fundingRatePercentage": "0.001215"
+     },
+     {
+      "timestamp": 1795903200,
+      "fundingRatePercentage": "0.001278"
+     },
+     {
+      "timestamp": 1795906800,
+      "fundingRatePercentage": "0.001275"
+     },
+     {
+      "timestamp": 1795910400,
+      "fundingRatePercentage": "0.001214"
+     },
+     {
+      "timestamp": 1795914000,
+      "fundingRatePercentage": "0.001279"
+     },
+     {
+      "timestamp": 1795917600,
+      "fundingRatePercentage": "0.001218"
+     },
+     {
+      "timestamp": 1795921200,
+      "fundingRatePercentage": "0.001277"
+     },
+     {
+      "timestamp": 1795924800,
+      "fundingRatePercentage": "0.001217"
+     },
+     {
+      "timestamp": 1795928400,
+      "fundingRatePercentage": "0.001278"
+     },
+     {
+      "timestamp": 1795932000,
+      "fundingRatePercentage": "0.001211"
+     },
+     {
+      "timestamp": 1795935600,
+      "fundingRatePercentage": "0.001273"
+     },
+     {
+      "timestamp": 1795939200,
+      "fundingRatePercentage": "0.001274"
+     },
+     {
+      "timestamp": 1795942800,
+      "fundingRatePercentage": "0.001231"
+     },
+     {
+      "timestamp": 1795946400,
+      "fundingRatePercentage": "0.001234"
+     },
+     {
+      "timestamp": 1795950000,
+      "fundingRatePercentage": "0.001301"
+     },
+     {
+      "timestamp": 1795953600,
+      "fundingRatePercentage": "0.001221"
+     },
+     {
+      "timestamp": 1795957200,
+      "fundingRatePercentage": "0.001224"
+     },
+     {
+      "timestamp": 1795960800,
+      "fundingRatePercentage": "0.001270"
+     },
+     {
+      "timestamp": 1795964400,
+      "fundingRatePercentage": "0.001267"
+     },
+     {
+      "timestamp": 1795968000,
+      "fundingRatePercentage": "0.001265"
+     },
+     {
+      "timestamp": 1795971600,
+      "fundingRatePercentage": "0.001202"
+     },
+     {
+      "timestamp": 1795975200,
+      "fundingRatePercentage": "0.001267"
+     },
+     {
+      "timestamp": 1795978800,
+      "fundingRatePercentage": "0.001257"
+     },
+     {
+      "timestamp": 1795982400,
+      "fundingRatePercentage": "0.001259"
+     },
+     {
+      "timestamp": 1795986000,
+      "fundingRatePercentage": "0.001261"
+     },
+     {
+      "timestamp": 1795989600,
+      "fundingRatePercentage": "0.001218"
+     },
+     {
+      "timestamp": 1795993200,
+      "fundingRatePercentage": "0.001282"
+     },
+     {
+      "timestamp": 1795996800,
+      "fundingRatePercentage": "0.001087"
+     },
+     {
+      "timestamp": 1796000400,
+      "fundingRatePercentage": "0.001204"
+     },
+     {
+      "timestamp": 1796004000,
+      "fundingRatePercentage": "0.001270"
+     },
+     {
+      "timestamp": 1796007600,
+      "fundingRatePercentage": "0.001256"
+     },
+     {
+      "timestamp": 1796011200,
+      "fundingRatePercentage": "0.001254"
+     },
+     {
+      "timestamp": 1796014800,
+      "fundingRatePercentage": "0.001251"
+     },
+     {
+      "timestamp": 1796018400,
+      "fundingRatePercentage": "0.001255"
+     },
+     {
+      "timestamp": 1796022000,
+      "fundingRatePercentage": "0.001256"
+     },
+     {
+      "timestamp": 1796025602,
+      "fundingRatePercentage": "0.001262"
+     },
+     {
+      "timestamp": 1796029200,
+      "fundingRatePercentage": "0.001206"
+     },
+     {
+      "timestamp": 1796032800,
+      "fundingRatePercentage": "0.001274"
+     },
+     {
+      "timestamp": 1796036401,
+      "fundingRatePercentage": "0.001261"
+     },
+     {
+      "timestamp": 1796040000,
+      "fundingRatePercentage": "0.001208"
+     },
+     {
+      "timestamp": 1796043600,
+      "fundingRatePercentage": "0.001265"
+     },
+     {
+      "timestamp": 1796047200,
+      "fundingRatePercentage": "0.001281"
+     },
+     {
+      "timestamp": 1796050800,
+      "fundingRatePercentage": "0.001220"
+     },
+     {
+      "timestamp": 1796054400,
+      "fundingRatePercentage": "0.001285"
+     },
+     {
+      "timestamp": 1796058000,
+      "fundingRatePercentage": "0.001223"
+     },
+     {
+      "timestamp": 1796061600,
+      "fundingRatePercentage": "0.001277"
+     },
+     {
+      "timestamp": 1796065200,
+      "fundingRatePercentage": "0.001228"
+     },
+     {
+      "timestamp": 1796068800,
+      "fundingRatePercentage": "0.001233"
+     },
+     {
+      "timestamp": 1796072400,
+      "fundingRatePercentage": "0.001288"
+     },
+     {
+      "timestamp": 1796076000,
+      "fundingRatePercentage": "0.001214"
+     },
+     {
+      "timestamp": 1796079600,
+      "fundingRatePercentage": "0.001265"
+     },
+     {
+      "timestamp": 1796083202,
+      "fundingRatePercentage": "0.001261"
+     },
+     {
+      "timestamp": 1796086802,
+      "fundingRatePercentage": "0.001263"
+     },
+     {
+      "timestamp": 1796090400,
+      "fundingRatePercentage": "0.001206"
+     },
+     {
+      "timestamp": 1796094000,
+      "fundingRatePercentage": "0.001243"
+     },
+     {
+      "timestamp": 1796097600,
+      "fundingRatePercentage": "0.001290"
+     },
+     {
+      "timestamp": 1796101200,
+      "fundingRatePercentage": "0.001236"
+     },
+     {
+      "timestamp": 1796104801,
+      "fundingRatePercentage": "0.001237"
+     },
+     {
+      "timestamp": 1796108401,
+      "fundingRatePercentage": "0.001237"
+     },
+     {
+      "timestamp": 1796112000,
+      "fundingRatePercentage": "0.001291"
+     },
+     {
+      "timestamp": 1796115600,
+      "fundingRatePercentage": "0.001234"
+     },
+     {
+      "timestamp": 1796119200,
+      "fundingRatePercentage": "0.001233"
+     },
+     {
+      "timestamp": 1796122800,
+      "fundingRatePercentage": "0.001286"
+     },
+     {
+      "timestamp": 1796126401,
+      "fundingRatePercentage": "0.001229"
+     },
+     {
+      "timestamp": 1796130001,
+      "fundingRatePercentage": "0.001282"
+     },
+     {
+      "timestamp": 1796133601,
+      "fundingRatePercentage": "0.001233"
+     },
+     {
+      "timestamp": 1796137201,
+      "fundingRatePercentage": "0.001229"
+     },
+     {
+      "timestamp": 1796140800,
+      "fundingRatePercentage": "0.001236"
+     },
+     {
+      "timestamp": 1796144400,
+      "fundingRatePercentage": "0.001305"
+     },
+     {
+      "timestamp": 1796148000,
+      "fundingRatePercentage": "0.001249"
+     },
+     {
+      "timestamp": 1796151600,
+      "fundingRatePercentage": "0.001125"
+     },
+     {
+      "timestamp": 1796155200,
+      "fundingRatePercentage": "0.001243"
+     },
+     {
+      "timestamp": 1796158800,
+      "fundingRatePercentage": "0.001246"
+     },
+     {
+      "timestamp": 1796162400,
+      "fundingRatePercentage": "0.001250"
+     },
+     {
+      "timestamp": 1796166001,
+      "fundingRatePercentage": "0.001263"
+     },
+     {
+      "timestamp": 1796169600,
+      "fundingRatePercentage": "0.001263"
+     },
+     {
+      "timestamp": 1796173200,
+      "fundingRatePercentage": "0.001201"
+     },
+     {
+      "timestamp": 1796176800,
+      "fundingRatePercentage": "0.001265"
+     },
+     {
+      "timestamp": 1796180400,
+      "fundingRatePercentage": "0.001263"
+     },
+     {
+      "timestamp": 1796184000,
+      "fundingRatePercentage": "0.001261"
+     },
+     {
+      "timestamp": 1796187600,
+      "fundingRatePercentage": "0.001255"
+     },
+     {
+      "timestamp": 1796191200,
+      "fundingRatePercentage": "0.001257"
+     },
+     {
+      "timestamp": 1796194800,
+      "fundingRatePercentage": "0.001199"
+     },
+     {
+      "timestamp": 1796198401,
+      "fundingRatePercentage": "0.001253"
+     },
+     {
+      "timestamp": 1796202000,
+      "fundingRatePercentage": "0.001251"
+     },
+     {
+      "timestamp": 1796205600,
+      "fundingRatePercentage": "0.001259"
+     },
+     {
+      "timestamp": 1796209200,
+      "fundingRatePercentage": "0.001261"
+     },
+     {
+      "timestamp": 1796212800,
+      "fundingRatePercentage": "0.001249"
+     },
+     {
+      "timestamp": 1796216400,
+      "fundingRatePercentage": "0.001248"
+     },
+     {
+      "timestamp": 1796220000,
+      "fundingRatePercentage": "0.001251"
+     },
+     {
+      "timestamp": 1796223600,
+      "fundingRatePercentage": "0.001258"
+     },
+     {
+      "timestamp": 1796227200,
+      "fundingRatePercentage": "0.001260"
+     },
+     {
+      "timestamp": 1796230800,
+      "fundingRatePercentage": "0.001256"
+     },
+     {
+      "timestamp": 1796234400,
+      "fundingRatePercentage": "0.001259"
+     },
+     {
+      "timestamp": 1796238000,
+      "fundingRatePercentage": "0.001202"
+     },
+     {
+      "timestamp": 1796241600,
+      "fundingRatePercentage": "0.001252"
+     },
+     {
+      "timestamp": 1796245200,
+      "fundingRatePercentage": "0.001255"
+     },
+     {
+      "timestamp": 1796248800,
+      "fundingRatePercentage": "0.001026"
+     },
+     {
+      "timestamp": 1796252400,
+      "fundingRatePercentage": "0.001026"
+     },
+     {
+      "timestamp": 1796256000,
+      "fundingRatePercentage": "0.000425"
+     },
+     {
+      "timestamp": 1796259600,
+      "fundingRatePercentage": "0.000965"
+     },
+     {
+      "timestamp": 1796263200,
+      "fundingRatePercentage": "0.001259"
+     },
+     {
+      "timestamp": 1796266800,
+      "fundingRatePercentage": "0.001265"
+     },
+     {
+      "timestamp": 1796270400,
+      "fundingRatePercentage": "0.001263"
+     },
+     {
+      "timestamp": 1796274000,
+      "fundingRatePercentage": "0.001214"
+     },
+     {
+      "timestamp": 1796277600,
+      "fundingRatePercentage": "0.001263"
+     },
+     {
+      "timestamp": 1796281200,
+      "fundingRatePercentage": "-0.000063"
+     },
+     {
+      "timestamp": 1796284800,
+      "fundingRatePercentage": "0.001141"
+     },
+     {
+      "timestamp": 1796288400,
+      "fundingRatePercentage": "0.001275"
+     }
+    ]
+   }
+  },
+  {
+   "method": "GET",
+   "path": "/v1/funding/HYPE/rates",
+   "query": {
+    "startTime": "1795599625574",
+    "endTime": "1796290825574",
+    "limit": "1000"
+   },
+   "status": 200,
+   "body": {
+    "marketId": 1498,
+    "symbol": "HYPE",
+    "rates": [
+     {
+      "timestamp": 1795600800,
+      "fundingRatePercentage": "0.001207"
+     },
+     {
+      "timestamp": 1795604400,
+      "fundingRatePercentage": "0.001378"
+     },
+     {
+      "timestamp": 1795608000,
+      "fundingRatePercentage": "0.001036"
+     },
+     {
+      "timestamp": 1795611600,
+      "fundingRatePercentage": "0.000864"
+     },
+     {
+      "timestamp": 1795615200,
+      "fundingRatePercentage": "0.001229"
+     },
+     {
+      "timestamp": 1795618801,
+      "fundingRatePercentage": "0.001216"
+     },
+     {
+      "timestamp": 1795622400,
+      "fundingRatePercentage": "0.001225"
+     },
+     {
+      "timestamp": 1795626000,
+      "fundingRatePercentage": "0.001377"
+     },
+     {
+      "timestamp": 1795629600,
+      "fundingRatePercentage": "0.001170"
+     },
+     {
+      "timestamp": 1795633200,
+      "fundingRatePercentage": "0.001322"
+     },
+     {
+      "timestamp": 1795636800,
+      "fundingRatePercentage": "0.001146"
+     },
+     {
+      "timestamp": 1795640400,
+      "fundingRatePercentage": "0.001293"
+     },
+     {
+      "timestamp": 1795644000,
+      "fundingRatePercentage": "0.001295"
+     },
+     {
+      "timestamp": 1795647600,
+      "fundingRatePercentage": "0.001300"
+     },
+     {
+      "timestamp": 1795651200,
+      "fundingRatePercentage": "0.001134"
+     },
+     {
+      "timestamp": 1795654800,
+      "fundingRatePercentage": "0.001295"
+     },
+     {
+      "timestamp": 1795658400,
+      "fundingRatePercentage": "0.001294"
+     },
+     {
+      "timestamp": 1795662000,
+      "fundingRatePercentage": "0.001138"
+     },
+     {
+      "timestamp": 1795665600,
+      "fundingRatePercentage": "0.001294"
+     },
+     {
+      "timestamp": 1795669200,
+      "fundingRatePercentage": "0.001293"
+     },
+     {
+      "timestamp": 1795672801,
+      "fundingRatePercentage": "0.001297"
+     },
+     {
+      "timestamp": 1795676400,
+      "fundingRatePercentage": "0.001146"
+     },
+     {
+      "timestamp": 1795680000,
+      "fundingRatePercentage": "0.001306"
+     },
+     {
+      "timestamp": 1795683600,
+      "fundingRatePercentage": "0.001298"
+     },
+     {
+      "timestamp": 1795687202,
+      "fundingRatePercentage": "0.001137"
+     },
+     {
+      "timestamp": 1795690800,
+      "fundingRatePercentage": "0.001322"
+     },
+     {
+      "timestamp": 1795694400,
+      "fundingRatePercentage": "0.001153"
+     },
+     {
+      "timestamp": 1795698000,
+      "fundingRatePercentage": "0.001309"
+     },
+     {
+      "timestamp": 1795701600,
+      "fundingRatePercentage": "0.001304"
+     },
+     {
+      "timestamp": 1795705200,
+      "fundingRatePercentage": "0.001154"
+     },
+     {
+      "timestamp": 1795708802,
+      "fundingRatePercentage": "0.000330"
+     },
+     {
+      "timestamp": 1795712401,
+      "fundingRatePercentage": "0.001157"
+     },
+     {
+      "timestamp": 1795716000,
+      "fundingRatePercentage": "0.001322"
+     },
+     {
+      "timestamp": 1795719600,
+      "fundingRatePercentage": "0.001298"
+     },
+     {
+      "timestamp": 1795723200,
+      "fundingRatePercentage": "0.001128"
+     },
+     {
+      "timestamp": 1795726800,
+      "fundingRatePercentage": "0.001266"
+     },
+     {
+      "timestamp": 1795730400,
+      "fundingRatePercentage": "0.001269"
+     },
+     {
+      "timestamp": 1795734000,
+      "fundingRatePercentage": "0.001285"
+     },
+     {
+      "timestamp": 1795737601,
+      "fundingRatePercentage": "0.001284"
+     },
+     {
+      "timestamp": 1795741201,
+      "fundingRatePercentage": "0.000952"
+     },
+     {
+      "timestamp": 1795744800,
+      "fundingRatePercentage": "0.001273"
+     },
+     {
+      "timestamp": 1795748401,
+      "fundingRatePercentage": "0.001232"
+     },
+     {
+      "timestamp": 1795752001,
+      "fundingRatePercentage": "0.001211"
+     },
+     {
+      "timestamp": 1795755600,
+      "fundingRatePercentage": "0.001364"
+     },
+     {
+      "timestamp": 1795759200,
+      "fundingRatePercentage": "0.001212"
+     },
+     {
+      "timestamp": 1795762801,
+      "fundingRatePercentage": "0.001209"
+     },
+     {
+      "timestamp": 1795766400,
+      "fundingRatePercentage": "0.001223"
+     },
+     {
+      "timestamp": 1795770000,
+      "fundingRatePercentage": "0.001220"
+     },
+     {
+      "timestamp": 1795773601,
+      "fundingRatePercentage": "0.001216"
+     },
+     {
+      "timestamp": 1795777200,
+      "fundingRatePercentage": "0.000151"
+     },
+     {
+      "timestamp": 1795780802,
+      "fundingRatePercentage": "-0.000910"
+     },
+     {
+      "timestamp": 1795784400,
+      "fundingRatePercentage": "-0.000455"
+     },
+     {
+      "timestamp": 1795788000,
+      "fundingRatePercentage": "-0.001208"
+     },
+     {
+      "timestamp": 1795791600,
+      "fundingRatePercentage": "-0.002045"
+     },
+     {
+      "timestamp": 1795795200,
+      "fundingRatePercentage": "0.000311"
+     },
+     {
+      "timestamp": 1795798800,
+      "fundingRatePercentage": "0.001240"
+     },
+     {
+      "timestamp": 1795802400,
+      "fundingRatePercentage": "-0.000156"
+     },
+     {
+      "timestamp": 1795806000,
+      "fundingRatePercentage": "0.000941"
+     },
+     {
+      "timestamp": 1795809600,
+      "fundingRatePercentage": "0.000625"
+     },
+     {
+      "timestamp": 1795813200,
+      "fundingRatePercentage": "0.000312"
+     },
+     {
+      "timestamp": 1795816800,
+      "fundingRatePercentage": "0.000781"
+     },
+     {
+      "timestamp": 1795820401,
+      "fundingRatePercentage": "0.000314"
+     },
+     {
+      "timestamp": 1795824000,
+      "fundingRatePercentage": "-0.000472"
+     },
+     {
+      "timestamp": 1795827600,
+      "fundingRatePercentage": "-0.001725"
+     },
+     {
+      "timestamp": 1795831201,
+      "fundingRatePercentage": "-0.002630"
+     },
+     {
+      "timestamp": 1795834801,
+      "fundingRatePercentage": "-0.000622"
+     },
+     {
+      "timestamp": 1795838401,
+      "fundingRatePercentage": "-0.001400"
+     },
+     {
+      "timestamp": 1795842000,
+      "fundingRatePercentage": "-0.000468"
+     },
+     {
+      "timestamp": 1795845600,
+      "fundingRatePercentage": "0.000000"
+     },
+     {
+      "timestamp": 1795849200,
+      "fundingRatePercentage": "-0.000943"
+     },
+     {
+      "timestamp": 1795852800,
+      "fundingRatePercentage": "-0.001251"
+     },
+     {
+      "timestamp": 1795856400,
+      "fundingRatePercentage": "0.001101"
+     },
+     {
+      "timestamp": 1795860000,
+      "fundingRatePercentage": "0.000947"
+     },
+     {
+      "timestamp": 1795863600,
+      "fundingRatePercentage": "0.001277"
+     },
+     {
+      "timestamp": 1795867200,
+      "fundingRatePercentage": "0.001278"
+     },
+     {
+      "timestamp": 1795870800,
+      "fundingRatePercentage": "0.000638"
+     },
+     {
+      "timestamp": 1795874400,
+      "fundingRatePercentage": "0.001282"
+     },
+     {
+      "timestamp": 1795878000,
+      "fundingRatePercentage": "0.001115"
+     },
+     {
+      "timestamp": 1795881600,
+      "fundingRatePercentage": "0.001276"
+     },
+     {
+      "timestamp": 1795885200,
+      "fundingRatePercentage": "0.000798"
+     },
+     {
+      "timestamp": 1795888800,
+      "fundingRatePercentage": "0.001287"
+     },
+     {
+      "timestamp": 1795892400,
+      "fundingRatePercentage": "0.001280"
+     },
+     {
+      "timestamp": 1795896000,
+      "fundingRatePercentage": "0.001278"
+     },
+     {
+      "timestamp": 1795899600,
+      "fundingRatePercentage": "0.001122"
+     },
+     {
+      "timestamp": 1795903200,
+      "fundingRatePercentage": "0.001278"
+     },
+     {
+      "timestamp": 1795906800,
+      "fundingRatePercentage": "0.000318"
+     },
+     {
+      "timestamp": 1795910400,
+      "fundingRatePercentage": "0.000000"
+     },
+     {
+      "timestamp": 1795914000,
+      "fundingRatePercentage": "0.000320"
+     },
+     {
+      "timestamp": 1795917600,
+      "fundingRatePercentage": "0.001283"
+     },
+     {
+      "timestamp": 1795921200,
+      "fundingRatePercentage": "0.001118"
+     },
+     {
+      "timestamp": 1795924800,
+      "fundingRatePercentage": "0.001122"
+     },
+     {
+      "timestamp": 1795928400,
+      "fundingRatePercentage": "0.001125"
+     },
+     {
+      "timestamp": 1795932000,
+      "fundingRatePercentage": "0.000000"
+     },
+     {
+      "timestamp": 1795935600,
+      "fundingRatePercentage": "0.000794"
+     },
+     {
+      "timestamp": 1795939200,
+      "fundingRatePercentage": "0.000000"
+     },
+     {
+      "timestamp": 1795942800,
+      "fundingRatePercentage": "0.000645"
+     },
+     {
+      "timestamp": 1795946400,
+      "fundingRatePercentage": "0.001134"
+     },
+     {
+      "timestamp": 1795950000,
+      "fundingRatePercentage": "0.000163"
+     },
+     {
+      "timestamp": 1795953600,
+      "fundingRatePercentage": "-0.000159"
+     },
+     {
+      "timestamp": 1795957200,
+      "fundingRatePercentage": "0.000795"
+     },
+     {
+      "timestamp": 1795960800,
+      "fundingRatePercentage": "0.001259"
+     },
+     {
+      "timestamp": 1795964400,
+      "fundingRatePercentage": "0.000778"
+     },
+     {
+      "timestamp": 1795968000,
+      "fundingRatePercentage": "0.001233"
+     },
+     {
+      "timestamp": 1795971600,
+      "fundingRatePercentage": "0.001223"
+     },
+     {
+      "timestamp": 1795975200,
+      "fundingRatePercentage": "0.001212"
+     },
+     {
+      "timestamp": 1795978800,
+      "fundingRatePercentage": "0.001362"
+     },
+     {
+      "timestamp": 1795982400,
+      "fundingRatePercentage": "0.001216"
+     },
+     {
+      "timestamp": 1795986000,
+      "fundingRatePercentage": "0.001224"
+     },
+     {
+      "timestamp": 1795989600,
+      "fundingRatePercentage": "0.001253"
+     },
+     {
+      "timestamp": 1795993200,
+      "fundingRatePercentage": "0.000470"
+     },
+     {
+      "timestamp": 1795996800,
+      "fundingRatePercentage": "0.001214"
+     },
+     {
+      "timestamp": 1796000400,
+      "fundingRatePercentage": "0.001220"
+     },
+     {
+      "timestamp": 1796004000,
+      "fundingRatePercentage": "0.001080"
+     },
+     {
+      "timestamp": 1796007600,
+      "fundingRatePercentage": "0.000906"
+     },
+     {
+      "timestamp": 1796011200,
+      "fundingRatePercentage": "0.001189"
+     },
+     {
+      "timestamp": 1796014800,
+      "fundingRatePercentage": "0.001338"
+     },
+     {
+      "timestamp": 1796018400,
+      "fundingRatePercentage": "0.001196"
+     },
+     {
+      "timestamp": 1796022000,
+      "fundingRatePercentage": "0.001191"
+     },
+     {
+      "timestamp": 1796025602,
+      "fundingRatePercentage": "0.001348"
+     },
+     {
+      "timestamp": 1796029200,
+      "fundingRatePercentage": "0.001202"
+     },
+     {
+      "timestamp": 1796032800,
+      "fundingRatePercentage": "0.001207"
+     },
+     {
+      "timestamp": 1796036401,
+      "fundingRatePercentage": "0.001354"
+     },
+     {
+      "timestamp": 1796040000,
+      "fundingRatePercentage": "0.001228"
+     },
+     {
+      "timestamp": 1796043600,
+      "fundingRatePercentage": "0.000000"
+     },
+     {
+      "timestamp": 1796047200,
+      "fundingRatePercentage": "-0.001089"
+     },
+     {
+      "timestamp": 1796050800,
+      "fundingRatePercentage": "-0.001553"
+     },
+     {
+      "timestamp": 1796054400,
+      "fundingRatePercentage": "-0.002169"
+     },
+     {
+      "timestamp": 1796058000,
+      "fundingRatePercentage": "-0.001700"
+     },
+     {
+      "timestamp": 1796061600,
+      "fundingRatePercentage": "-0.001386"
+     },
+     {
+      "timestamp": 1796065200,
+      "fundingRatePercentage": "-0.000621"
+     },
+     {
+      "timestamp": 1796068800,
+      "fundingRatePercentage": "-0.000780"
+     },
+     {
+      "timestamp": 1796072400,
+      "fundingRatePercentage": "0.000000"
+     },
+     {
+      "timestamp": 1796076000,
+      "fundingRatePercentage": "0.000152"
+     },
+     {
+      "timestamp": 1796079600,
+      "fundingRatePercentage": "0.001352"
+     },
+     {
+      "timestamp": 1796083202,
+      "fundingRatePercentage": "0.000735"
+     },
+     {
+      "timestamp": 1796086802,
+      "fundingRatePercentage": "0.001184"
+     },
+     {
+      "timestamp": 1796090400,
+      "fundingRatePercentage": "0.001195"
+     },
+     {
+      "timestamp": 1796094000,
+      "fundingRatePercentage": "0.001304"
+     },
+     {
+      "timestamp": 1796097600,
+      "fundingRatePercentage": "0.000866"
+     },
+     {
+      "timestamp": 1796101200,
+      "fundingRatePercentage": "0.000577"
+     },
+     {
+      "timestamp": 1796104801,
+      "fundingRatePercentage": "0.000718"
+     },
+     {
+      "timestamp": 1796108401,
+      "fundingRatePercentage": "0.000000"
+     },
+     {
+      "timestamp": 1796112000,
+      "fundingRatePercentage": "0.000579"
+     },
+     {
+      "timestamp": 1796115600,
+      "fundingRatePercentage": "0.000725"
+     },
+     {
+      "timestamp": 1796119200,
+      "fundingRatePercentage": "0.000432"
+     },
+     {
+      "timestamp": 1796122800,
+      "fundingRatePercentage": "-0.000858"
+     },
+     {
+      "timestamp": 1796126401,
+      "fundingRatePercentage": "0.000714"
+     },
+     {
+      "timestamp": 1796130001,
+      "fundingRatePercentage": "0.001279"
+     },
+     {
+      "timestamp": 1796133601,
+      "fundingRatePercentage": "0.001149"
+     },
+     {
+      "timestamp": 1796137201,
+      "fundingRatePercentage": "0.001284"
+     },
+     {
+      "timestamp": 1796140800,
+      "fundingRatePercentage": "-0.000287"
+     },
+     {
+      "timestamp": 1796144400,
+      "fundingRatePercentage": "0.000727"
+     },
+     {
+      "timestamp": 1796148000,
+      "fundingRatePercentage": "0.001164"
+     },
+     {
+      "timestamp": 1796151600,
+      "fundingRatePercentage": "0.000870"
+     },
+     {
+      "timestamp": 1796155200,
+      "fundingRatePercentage": "0.001309"
+     },
+     {
+      "timestamp": 1796158800,
+      "fundingRatePercentage": "0.001171"
+     },
+     {
+      "timestamp": 1796162400,
+      "fundingRatePercentage": "0.001317"
+     },
+     {
+      "timestamp": 1796166001,
+      "fundingRatePercentage": "0.001181"
+     },
+     {
+      "timestamp": 1796169600,
+      "fundingRatePercentage": "0.000590"
+     },
+     {
+      "timestamp": 1796173200,
+      "fundingRatePercentage": "0.001186"
+     },
+     {
+      "timestamp": 1796176800,
+      "fundingRatePercentage": "0.001342"
+     },
+     {
+      "timestamp": 1796180400,
+      "fundingRatePercentage": "0.001048"
+     },
+     {
+      "timestamp": 1796184000,
+      "fundingRatePercentage": "0.001201"
+     },
+     {
+      "timestamp": 1796187600,
+      "fundingRatePercentage": "0.000149"
+     },
+     {
+      "timestamp": 1796191200,
+      "fundingRatePercentage": "0.001197"
+     },
+     {
+      "timestamp": 1796194800,
+      "fundingRatePercentage": "0.001348"
+     },
+     {
+      "timestamp": 1796198401,
+      "fundingRatePercentage": "0.000000"
+     },
+     {
+      "timestamp": 1796202000,
+      "fundingRatePercentage": "0.000598"
+     },
+     {
+      "timestamp": 1796205600,
+      "fundingRatePercentage": "0.001205"
+     },
+     {
+      "timestamp": 1796209200,
+      "fundingRatePercentage": "0.000000"
+     },
+     {
+      "timestamp": 1796212800,
+      "fundingRatePercentage": "-0.000299"
+     },
+     {
+      "timestamp": 1796216400,
+      "fundingRatePercentage": "0.001046"
+     },
+     {
+      "timestamp": 1796220000,
+      "fundingRatePercentage": "0.001347"
+     },
+     {
+      "timestamp": 1796223600,
+      "fundingRatePercentage": "0.000594"
+     },
+     {
+      "timestamp": 1796227200,
+      "fundingRatePercentage": "0.001201"
+     },
+     {
+      "timestamp": 1796230800,
+      "fundingRatePercentage": "0.000752"
+     },
+     {
+      "timestamp": 1796234400,
+      "fundingRatePercentage": "0.001205"
+     },
+     {
+      "timestamp": 1796238000,
+      "fundingRatePercentage": "0.001211"
+     },
+     {
+      "timestamp": 1796241600,
+      "fundingRatePercentage": "0.001337"
+     },
+     {
+      "timestamp": 1796245200,
+      "fundingRatePercentage": "0.001204"
+     },
+     {
+      "timestamp": 1796248800,
+      "fundingRatePercentage": "0.001213"
+     },
+     {
+      "timestamp": 1796252400,
+      "fundingRatePercentage": "0.001221"
+     },
+     {
+      "timestamp": 1796256000,
+      "fundingRatePercentage": "0.000934"
+     },
+     {
+      "timestamp": 1796259600,
+      "fundingRatePercentage": "0.000470"
+     },
+     {
+      "timestamp": 1796263200,
+      "fundingRatePercentage": "0.000313"
+     },
+     {
+      "timestamp": 1796266800,
+      "fundingRatePercentage": "-0.000627"
+     },
+     {
+      "timestamp": 1796270400,
+      "fundingRatePercentage": "-0.000464"
+     },
+     {
+      "timestamp": 1796274000,
+      "fundingRatePercentage": "0.000627"
+     },
+     {
+      "timestamp": 1796277600,
+      "fundingRatePercentage": "0.001142"
+     },
+     {
+      "timestamp": 1796281200,
+      "fundingRatePercentage": "0.001125"
+     },
+     {
+      "timestamp": 1796284800,
+      "fundingRatePercentage": "0.001139"
+     },
+     {
+      "timestamp": 1796288400,
+      "fundingRatePercentage": "0.001305"
+     }
+    ]
+   }
+  },
+  {
+   "method": "GET",
+   "path": "/v1/view/orderbook/SOL",
+   "query": {},
+   "status": 200,
+   "body": {
+    "slot": 476924058,
+    "symbol": "SOL",
+    "bids": [
+     [
+      65.44,
+      106.95
+     ],
+     [
+      65.43,
+      463.1
+     ],
+     [
+      65.42,
+      2072.31
+     ],
+     [
+      65.41,
+      19.25
+     ],
+     [
+      65.39,
+      3025.1
+     ],
+     [
+      65.36,
+      3029.68
+     ],
+     [
+      65.34,
+      2844.81
+     ],
+     [
+      65.31,
+      5524.62
+     ],
+     [
+      65.28,
+      10522.14
+     ],
+     [
+      65.24,
+      336.12
+     ],
+     [
+      65.23,
+      336.12
+     ],
+     [
+      65.22,
+      336.12
+     ],
+     [
+      65.21,
+      336.12
+     ],
+     [
+      65.2,
+      336.12
+     ],
+     [
+      65.19,
+      336.12
+     ],
+     [
+      65.12,
+      0.66
+     ],
+     [
+      64.93,
+      0.66
+     ],
+     [
+      64.9,
+      0.01
+     ],
+     [
+      64.77,
+      20.17
+     ],
+     [
+      64.74,
+      0.66
+     ],
+     [
+      64.63,
+      5.09
+     ],
+     [
+      64.52,
+      20.17
+     ],
+     [
+      64.5,
+      10
+     ],
+     [
+      64.39,
+      0.02
+     ],
+     [
+      64.36,
+      183.34
+     ],
+     [
+      64.35,
+      183.34
+     ],
+     [
+      64.34,
+      183.34
+     ],
+     [
+      64.33,
+      183.34
+     ],
+     [
+      64.32,
+      183.34
+     ],
+     [
+      64.31,
+      183.34
+     ],
+     [
+      64.3,
+      183.34
+     ],
+     [
+      64.29,
+      183.34
+     ],
+     [
+      64.28,
+      183.34
+     ],
+     [
+      64.27,
+      203.51
+     ],
+     [
+      64.26,
+      183.34
+     ],
+     [
+      64.25,
+      183.34
+     ],
+     [
+      64.24,
+      183.34
+     ],
+     [
+      64.23,
+      183.34
+     ],
+     [
+      64.22,
+      183.34
+     ],
+     [
+      64.21,
+      183.34
+     ]
+    ],
+    "asks": [
+     [
+      65.45,
+      14.5
+     ],
+     [
+      65.46,
+      19.25
+     ],
+     [
+      65.49,
+      106.95
+     ],
+     [
+      65.5,
+      459.01
+     ],
+     [
+      65.51,
+      2062.56
+     ],
+     [
+      65.54,
+      3025.1
+     ],
+     [
+      65.57,
+      3029.68
+     ],
+     [
+      65.59,
+      2844.81
+     ],
+     [
+      65.62,
+      5524.62
+     ],
+     [
+      65.65,
+      10522.14
+     ],
+     [
+      65.69,
+      336.78
+     ],
+     [
+      65.7,
+      336.12
+     ],
+     [
+      65.71,
+      336.12
+     ],
+     [
+      65.72,
+      336.12
+     ],
+     [
+      65.73,
+      336.12
+     ],
+     [
+      65.74,
+      336.12
+     ],
+     [
+      65.87,
+      0.66
+     ],
+     [
+      66.06,
+      0.66
+     ],
+     [
+      66.25,
+      0.66
+     ],
+     [
+      66.44,
+      0.66
+     ],
+     [
+      66.57,
+      183.34
+     ],
+     [
+      66.58,
+      183.34
+     ],
+     [
+      66.59,
+      183.34
+     ],
+     [
+      66.6,
+      183.34
+     ],
+     [
+      66.61,
+      183.34
+     ],
+     [
+      66.62,
+      183.34
+     ],
+     [
+      66.63,
+      184
+     ],
+     [
+      66.64,
+      183.34
+     ],
+     [
+      66.65,
+      183.34
+     ],
+     [
+      66.66,
+      183.34
+     ],
+     [
+      66.67,
+      183.34
+     ],
+     [
+      66.68,
+      183.34
+     ],
+     [
+      66.69,
+      183.34
+     ],
+     [
+      66.7,
+      183.34
+     ],
+     [
+      66.71,
+      183.34
+     ],
+     [
+      66.72,
+      183.34
+     ],
+     [
+      66.73,
+      183.34
+     ],
+     [
+      66.74,
+      183.34
+     ],
+     [
+      66.75,
+      183.34
+     ],
+     [
+      66.76,
+      183.34
+     ]
+    ],
+    "mid": 65.445
+   }
+  },
+  {
+   "method": "GET",
+   "path": "/v1/trader/state/2Ky5txv4f9Lp9FUaZWkAUoqD7ri81z8f29sZkHZVp536",
+   "query": {
+    "traderPdaIndex": "0"
+   },
+   "status": 200,
+   "body": {
+    "authority": "2Ky5txv4f9Lp9FUaZWkAUoqD7ri81z8f29sZkHZVp536",
+    "traderPdaIndex": 0,
+    "slot": 476924059,
+    "slotIndex": 974,
+    "snapshot": {
+     "version": 1,
+     "capabilities": {
+      "flags": 0,
+      "state": "uninitialized",
+      "capabilities": {
+       "placeLimitOrder": {
+        "immediate": false
+       },
+       "placeMarketOrder": {
+        "immediate": false
+       },
+       "riskIncreasingTrade": {
+        "immediate": false
+       },
+       "riskReducingTrade": {
+        "immediate": false
+       },
+       "depositCollateral": {
+        "immediate": false
+       },
+       "withdrawCollateral": {
+        "immediate": false
+       }
+      }
+     },
+     "makerFeeOverrideMultiplier": 1,
+     "takerFeeOverrideMultiplier": 1,
+     "subaccounts": []
+    }
+   }
+  },
+  {
+   "method": "GET",
+   "path": "/v1/exchange/snapshot",
+   "query": {},
+   "status": 200,
+   "body": {
+    "version": 1,
+    "slot": 476923785,
+    "slotIndex": 361,
+    "exchange": {
+     "programId": "EtrnLzgbS7nMMy5fbD42kXiUzGg8XQzJ972Xtk1cjWih",
+     "globalConfig": "2zskx2iyCvb6Stg7RBZkt1f6MrF4dpYtMG3yMvKwqtUZ",
+     "currentAuthorities": {
+      "rootAuthority": "GPgADQrhzGoUgLqxsZMKvSpwcLaJFVTq6gEixKhmcwpm",
+      "riskAuthority": "8wTcJdg4Xw3wnvmBu7Sokn3c2UnnHUhuB5g9sfeCMidR",
+      "marketAuthority": "8wTcJdg4Xw3wnvmBu7Sokn3c2UnnHUhuB5g9sfeCMidR",
+      "oracleAuthority": "8wTcJdg4Xw3wnvmBu7Sokn3c2UnnHUhuB5g9sfeCMidR",
+      "adlAuthority": "pDCif8ciTpF9KNUnLWq78i8cRpb9LVbNJqBUwefi4TC",
+      "cancelAuthority": "DKkunAPfdJAf7vuQrh6gvY5tF9JMXFJKev7CGtUffdkp",
+      "backstopAuthority": "GF1sYSqqt2v7sKojPejdGrm4rWZBKCFpP4sFznu4yMF1"
+     },
+     "canonicalMint": "PhUsd11YkbjSaWjFncfAAmatntsjx3MgDR9B6g1ks3A",
+     "usdcMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "globalVault": "csZXgw2G58hbiWc9ndxaxrQVYVvqdXgQzYLuznEzHJu",
+     "perpAssetMap": "2nHGAaEw3D5dd4hVueaUNoygkQFmoeKqRQWnSPqSMFUC",
+     "globalTraderIndex": [
+      "HCrPXLByGqRh2szQi3gj7oRdRVBNi1gccAyn4CQCT3HK"
+     ],
+     "activeTraderBuffer": [
+      "2U32rSzzrQS3eVmGHsnbw5kcqKF3wQXpHGd3hMq5YJok"
+     ],
+     "withdrawQueue": "3c3NTwpg7yW91FxijkHBXwVH1xUifun3Z8TC5eW5Si3K",
+     "pendingWithdrawThrottleReplenishment": "0",
+     "exchangeStatusBits": 131,
+     "exchangeStatusFeatures": [
+      "initialized",
+      "active",
+      "gated"
+     ],
+     "runningState": "active",
+     "active": true,
+     "gated": true,
+     "withdrawalsAvailable": true
+    },
+    "markets": [
+     {
+      "symbol": "SOL",
+      "assetId": 0,
+      "marketStatus": "active",
+      "marketPubkey": "71Si24E4uc3oCaPbPZTozC1ptSNNqygjjebxSmErSsC2",
+      "splinePubkey": "EVhkquLbfm5rDRXtZu9FoyDSXX5mYq2EYU6yD8zfKEqM",
+      "tickSize": 100,
+      "baseLotsDecimals": 2,
+      "takerFee": 0.00035,
+      "makerFee": 0.00005,
+      "leverageTiers": [
+       {
+        "maxLeverage": 25,
+        "maxSizeBaseLots": "32164684",
+        "limitOrderRiskFactor": 10000
+       },
+       {
+        "maxLeverage": 1,
+        "maxSizeBaseLots": "32164685",
+        "limitOrderRiskFactor": 10000
+       },
+       {
+        "maxLeverage": 1,
+        "maxSizeBaseLots": "32164686",
+        "limitOrderRiskFactor": 10000
+       },
+       {
+        "maxLeverage": 1,
+        "maxSizeBaseLots": "32164687",
+        "limitOrderRiskFactor": 10000
+       }
+      ],
+      "riskFactors": {
+       "maintenance": 50,
+       "maintenanceBps": 5000,
+       "backstop": 20,
+       "backstopBps": 2000,
+       "highRisk": 10,
+       "highRiskBps": 1000,
+       "upnl": 100,
+       "upnlBps": 10000,
+       "upnlForWithdrawals": 70,
+       "upnlForWithdrawalsBps": 7000,
+       "cancelOrder": 75,
+       "cancelOrderBps": 7500
+      },
+      "fundingConfig": {
+       "fundingIntervalSeconds": 3600,
+       "fundingPeriodSeconds": 28800,
+       "maxFundingRatePerInterval": 1605
+      },
+      "openInterestCapBaseLots": "32164684",
+      "maxLiquidationSizeBaseLots": "500000",
+      "isolatedOnly": false,
+      "markPriceParameters": {
+       "emaPeriodSlots": "750",
+       "emaDiffRadius": "113",
+       "bookPriceRadius": "113",
+       "commoditiesAfterHoursRadius": "0",
+       "commoditiesAfterHoursRadiusBps": "0",
+       "adjustedExchangeSpotPriceWeight": "100",
+       "bookPriceWeight": "100",
+       "exchangePerpPriceWeight": "100",
+       "spotPriceStaleThreshold": "50",
+       "bookPriceStaleThreshold": "600",
+       "bookHardStaleMultiplier": 3,
+       "perpPriceStaleThreshold": "50",
+       "riskActionPriceValidityRules": [
+        [
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ]
+       ],
+       "oracleDivergenceRadius": 500,
+       "oracleHardStaleMultiplier": 0,
+       "minOracleResponses": 1
+      },
+      "metadata": {
+       "earningsDates": [],
+       "earningsDatesV2": [],
+       "name": "Solana",
+       "description": "Solana is a blockchain for smart contracts and decentralized applications with a focus on scalability.",
+       "classifications": [
+        "solana",
+        "l1",
+        "featured"
+       ],
+       "assetClass": "crypto",
+       "logoUri": "https://phoenixcdn.trade/logos/SOL/b82944495839f0a92b535eaa8923ea68283b875e8c444840b9eff4fac8819c01.svg",
+       "coinGeckoId": "solana",
+       "coinMarketCapId": 5426,
+       "tokensXyzAssetId": null,
+       "displayColor": "#9945FF",
+       "circulatingSupply": 587296838.8226068
+      }
+     },
+     {
+      "symbol": "BTC",
+      "assetId": 1,
+      "marketStatus": "active",
+      "marketPubkey": "AXFz1MuzMUBHi5UKJuK3FDCQ73o3rSzubGU2mPr4LLU7",
+      "splinePubkey": "Dh9NrYjzzdvcYgFSbrkATQ1rPkPjDovXWnFVhfWmD2ZF",
+      "tickSize": 100,
+      "baseLotsDecimals": 4,
+      "takerFee": 0.00035,
+      "makerFee": 0.00005,
+      "leverageTiers": [
+       {
+        "maxLeverage": 40,
+        "maxSizeBaseLots": "7350672",
+        "limitOrderRiskFactor": 10000
+       },
+       {
+        "maxLeverage": 1,
+        "maxSizeBaseLots": "7350673",
+        "limitOrderRiskFactor": 10000
+       },
+       {
+        "maxLeverage": 1,
+        "maxSizeBaseLots": "7350674",
+        "limitOrderRiskFactor": 10000
+       },
+       {
+        "maxLeverage": 1,
+        "maxSizeBaseLots": "7350675",
+        "limitOrderRiskFactor": 10000
+       }
+      ],
+      "riskFactors": {
+       "maintenance": 50,
+       "maintenanceBps": 5000,
+       "backstop": 20,
+       "backstopBps": 2000,
+       "highRisk": 10,
+       "highRiskBps": 1000,
+       "upnl": 100,
+       "upnlBps": 10000,
+       "upnlForWithdrawals": 70,
+       "upnlForWithdrawalsBps": 7000,
+       "cancelOrder": 70,
+       "cancelOrderBps": 7000
+      },
+      "fundingConfig": {
+       "fundingIntervalSeconds": 3600,
+       "fundingPeriodSeconds": 28800,
+       "maxFundingRatePerInterval": 13279
+      },
+      "openInterestCapBaseLots": "7350672",
+      "maxLiquidationSizeBaseLots": "73507",
+      "isolatedOnly": false,
+      "markPriceParameters": {
+       "emaPeriodSlots": "750",
+       "emaDiffRadius": "582",
+       "bookPriceRadius": "582",
+       "commoditiesAfterHoursRadius": "0",
+       "commoditiesAfterHoursRadiusBps": "0",
+       "adjustedExchangeSpotPriceWeight": "100",
+       "bookPriceWeight": "100",
+       "exchangePerpPriceWeight": "100",
+       "spotPriceStaleThreshold": "50",
+       "bookPriceStaleThreshold": "600",
+       "bookHardStaleMultiplier": 3,
+       "perpPriceStaleThreshold": "50",
+       "riskActionPriceValidityRules": [
+        [
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ]
+       ],
+       "oracleDivergenceRadius": 500,
+       "oracleHardStaleMultiplier": 0,
+       "minOracleResponses": 1
+      },
+      "metadata": {
+       "earningsDates": [],
+       "earningsDatesV2": [],
+       "name": "Bitcoin",
+       "description": "Bitcoin is a decentralized digital currency that allows for peer-to-peer transactions without the need for a central authority or intermediary. It operates on a blockchain that launched in 2009 and was founded by the anonymous Satoshi Nakamoto. It was the first blockchain that gained popularity.",
+       "classifications": [
+        "l1",
+        "featured"
+       ],
+       "assetClass": "crypto",
+       "logoUri": "https://phoenixcdn.trade/logos/BTC/29e92755162f3146841609e71d09b81142196df38b3d7301c82d4cb51dd692dd.svg",
+       "coinGeckoId": "bitcoin",
+       "coinMarketCapId": 1,
+       "tokensXyzAssetId": null,
+       "displayColor": "#F7931A",
+       "circulatingSupply": 20086206
+      }
+     },
+     {
+      "symbol": "ETH",
+      "assetId": 2,
+      "marketStatus": "active",
+      "marketPubkey": "9u7aqptdRFbsnnoHtjK13E5JkeM14EW5fAKTRPidVF88",
+      "splinePubkey": "DN7uE4FBSs9Uy6V3GNvAbTdUMufY1hBkdy3JV1UfYdg",
+      "tickSize": 100,
+      "baseLotsDecimals": 3,
+      "takerFee": 0.00035,
+      "makerFee": 0.00005,
+      "leverageTiers": [
+       {
+        "maxLeverage": 25,
+        "maxSizeBaseLots": "24146424",
+        "limitOrderRiskFactor": 10000
+       },
+       {
+        "maxLeverage": 1,
+        "maxSizeBaseLots": "24146425",
+        "limitOrderRiskFactor": 10000
+       },
+       {
+        "maxLeverage": 1,
+        "maxSizeBaseLots": "24146426",
+        "limitOrderRiskFactor": 10000
+       },
+       {
+        "maxLeverage": 1,
+        "maxSizeBaseLots": "24146427",
+        "limitOrderRiskFactor": 10000
+       }
+      ],
+      "riskFactors": {
+       "maintenance": 50,
+       "maintenanceBps": 5000,
+       "backstop": 20,
+       "backstopBps": 2000,
+       "highRisk": 10,
+       "highRiskBps": 1000,
+       "upnl": 100,
+       "upnlBps": 10000,
+       "upnlForWithdrawals": 70,
+       "upnlForWithdrawalsBps": 7000,
+       "cancelOrder": 70,
+       "cancelOrderBps": 7000
+      },
+      "fundingConfig": {
+       "fundingIntervalSeconds": 3600,
+       "fundingPeriodSeconds": 28800,
+       "maxFundingRatePerInterval": 3837
+      },
+      "openInterestCapBaseLots": "24146424",
+      "maxLiquidationSizeBaseLots": "241464",
+      "isolatedOnly": false,
+      "markPriceParameters": {
+       "emaPeriodSlots": "750",
+       "emaDiffRadius": "268",
+       "bookPriceRadius": "268",
+       "commoditiesAfterHoursRadius": "0",
+       "commoditiesAfterHoursRadiusBps": "0",
+       "adjustedExchangeSpotPriceWeight": "100",
+       "bookPriceWeight": "100",
+       "exchangePerpPriceWeight": "100",
+       "spotPriceStaleThreshold": "50",
+       "bookPriceStaleThreshold": "600",
+       "bookHardStaleMultiplier": 3,
+       "perpPriceStaleThreshold": "50",
+       "riskActionPriceValidityRules": [
+        [
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ]
+       ],
+       "oracleDivergenceRadius": 500,
+       "oracleHardStaleMultiplier": 0,
+       "minOracleResponses": 1
+      },
+      "metadata": {
+       "earningsDates": [],
+       "earningsDatesV2": [],
+       "name": "Ethereum",
+       "description": "Ethereum is an open-source blockchain for smart contracts and decentralized applications. It was founded in 2013 by Vitalik Buterin. Users built on top of the network using smart contracts, which led to the popularization of DeFi, NFTs, DAOs, and more.",
+       "classifications": [
+        "l1",
+        "featured"
+       ],
+       "assetClass": "crypto",
+       "logoUri": "https://phoenixcdn.trade/logos/ETH/b3e3b01e539aed5885ba95670767e8a88bb5c43f1db39c7cbeccec1aeb1899a7.svg",
+       "coinGeckoId": "ethereum",
+       "coinMarketCapId": 1027,
+       "tokensXyzAssetId": null,
+       "displayColor": "#627EEA",
+       "circulatingSupply": 122058930.79155314
+      }
+     },
+     {
+      "symbol": "HYPE",
+      "assetId": 4,
+      "marketStatus": "active",
+      "marketPubkey": "CEx9Mgz5cAmWwy6D5H2xGrhmwKeC5L7KtYhFhVGtiBaZ",
+      "splinePubkey": "8QFRzJQHcUbVmedQv6TN35ppawVGSPn2k6sFFE8qVzGx",
+      "tickSize": 10,
+      "baseLotsDecimals": 2,
+      "takerFee": 0.00035,
+      "makerFee": 0.00005,
+      "leverageTiers": [
+       {
+        "maxLeverage": 10,
+        "maxSizeBaseLots": "4455534",
+        "limitOrderRiskFactor": 10000
+       },
+       {
+        "maxLeverage": 1,
+        "maxSizeBaseLots": "4455535",
+        "limitOrderRiskFactor": 10000
+       },
+       {
+        "maxLeverage": 1,
+        "maxSizeBaseLots": "4455536",
+        "limitOrderRiskFactor": 10000
+       },
+       {
+        "maxLeverage": 1,
+        "maxSizeBaseLots": "4455537",
+        "limitOrderRiskFactor": 10000
+       }
+      ],
+      "riskFactors": {
+       "maintenance": 50,
+       "maintenanceBps": 5000,
+       "backstop": 20,
+       "backstopBps": 2000,
+       "highRisk": 10,
+       "highRiskBps": 1000,
+       "upnl": 100,
+       "upnlBps": 10000,
+       "upnlForWithdrawals": 1,
+       "upnlForWithdrawalsBps": 100,
+       "cancelOrder": 75,
+       "cancelOrderBps": 7500
+      },
+      "fundingConfig": {
+       "fundingIntervalSeconds": 3600,
+       "fundingPeriodSeconds": 28800,
+       "maxFundingRatePerInterval": 1466
+      },
+      "openInterestCapBaseLots": "4455534",
+      "maxLiquidationSizeBaseLots": "200000",
+      "isolatedOnly": false,
+      "markPriceParameters": {
+       "emaPeriodSlots": "750",
+       "emaDiffRadius": "2568",
+       "bookPriceRadius": "2568",
+       "commoditiesAfterHoursRadius": "0",
+       "commoditiesAfterHoursRadiusBps": "0",
+       "adjustedExchangeSpotPriceWeight": "100",
+       "bookPriceWeight": "100",
+       "exchangePerpPriceWeight": "100",
+       "spotPriceStaleThreshold": "50",
+       "bookPriceStaleThreshold": "600",
+       "bookHardStaleMultiplier": 3,
+       "perpPriceStaleThreshold": "50",
+       "riskActionPriceValidityRules": [
+        [
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ]
+       ],
+       "oracleDivergenceRadius": 500,
+       "oracleHardStaleMultiplier": 0,
+       "minOracleResponses": 1
+      },
+      "metadata": {
+       "earningsDates": [],
+       "earningsDatesV2": [],
+       "name": "Hyperliquid",
+       "description": "HYPE is the native token of the Hyperliquid blockchain. It is used for staking, governance, and gas on HyperEVM.",
+       "classifications": [
+        "featured"
+       ],
+       "assetClass": "crypto",
+       "logoUri": "https://phoenixcdn.trade/logos/HYPE/0ba96f4a860cc1ae0486a06c9a426be2ebe84bab967d473157fd3b5a24e28bc1.svg",
+       "coinGeckoId": "hyperliquid",
+       "coinMarketCapId": 32196,
+       "tokensXyzAssetId": null,
+       "displayColor": "#50D2C1",
+       "circulatingSupply": 222445714.07414135
+      }
+     },
+     {
+      "symbol": "JUP",
+      "assetId": 25,
+      "marketStatus": "active",
+      "marketPubkey": "9vhQ2yo3b23vQ75iK7qQTRcVkqtpLjaWuphkZ2TQiYEE",
+      "splinePubkey": "FCLk7BZ4anY3dv3HeBqjnG2C9PhudP7MpBsvULBBWRjV",
+      "tickSize": 10,
+      "baseLotsDecimals": 0,
+      "takerFee": 0.00035,
+      "makerFee": 0.00005,
+      "leverageTiers": [
+       {
+        "maxLeverage": 10,
+        "maxSizeBaseLots": "6572030",
+        "limitOrderRiskFactor": 10000
+       },
+       {
+        "maxLeverage": 1,
+        "maxSizeBaseLots": "6572031",
+        "limitOrderRiskFactor": 10000
+       },
+       {
+        "maxLeverage": 1,
+        "maxSizeBaseLots": "6572032",
+        "limitOrderRiskFactor": 10000
+       },
+       {
+        "maxLeverage": 1,
+        "maxSizeBaseLots": "6572033",
+        "limitOrderRiskFactor": 10000
+       }
+      ],
+      "riskFactors": {
+       "maintenance": 50,
+       "maintenanceBps": 5000,
+       "backstop": 20,
+       "backstopBps": 2000,
+       "highRisk": 10,
+       "highRiskBps": 1000,
+       "upnl": 100,
+       "upnlBps": 10000,
+       "upnlForWithdrawals": 1,
+       "upnlForWithdrawalsBps": 100,
+       "cancelOrder": 75,
+       "cancelOrderBps": 7500
+      },
+      "fundingConfig": {
+       "fundingIntervalSeconds": 3600,
+       "fundingPeriodSeconds": 28800,
+       "maxFundingRatePerInterval": 512
+      },
+      "openInterestCapBaseLots": "6572030",
+      "maxLiquidationSizeBaseLots": "207060",
+      "isolatedOnly": false,
+      "markPriceParameters": {
+       "emaPeriodSlots": "750",
+       "emaDiffRadius": "959",
+       "bookPriceRadius": "959",
+       "commoditiesAfterHoursRadius": "0",
+       "commoditiesAfterHoursRadiusBps": "0",
+       "adjustedExchangeSpotPriceWeight": "100",
+       "bookPriceWeight": "100",
+       "exchangePerpPriceWeight": "100",
+       "spotPriceStaleThreshold": "50",
+       "bookPriceStaleThreshold": "600",
+       "bookHardStaleMultiplier": 3,
+       "perpPriceStaleThreshold": "50",
+       "riskActionPriceValidityRules": [
+        [
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "forbid",
+          "forbid",
+          "require",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ],
+        [
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ],
+         [
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore",
+          "ignore"
+         ]
+        ]
+       ],
+       "oracleDivergenceRadius": 500,
+       "oracleHardStaleMultiplier": 0,
+       "minOracleResponses": 1
+      },
+      "metadata": {
+       "earningsDates": [],
+       "earningsDatesV2": [],
+       "name": "Jupiter",
+       "description": "Jupiter Exchange is an onchain spot aggregator on Solana.",
+       "classifications": [
+        "solana",
+        "defi"
+       ],
+       "assetClass": "crypto",
+       "logoUri": "https://phoenixcdn.trade/logos/JUP/83139e852e26e9d32c0c8d4c059697a55bc0ac35419187495c2e503602ee2112.svg",
+       "coinGeckoId": "jupiter-exchange-solana",
+       "coinMarketCapId": 29210,
+       "tokensXyzAssetId": null,
+       "displayColor": "#C7F284",
+       "circulatingSupply": 3319369204.37
+      }
+     }
+    ],
+    "spotCollaterals": [
+     {
+      "assetIndex": 4294967295,
+      "symbol": "USDC",
+      "decimals": 6,
+      "metadata": {
+       "logoUri": "https://phoenixcdn.trade/logos/USDC/8d920cfe1ed3f3ca888c09a7a65ee356cd3d76005bc764f599201e2f9af38b9a.svg",
+       "displayColor": "#0B53BF"
+      }
+     },
+     {
+      "assetIndex": 4294901760,
+      "symbol": "SOL",
+      "decimals": 9,
+      "spot": {
+       "isActive": true,
+       "perpAssetIndex": 0,
+       "perpMarketSymbol": "SOL",
+       "maxPerTraderBalance": "1000000000000",
+       "maxGlobalBalance": "50000000000000",
+       "currGlobalBalance": "7663624838457",
+       "minMarginDiscountBps": 2000,
+       "maxMarginDiscountBps": 2000,
+       "maxLiquidationDiscountBps": 150,
+       "minLiquidationSlippageBps": 20,
+       "maxLiquidationSize": "1000000000000"
+      }
+     },
+     {
+      "assetIndex": 4294836323,
+      "symbol": "cbBTC",
+      "decimals": 8,
+      "spot": {
+       "mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+       "isActive": true,
+       "perpAssetIndex": 1,
+       "perpMarketSymbol": "BTC",
+       "maxPerTraderBalance": "100000000",
+       "maxGlobalBalance": "2500000000",
+       "currGlobalBalance": "70813119",
+       "minMarginDiscountBps": 2000,
+       "maxMarginDiscountBps": 2000,
+       "maxLiquidationDiscountBps": 150,
+       "minLiquidationSlippageBps": 50,
+       "maxLiquidationSize": "100000000"
+      },
+      "metadata": {
+       "logoUri": "https://phoenixcdn.trade/logos/cbBTC/16e88e58cdc54b4770e8ce9f42fe3d1b2b164953b0479298985d6493f59319f6.svg",
+       "displayColor": "#F7931A"
+      }
+     },
+     {
+      "assetIndex": 4294852707,
+      "symbol": "wETH",
+      "decimals": 8,
+      "spot": {
+       "mint": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+       "isActive": true,
+       "perpAssetIndex": 2,
+       "perpMarketSymbol": "ETH",
+       "maxPerTraderBalance": "3500000000",
+       "maxGlobalBalance": "85000000000",
+       "currGlobalBalance": "9270660",
+       "minMarginDiscountBps": 2500,
+       "maxMarginDiscountBps": 2500,
+       "maxLiquidationDiscountBps": 150,
+       "minLiquidationSlippageBps": 50,
+       "maxLiquidationSize": "10000000000"
+      },
+      "metadata": {
+       "logoUri": "https://phoenixcdn.trade/logos/ETH/b3e3b01e539aed5885ba95670767e8a88bb5c43f1db39c7cbeccec1aeb1899a7.svg",
+       "displayColor": "#627EEA"
+      }
+     },
+     {
+      "assetIndex": 4294869091,
+      "symbol": "wHYPE",
+      "decimals": 9,
+      "spot": {
+       "mint": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
+       "isActive": true,
+       "perpAssetIndex": 4,
+       "perpMarketSymbol": "HYPE",
+       "maxPerTraderBalance": "1000000000000",
+       "maxGlobalBalance": "7500000000000",
+       "currGlobalBalance": "999285275",
+       "minMarginDiscountBps": 3500,
+       "maxMarginDiscountBps": 3500,
+       "maxLiquidationDiscountBps": 150,
+       "minLiquidationSlippageBps": 50,
+       "maxLiquidationSize": "3000000000000"
+      },
+      "metadata": {
+       "displaySymbol": "HYPE",
+       "logoUri": "https://phoenixcdn.trade/logos/HYPE/0ba96f4a860cc1ae0486a06c9a426be2ebe84bab967d473157fd3b5a24e28bc1.svg",
+       "displayColor": "#50D2C1"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

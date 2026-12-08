@@ -1,0 +1,383 @@
+{
+  "strategyId": "grid",
+  "source": "backtest",
+  "generatedAt": "2026-12-04T09:54:07.709Z",
+  "assumptions": {
+    "capitalUsd": 10000,
+    "horizonDays": 30,
+    "startEveryDays": 7,
+    "stopStepsOutsideRange": 2,
+    "afterStop": "flat until the end of the window (no re-centring)",
+    "fees": {
+      "makerBps": 0.5,
+      "takerBps": 3.5,
+      "exitImpactBps": 2,
+      "stopSlippageBps": 10
+    },
+    "maintenance": "50 % of initial margin at the first leverage tier",
+    "prices": "Binance USDT-M futures 1h candles; path open, low, high, close (or open, high, low, close on a down bar)",
+    "funding": "Hyperliquid hourly funding as a proxy for Phoenix",
+    "fills": "at exact level prices on the hourly path; no queue position; refills assumed instant (optimistic)",
+    "stops": "base case: at the stop price plus stop costs; stress case: at the end of the hourly leg that crossed the stop",
+    "presetSelection": "chosen after a sweep of 7 candidate ranges (--explore)",
+    "sizing": "equal base size per level; all 2 x levelsPerSide orders together = leverage x capital at the start price"
+  },
+  "presets": [
+    {
+      "id": "tight",
+      "label": "Tight",
+      "halfWidthBps": 800,
+      "levelsPerSide": 12
+    },
+    {
+      "id": "standard",
+      "label": "Standard",
+      "halfWidthBps": 1500,
+      "levelsPerSide": 15
+    },
+    {
+      "id": "wide",
+      "label": "Wide",
+      "halfWidthBps": 2500,
+      "levelsPerSide": 20
+    }
+  ],
+  "rows": [
+    {
+      "coin": "SOL",
+      "preset": "tight",
+      "leverage": 1,
+      "period": {
+        "from": "2023-05-12",
+        "to": "2026-12-03"
+      },
+      "windows": 182,
+      "positiveShare": 0.1868,
+      "p10": -0.0225,
+      "p25": -0.0192,
+      "median": -0.0133,
+      "p75": -0.0042,
+      "p90": 0.0082,
+      "worst": -0.025,
+      "best": 0.032,
+      "stoppedShare": 0.9945,
+      "liquidations": 0,
+      "avgFills": 126,
+      "avgMaxDrawdown": 0.013,
+      "stress": {
+        "median": -0.0172,
+        "p10": -0.0278,
+        "worst": -0.0738,
+        "positiveShare": 0.1209
+      }
+    },
+    {
+      "coin": "SOL",
+      "preset": "standard",
+      "leverage": 1,
+      "period": {
+        "from": "2023-05-12",
+        "to": "2026-12-03"
+      },
+      "windows": 182,
+      "positiveShare": 0.2692,
+      "p10": -0.0387,
+      "p25": -0.0326,
+      "median": -0.0211,
+      "p75": 0.0025,
+      "p90": 0.0391,
+      "worst": -0.0447,
+      "best": 0.0871,
+      "stoppedShare": 0.8242,
+      "liquidations": 0,
+      "avgFills": 189,
+      "avgMaxDrawdown": 0.0226,
+      "stress": {
+        "median": -0.0265,
+        "p10": -0.0477,
+        "worst": -0.143,
+        "positiveShare": 0.2582
+      }
+    },
+    {
+      "coin": "SOL",
+      "preset": "wide",
+      "leverage": 1,
+      "period": {
+        "from": "2023-05-12",
+        "to": "2026-12-03"
+      },
+      "windows": 182,
+      "positiveShare": 0.4286,
+      "p10": -0.061,
+      "p25": -0.0514,
+      "median": -0.0205,
+      "p75": 0.0233,
+      "p90": 0.0376,
+      "worst": -0.0703,
+      "best": 0.0916,
+      "stoppedShare": 0.5275,
+      "liquidations": 0,
+      "avgFills": 211,
+      "avgMaxDrawdown": 0.0329,
+      "stress": {
+        "median": -0.0241,
+        "p10": -0.0739,
+        "worst": -0.133,
+        "positiveShare": 0.4286
+      }
+    },
+    {
+      "coin": "BTC",
+      "preset": "tight",
+      "leverage": 1,
+      "period": {
+        "from": "2023-05-12",
+        "to": "2026-12-03"
+      },
+      "windows": 182,
+      "positiveShare": 0.3407,
+      "p10": -0.0221,
+      "p25": -0.0181,
+      "median": -0.0094,
+      "p75": 0.0164,
+      "p90": 0.0278,
+      "worst": -0.0251,
+      "best": 0.0586,
+      "stoppedShare": 0.7473,
+      "liquidations": 0,
+      "avgFills": 144,
+      "avgMaxDrawdown": 0.0119,
+      "stress": {
+        "median": -0.0133,
+        "p10": -0.029,
+        "worst": -0.0602,
+        "positiveShare": 0.3132
+      }
+    },
+    {
+      "coin": "BTC",
+      "preset": "standard",
+      "leverage": 1,
+      "period": {
+        "from": "2023-05-12",
+        "to": "2026-12-03"
+      },
+      "windows": 182,
+      "positiveShare": 0.5495,
+      "p10": -0.0384,
+      "p25": -0.0316,
+      "median": 0.0074,
+      "p75": 0.0169,
+      "p90": 0.0304,
+      "worst": -0.0431,
+      "best": 0.0582,
+      "stoppedShare": 0.3901,
+      "liquidations": 0,
+      "avgFills": 122,
+      "avgMaxDrawdown": 0.0178,
+      "stress": {
+        "median": 0.0074,
+        "p10": -0.0425,
+        "worst": -0.1023,
+        "positiveShare": 0.5495
+      }
+    },
+    {
+      "coin": "BTC",
+      "preset": "wide",
+      "leverage": 1,
+      "period": {
+        "from": "2023-05-12",
+        "to": "2026-12-03"
+      },
+      "windows": 182,
+      "positiveShare": 0.6593,
+      "p10": -0.0564,
+      "p25": -0.0048,
+      "median": 0.0066,
+      "p75": 0.0126,
+      "p90": 0.0219,
+      "worst": -0.0664,
+      "best": 0.0435,
+      "stoppedShare": 0.1319,
+      "liquidations": 0,
+      "avgFills": 100,
+      "avgMaxDrawdown": 0.0186,
+      "stress": {
+        "median": 0.0066,
+        "p10": -0.0591,
+        "worst": -0.0991,
+        "positiveShare": 0.6593
+      }
+    },
+    {
+      "coin": "ETH",
+      "preset": "tight",
+      "leverage": 1,
+      "period": {
+        "from": "2023-05-12",
+        "to": "2026-12-03"
+      },
+      "windows": 182,
+      "positiveShare": 0.2418,
+      "p10": -0.0218,
+      "p25": -0.0193,
+      "median": -0.0122,
+      "p75": -0.0004,
+      "p90": 0.0148,
+      "worst": -0.0248,
+      "best": 0.0406,
+      "stoppedShare": 0.9615,
+      "liquidations": 0,
+      "avgFills": 137,
+      "avgMaxDrawdown": 0.0131,
+      "stress": {
+        "median": -0.0168,
+        "p10": -0.0293,
+        "worst": -0.0745,
+        "positiveShare": 0.1868
+      }
+    },
+    {
+      "coin": "ETH",
+      "preset": "standard",
+      "leverage": 1,
+      "period": {
+        "from": "2023-05-12",
+        "to": "2026-12-03"
+      },
+      "windows": 182,
+      "positiveShare": 0.3681,
+      "p10": -0.0394,
+      "p25": -0.0329,
+      "median": -0.0164,
+      "p75": 0.0174,
+      "p90": 0.0347,
+      "worst": -0.045,
+      "best": 0.0744,
+      "stoppedShare": 0.6264,
+      "liquidations": 0,
+      "avgFills": 158,
+      "avgMaxDrawdown": 0.0211,
+      "stress": {
+        "median": -0.0226,
+        "p10": -0.0486,
+        "worst": -0.0891,
+        "positiveShare": 0.3626
+      }
+    },
+    {
+      "coin": "ETH",
+      "preset": "wide",
+      "leverage": 1,
+      "period": {
+        "from": "2023-05-12",
+        "to": "2026-12-03"
+      },
+      "windows": 182,
+      "positiveShare": 0.5824,
+      "p10": -0.0612,
+      "p25": -0.0448,
+      "median": 0.0082,
+      "p75": 0.0195,
+      "p90": 0.0318,
+      "worst": -0.07,
+      "best": 0.0645,
+      "stoppedShare": 0.3132,
+      "liquidations": 0,
+      "avgFills": 152,
+      "avgMaxDrawdown": 0.0255,
+      "stress": {
+        "median": 0.0082,
+        "p10": -0.0694,
+        "worst": -0.1133,
+        "positiveShare": 0.5824
+      }
+    },
+    {
+      "coin": "HYPE",
+      "preset": "tight",
+      "leverage": 1,
+      "period": {
+        "from": "2025-05-30",
+        "to": "2026-12-03"
+      },
+      "windows": 75,
+      "positiveShare": 0.2533,
+      "p10": -0.0215,
+      "p25": -0.0175,
+      "median": -0.0108,
+      "p75": -0.0016,
+      "p90": 0.008,
+      "worst": -0.025,
+      "best": 0.0475,
+      "stoppedShare": 1,
+      "liquidations": 0,
+      "avgFills": 151,
+      "avgMaxDrawdown": 0.0116,
+      "stress": {
+        "median": -0.0148,
+        "p10": -0.0247,
+        "worst": -0.2398,
+        "positiveShare": 0.2133
+      }
+    },
+    {
+      "coin": "HYPE",
+      "preset": "standard",
+      "leverage": 1,
+      "period": {
+        "from": "2025-05-30",
+        "to": "2026-12-03"
+      },
+      "windows": 75,
+      "positiveShare": 0.3333,
+      "p10": -0.0373,
+      "p25": -0.0284,
+      "median": -0.0166,
+      "p75": 0.0057,
+      "p90": 0.0428,
+      "worst": -0.044,
+      "best": 0.0811,
+      "stoppedShare": 0.88,
+      "liquidations": 0,
+      "avgFills": 221,
+      "avgMaxDrawdown": 0.02,
+      "stress": {
+        "median": -0.0211,
+        "p10": -0.0484,
+        "worst": -0.2228,
+        "positiveShare": 0.3067
+      }
+    },
+    {
+      "coin": "HYPE",
+      "preset": "wide",
+      "leverage": 1,
+      "period": {
+        "from": "2025-05-30",
+        "to": "2026-12-03"
+      },
+      "windows": 75,
+      "positiveShare": 0.4667,
+      "p10": -0.0621,
+      "p25": -0.0487,
+      "median": -0.0183,
+      "p75": 0.029,
+      "p90": 0.0477,
+      "worst": -0.0712,
+      "best": 0.1178,
+      "stoppedShare": 0.5333,
+      "liquidations": 0,
+      "avgFills": 269,
+      "avgMaxDrawdown": 0.0312,
+      "stress": {
+        "median": -0.0202,
+        "p10": -0.0682,
+        "worst": -0.2152,
+        "positiveShare": 0.4533
+      }
+    }
+  ]
+}

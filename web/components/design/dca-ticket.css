@@ -1,0 +1,8 @@
+/* Futures DCA Manual form: the side toggle and the Advanced toggle, in the Trade ticket's tokens. */
+.dca-side { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 3px; border-radius: 8px; background: var(--raised-3); }
+.dca-side-btn { height: 30px; border: none; border-radius: 6px; cursor: pointer; font: 600 13px/1 var(--font-sans); background: transparent; color: var(--ink-3); }
+.dca-side-btn.long.on { background: var(--profit); color: var(--ink-inverse); }
+.dca-side-btn.short.on { background: var(--loss); color: #ffffff; }
+.dca-adv { display: flex; align-items: center; justify-content: space-between; padding: 0; border: none; background: none; cursor: pointer;
+  color: var(--ink-1); font: 600 13px/1 var(--font-sans); }
+.dca-adds-note { gap: 8px; }

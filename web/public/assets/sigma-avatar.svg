@@ -1,0 +1,286 @@
+<svg viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sigma, 4lpha copilot">
+<defs>
+  <linearGradient id="g-hair" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0%" stop-color="#86DC57"/>
+    <stop offset="45%" stop-color="#1ee8c5"/>
+    <stop offset="100%" stop-color="#083828"/>
+  </linearGradient>
+  <linearGradient id="g-hair-shine" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0%" stop-color="#86DC57" stop-opacity="0.5"/>
+    <stop offset="60%" stop-color="#1ee8c5" stop-opacity="0.15"/>
+    <stop offset="100%" stop-color="#083828" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="g-eye-l" cx="0.38" cy="0.3" r="0.65">
+    <stop offset="0%" stop-color="#86DC57"/>
+    <stop offset="35%" stop-color="#1ee8c5"/>
+    <stop offset="100%" stop-color="#042E26"/>
+  </radialGradient>
+  <radialGradient id="g-eye-r" cx="0.62" cy="0.3" r="0.65">
+    <stop offset="0%" stop-color="#86DC57"/>
+    <stop offset="35%" stop-color="#1ee8c5"/>
+    <stop offset="100%" stop-color="#042E26"/>
+  </radialGradient>
+  <radialGradient id="g-bg" cx="0.5" cy="0.65" r="0.55">
+    <stop offset="0%" stop-color="#1ee8c5" stop-opacity="0.07"/>
+    <stop offset="100%" stop-color="#15191d" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="f-glow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur in="SourceGraphic" stdDeviation="2.5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="f-soft" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur in="SourceGraphic" stdDeviation="1.2" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <clipPath id="cp-main"><circle cx="160" cy="160" r="150"/></clipPath>
+  <clipPath id="cp-el"><ellipse cx="142" cy="185" rx="14" ry="11.5"/></clipPath>
+  <clipPath id="cp-er"><ellipse cx="178" cy="185" rx="14" ry="11.5"/></clipPath>
+</defs>
+
+<!-- Outer glow rings -->
+<circle cx="160" cy="160" r="158" fill="none" stroke="#86DC57" stroke-width="1" opacity="0.25" filter="url(#f-soft)"/>
+<circle cx="160" cy="160" r="154" fill="none" stroke="#1ee8c5" stroke-width="0.5" opacity="0.15"/>
+
+<!-- Background -->
+<circle cx="160" cy="160" r="150" fill="#15191d"/>
+<circle cx="160" cy="160" r="150" fill="url(#g-bg)"/>
+
+<g clip-path="url(#cp-main)">
+
+<!-- ===== JACKET / COLLAR ===== -->
+<path d="M 40 320 L 82 252 Q 118 268 160 266 Q 202 268 238 252 L 280 320 Z" fill="#1a1f24"/>
+<!-- Jacket fold -->
+<path d="M 82 252 L 118 272 Q 138 280 160 278 Q 182 280 202 272 L 238 252" fill="#262d34" stroke="#2e373f" stroke-width="1"/>
+<!-- Collar V-line -->
+<path d="M 118 272 L 142 285 L 160 282 L 178 285 L 202 272" fill="none" stroke="#86DC57" stroke-width="1.2" opacity="0.7" filter="url(#f-soft)"/>
+<!-- Jacket high collar left -->
+<path d="M 82 252 Q 94 242 108 245 L 118 272 Z" fill="#1f252b" stroke="#2e373f" stroke-width="0.5"/>
+<!-- Jacket high collar right -->
+<path d="M 238 252 Q 226 242 212 245 L 202 272 Z" fill="#1f252b" stroke="#2e373f" stroke-width="0.5"/>
+<!-- Circuit accent on collar -->
+<path d="M 148 282 L 143 290 M 160 282 L 160 292 M 172 282 L 177 290" stroke="#1ee8c5" stroke-width="0.8" opacity="0.5"/>
+<circle cx="143" cy="290" r="1.5" fill="#1ee8c5" opacity="0.4"/>
+<circle cx="160" cy="292" r="1.5" fill="#86DC57" opacity="0.4"/>
+<circle cx="177" cy="290" r="1.5" fill="#1ee8c5" opacity="0.4"/>
+
+<!-- ===== NECK ===== -->
+<path d="M 143 240 Q 141 255 143 265 L 177 265 Q 179 255 177 240 Z" fill="#F0DEC8"/>
+<!-- Neck shadow -->
+<path d="M 143 240 Q 143 255 145 265" stroke="#D4B090" stroke-width="0.8" fill="none" opacity="0.4"/>
+
+<!-- ===== HAIR BACK ===== -->
+<path d="
+  M 85 218
+  Q 80 170 90 128
+  Q 106 72 160 64
+  Q 214 72 230 128
+  Q 240 170 235 218
+  Q 220 158 215 132
+  Q 198 82 160 78
+  Q 122 82 105 132
+  Q 100 158 85 218 Z" fill="#083828"/>
+
+<!-- Hair side volume highlights -->
+<path d="M 125 82 Q 112 108 109 138 Q 118 112 128 92 Z" fill="#1ee8c5" opacity="0.18"/>
+<path d="M 195 82 Q 208 108 211 138 Q 202 112 192 92 Z" fill="#86DC57" opacity="0.14"/>
+
+<!-- ===== EARS ===== -->
+<path d="M 108 190 Q 102 180 103 192 Q 102 204 108 200 Q 112 196 110 192 Z" fill="#F0DEC8" stroke="#D4B090" stroke-width="0.5"/>
+<path d="M 212 190 Q 218 180 217 192 Q 218 204 212 200 Q 208 196 210 192 Z" fill="#F0DEC8" stroke="#D4B090" stroke-width="0.5"/>
+<!-- Inner ear subtle shadow -->
+<path d="M 108 190 Q 104 183 105 192 Q 104 200 108 198" fill="none" stroke="#D4A880" stroke-width="0.8" opacity="0.5"/>
+
+<!-- ===== FACE ===== -->
+<!-- Face shape: oval with slight anime pointed chin -->
+<path d="
+  M 112 170
+  Q 108 150 112 135
+  Q 122 112 160 108
+  Q 198 112 208 135
+  Q 212 150 208 170
+  Q 212 198 206 216
+  Q 192 242 160 246
+  Q 128 242 114 216
+  Q 108 198 112 170 Z" fill="#F4E4D2"/>
+<!-- Face shading - subtle shadow on jaw sides -->
+<path d="M 112 185 Q 109 200 114 216 Q 122 234 138 242" fill="none" stroke="#E0C8A8" stroke-width="8" opacity="0.2" stroke-linecap="round"/>
+<path d="M 208 185 Q 211 200 206 216 Q 198 234 182 242" fill="none" stroke="#E0C8A8" stroke-width="8" opacity="0.2" stroke-linecap="round"/>
+
+<!-- ===== HAIR FRONT / BANGS ===== -->
+<!-- Main hair front mass over forehead -->
+<path d="
+  M 85 185
+  Q 82 150 92 122
+  Q 108 76 160 70
+  Q 212 76 228 122
+  Q 238 150 235 185
+  Q 222 148 218 128
+  Q 202 86 160 82
+  Q 118 86 102 128
+  Q 98 148 85 185 Z" fill="#0D4535"/>
+<!-- Shine overlay -->
+<path d="
+  M 85 185
+  Q 82 150 92 122
+  Q 108 76 160 70
+  Q 212 76 228 122
+  Q 238 150 235 185
+  Q 222 148 218 128
+  Q 202 86 160 82
+  Q 118 86 102 128
+  Q 98 148 85 185 Z" fill="url(#g-hair-shine)"/>
+
+<!-- Bang pieces -->
+<!-- Left bang - longer piece sweeping down over forehead-left -->
+<path d="
+  M 100 148
+  Q 102 128 112 120
+  Q 122 116 128 128
+  Q 130 136 124 150
+  Q 116 162 108 162
+  Q 100 160 100 148 Z" fill="#0D4535"/>
+<path d="
+  M 100 148
+  Q 102 128 112 120
+  Q 122 116 128 128
+  Q 130 136 124 150
+  Q 116 162 108 162
+  Q 100 160 100 148 Z" fill="#1ee8c5" opacity="0.12"/>
+
+<!-- Center bang -->
+<path d="
+  M 143 108
+  Q 150 94 160 92
+  Q 170 94 177 108
+  Q 180 118 174 130
+  Q 168 138 160 136
+  Q 152 138 146 130
+  Q 140 118 143 108 Z" fill="#0A3A2C"/>
+
+<!-- Right bang piece -->
+<path d="
+  M 192 148
+  Q 190 128 200 120
+  Q 210 116 216 126
+  Q 220 136 216 150
+  Q 210 162 204 162
+  Q 196 162 192 148 Z" fill="#0D4535"/>
+<path d="
+  M 192 148
+  Q 190 128 200 120
+  Q 210 116 216 126
+  Q 220 136 216 150
+  Q 210 162 204 162
+  Q 196 162 192 148 Z" fill="#86DC57" opacity="0.1"/>
+
+<!-- Side hair strands falling past ears -->
+<path d="M 92 185 Q 86 200 88 220 Q 90 210 92 198 Z" fill="#0A3A2C"/>
+<path d="M 228 185 Q 234 200 232 220 Q 230 210 228 198 Z" fill="#0A3A2C"/>
+
+<!-- ===== EYEBROWS ===== -->
+<path d="M 127 162 Q 136 156 144 158" stroke="#1A4A30" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M 176 158 Q 184 156 193 162" stroke="#1A4A30" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<!-- Inner brow shadow -->
+<path d="M 127 162 Q 136 156 144 158" stroke="#0A2C1A" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+<path d="M 176 158 Q 184 156 193 162" stroke="#0A2C1A" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+
+<!-- ===== LEFT EYE ===== -->
+<!-- Outer ring / lash base -->
+<ellipse cx="142" cy="185" rx="15.5" ry="12.5" fill="#15191d"/>
+<!-- White of eye (sclera) -->
+<ellipse cx="142" cy="185" rx="14" ry="11.5" fill="#F8F0E8"/>
+<!-- Iris -->
+<ellipse cx="142" cy="185" rx="10" ry="9" fill="url(#g-eye-l)" clip-path="url(#cp-el)"/>
+<!-- Iris ring detail -->
+<ellipse cx="142" cy="185" rx="10" ry="9" fill="none" stroke="#1ee8c5" stroke-width="0.8" opacity="0.6" clip-path="url(#cp-el)"/>
+<!-- Pupil -->
+<ellipse cx="142" cy="185" rx="5.5" ry="5.5" fill="#08120E" clip-path="url(#cp-el)"/>
+<!-- Eye glow aura -->
+<ellipse cx="142" cy="185" rx="10" ry="9" fill="none" stroke="#1ee8c5" stroke-width="1.5" opacity="0.4" filter="url(#f-glow)" clip-path="url(#cp-el)"/>
+<!-- Lower iris glow tint -->
+<path d="M 128 191 Q 142 196 156 191 Q 142 193 128 191 Z" fill="#1ee8c5" opacity="0.25"/>
+<!-- Lashes top -->
+<path d="M 128 179 Q 142 174 156 179" stroke="#1a1f24" stroke-width="3" fill="none" stroke-linecap="round"/>
+<!-- Lash tips -->
+<line x1="129" y1="179" x2="126" y2="174" stroke="#1a1f24" stroke-width="2"/>
+<line x1="134" y1="175" x2="132" y2="170" stroke="#1a1f24" stroke-width="1.8"/>
+<line x1="150" y1="175" x2="152" y2="170" stroke="#1a1f24" stroke-width="1.8"/>
+<line x1="155" y1="179" x2="158" y2="174" stroke="#1a1f24" stroke-width="2"/>
+<!-- Lower lash line subtle -->
+<path d="M 129 192 Q 142 196 155 192" stroke="#1a1f24" stroke-width="1" fill="none" opacity="0.4"/>
+<!-- Shine highlights -->
+<ellipse cx="148" cy="179" rx="4.5" ry="3" fill="white" opacity="0.92"/>
+<ellipse cx="136" cy="190" rx="2" ry="1.5" fill="white" opacity="0.45"/>
+<circle cx="150" cy="183" r="1.2" fill="white" opacity="0.3"/>
+
+<!-- ===== RIGHT EYE ===== -->
+<!-- Outer ring / lash base -->
+<ellipse cx="178" cy="185" rx="15.5" ry="12.5" fill="#15191d"/>
+<!-- Sclera -->
+<ellipse cx="178" cy="185" rx="14" ry="11.5" fill="#F8F0E8"/>
+<!-- Iris -->
+<ellipse cx="178" cy="185" rx="10" ry="9" fill="url(#g-eye-r)" clip-path="url(#cp-er)"/>
+<!-- Iris ring -->
+<ellipse cx="178" cy="185" rx="10" ry="9" fill="none" stroke="#1ee8c5" stroke-width="0.8" opacity="0.6" clip-path="url(#cp-er)"/>
+<!-- Pupil -->
+<ellipse cx="178" cy="185" rx="5.5" ry="5.5" fill="#08120E" clip-path="url(#cp-er)"/>
+<!-- Eye glow -->
+<ellipse cx="178" cy="185" rx="10" ry="9" fill="none" stroke="#1ee8c5" stroke-width="1.5" opacity="0.4" filter="url(#f-glow)" clip-path="url(#cp-er)"/>
+<!-- Lower iris tint -->
+<path d="M 164 191 Q 178 196 192 191 Q 178 193 164 191 Z" fill="#1ee8c5" opacity="0.25"/>
+<!-- Lashes top -->
+<path d="M 164 179 Q 178 174 192 179" stroke="#1a1f24" stroke-width="3" fill="none" stroke-linecap="round"/>
+<!-- Lash tips -->
+<line x1="165" y1="179" x2="162" y2="174" stroke="#1a1f24" stroke-width="2"/>
+<line x1="170" y1="175" x2="168" y2="170" stroke="#1a1f24" stroke-width="1.8"/>
+<line x1="186" y1="175" x2="188" y2="170" stroke="#1a1f24" stroke-width="1.8"/>
+<line x1="191" y1="179" x2="194" y2="174" stroke="#1a1f24" stroke-width="2"/>
+<!-- Lower lash -->
+<path d="M 165 192 Q 178 196 191 192" stroke="#1a1f24" stroke-width="1" fill="none" opacity="0.4"/>
+<!-- Shine highlights -->
+<ellipse cx="184" cy="179" rx="4.5" ry="3" fill="white" opacity="0.92"/>
+<ellipse cx="172" cy="190" rx="2" ry="1.5" fill="white" opacity="0.45"/>
+<circle cx="186" cy="183" r="1.2" fill="white" opacity="0.3"/>
+
+<!-- ===== NOSE ===== -->
+<path d="M 157 208 Q 160 215 163 208" fill="none" stroke="#C89878" stroke-width="1.8" stroke-linecap="round" opacity="0.55"/>
+
+<!-- ===== MOUTH ===== -->
+<path d="M 148 226 Q 160 236 172 226" fill="none" stroke="#C07870" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M 152 230 Q 160 236 168 230" fill="#E8A898" opacity="0.35"/>
+
+<!-- ===== BLUSH ===== -->
+<ellipse cx="120" cy="202" rx="15" ry="8" fill="#FF9999" opacity="0.14"/>
+<ellipse cx="200" cy="202" rx="15" ry="8" fill="#FF9999" opacity="0.14"/>
+
+<!-- ===== HAIR ACCESSORIES ===== -->
+<!-- Circuit hairpin on right side of hair -->
+<line x1="208" y1="114" x2="222" y2="104" stroke="#86DC57" stroke-width="2" filter="url(#f-soft)"/>
+<!-- Pin gem -->
+<circle cx="225" cy="102" r="5.5" fill="#15191d" stroke="#86DC57" stroke-width="1.5" filter="url(#f-glow)"/>
+<circle cx="225" cy="102" r="3" fill="#86DC57" opacity="0.9"/>
+<!-- Sigma glyph -->
+<text x="225.5" y="105.5" font-size="5.5" fill="#15191d" font-family="Georgia, serif" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Σ</text>
+<!-- Circuit traces from pin -->
+<path d="M 230 102 L 238 97 L 238 90" stroke="#86DC57" stroke-width="1" fill="none" opacity="0.75" filter="url(#f-soft)"/>
+<path d="M 230 102 L 238 108 L 244 108" stroke="#1ee8c5" stroke-width="1" fill="none" opacity="0.6" filter="url(#f-soft)"/>
+<circle cx="238" cy="90" r="2" fill="#86DC57" opacity="0.7"/>
+<circle cx="244" cy="108" r="2" fill="#1ee8c5" opacity="0.6"/>
+<!-- More circuit detail -->
+<path d="M 238 90 L 244 90" stroke="#86DC57" stroke-width="0.8" opacity="0.5"/>
+<circle cx="246" cy="90" r="1.2" fill="#86DC57" opacity="0.5"/>
+
+<!-- Small circuit dots in hair top -->
+<circle cx="174" cy="80" r="1.8" fill="#86DC57" opacity="0.55"/>
+<circle cx="184" cy="78" r="1.2" fill="#1ee8c5" opacity="0.45"/>
+<line x1="174" y1="80" x2="184" y2="78" stroke="#86DC57" stroke-width="0.7" opacity="0.4"/>
+<circle cx="192" cy="80" r="1" fill="#86DC57" opacity="0.35"/>
+<line x1="184" y1="78" x2="192" y2="80" stroke="#1ee8c5" stroke-width="0.6" opacity="0.3"/>
+
+</g>
+
+<!-- Border ring -->
+<circle cx="160" cy="160" r="150" fill="none" stroke="#86DC57" stroke-width="1.5" opacity="0.35"/>
+<circle cx="160" cy="160" r="148" fill="none" stroke="#1ee8c5" stroke-width="0.5" opacity="0.2"/>
+
+</svg>

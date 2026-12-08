@@ -1,0 +1,36 @@
+{
+  "name": "4lpha-sol-web",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@scure/bip39": "1.5.4",
+    "@4lpha/phoenix-manual": "file:../packages/phoenix-manual",
+    "@ellipsis-labs/rise": "0.12.1",
+    "@solana/kit": "8.6.0",
+    "@wallet-standard/react": "1.0.3",
+    "@wallet-standard/ui-registry": "1.1.1",
+    "lightweight-charts": "5.2.1",
+    "next": "16.4.6",
+    "react": "19.2.9",
+    "react-dom": "19.2.9"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.30",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "oxlint": "1.96.0",
+    "typescript": "7.0.2",
+    "vitest": "4.1.12"
+  }
+}

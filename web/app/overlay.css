@@ -1,0 +1,50 @@
+/* App-level overlay rules for the design-system scrim (.fl-scrim) and the copilot drawer.
+   The design export draws these screens as standalone artboards; in the app they open
+   over the screen they belong to. */
+.fl-scrim.sol-overlay{overflow-y:auto;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);z-index:100;padding:40px 16px;animation:none}
+.sol-overlay>.fl-modal{margin:auto;max-width:520px;animation:sol-pop var(--dur-base,180ms) var(--ease-out,ease-out)}
+.sol-drawer{position:fixed;inset:0;z-index:100;display:flex;justify-content:flex-end;background:var(--overlay-scrim)}
+.sol-drawer>.sol-drawer__panel{width:min(440px,100vw);height:100%;max-height:100%;border-radius:0 !important;border-top:none !important;border-right:none !important;border-bottom:none !important;animation:sol-slide 220ms var(--ease-out,ease-out)}
+@keyframes sol-pop{from{transform:translateY(8px) scale(.985)}to{transform:none}}
+@keyframes sol-slide{from{transform:translateX(24px)}to{transform:none}}
+@media (max-width:640px){
+  .fl-scrim.sol-overlay{align-items:flex-end;padding:0}
+  .sol-overlay>.fl-modal{max-width:100%;min-width:0;overflow-x:auto;margin:0;border-radius:var(--radius-lg) var(--radius-lg) 0 0;border-bottom:none}
+}
+@media (prefers-reduced-motion:reduce){.sol-overlay>.fl-modal,.sol-drawer>.sol-drawer__panel{animation:none}}
+/* Trade market picker rows */
+.sol-mkrow{transition:background-color 120ms}
+.sol-mkrow:hover:not([aria-current]){background:var(--raised-2) !important}
+
+/* Trade terminal: fills the window like an exchange screen; the panels scroll inside. */
+.sol-trade-root{position:fixed;inset:0;overflow:hidden}
+.sol-trade-term{flex:1 1 0;min-height:0;grid-template-columns:minmax(0,1fr) 270px 330px}
+.sol-trade-chart{min-height:0;overflow:hidden}
+.sol-trade-term .sol-term__book{min-height:0;overflow:hidden}
+.sol-trade-term .sol-term__side{min-height:0;overflow-y:auto}
+.sol-book-side{flex:1 1 0;min-height:0;display:flex;flex-direction:column;overflow:hidden}
+.sol-book-side--asks{justify-content:flex-end}
+.sol-trade-activity{flex:0 0 160px;display:flex;flex-direction:column;min-height:0}
+.sol-trade-root .sol-ticker{position:static}
+@media (max-width:1200px){.sol-trade-term{grid-template-columns:minmax(0,1fr) 330px}}
+@media (max-width:960px),(max-height:620px){.sol-trade-root{position:static;min-height:100vh;overflow:visible}.sol-trade-term{flex:none;grid-template-columns:1fr}.sol-trade-chart{height:520px}.sol-trade-term .sol-term__side{overflow:visible}}
+.sol-trade-activity .sol-tab{white-space:nowrap}
+
+/* The design system zooms the whole app to 110 % (html{zoom:1.1}); inside a zoomed page,
+   100vh measures 110 % of the window, which left a blank strip under the footer. */
+:root{--app-zoom:1.1}
+[style*="min-height: 100vh"]{min-height:calc(100vh / var(--app-zoom)) !important}
+
+.sol-agent-root > .cd-term { flex: 1 0 auto; }
+.sol-agent-root > .sol-ticker { margin-top: auto; flex-shrink: 0; }
+.sol-chart-key { display: flex; align-items: center; gap: 12px; padding: 6px 12px; font-size: 11px; }
+.sol-switch-key { flex-wrap: wrap; color: var(--ink-2); }
+.sol-switch-key span { display: inline-flex; align-items: center; gap: 5px; }
+.sol-switch-key i { width: 11px; height: 9px; border-top: 2px solid currentColor; background: color-mix(in srgb, currentColor 22%, transparent); }
+@media (min-width: 961px) {
+  .sol-switch-settings { contain: size; align-self: stretch; min-height: 0; overflow-y: auto; }
+}
+.sol-mode-tabs { display: flex; gap: 22px; padding: 0 16px; overflow-x: auto; border-bottom: 1px solid var(--line-1); }
+.sol-mode-tabs .sol-tab { flex-shrink: 0; white-space: nowrap; text-decoration: none; }
+.sol-mode-tabs a.sol-tab:not(.fl-btn) { color: var(--text-muted); }
+.sol-mode-tabs a.sol-tab:not(.fl-btn):hover { color: var(--ink-1); }

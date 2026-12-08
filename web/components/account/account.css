@@ -1,0 +1,98 @@
+.account-top {display:grid;grid-template-columns:360px minmax(0,1fr)}
+.account-summary {display:flex;flex-direction:column;align-items:flex-start;padding:22px 24px;border-right:1px solid var(--line-1);gap:10px}
+.account-summary>.sol-dotted,.account-chart,.account-dates,.account-alltime,.account-legs small,.account-detail header,.account-detail small,.account-permissions {color:var(--ink-3)}
+.account-summary>.sol-dotted {font-size:12px}
+.account-summary>strong {font:700 34px/1 var(--font-sans);letter-spacing:-.02em}
+.account-summary>strong small {font-size:15px;color:var(--ink-3)}
+.account-alltime,.account-permissions {font-size:13px}
+.account-stats {align-self:stretch;display:grid;grid-template-columns:1fr 1fr;gap:16px 12px;border-top:1px solid var(--line-1);padding-top:18px;margin-top:12px}
+.account-stats>div,.account-agent-name>div {display:flex;flex-direction:column;gap:6px}
+.account-stats small,.account-agent-name small {font-size:11px;color:var(--ink-3)}
+.account-stats b {font-size:15px}
+.account-chart {display:flex;flex-direction:column;min-width:0;padding:18px 20px 36px;font-size:12px}
+.account-chart-head,.account-tabs,.account-actions,.account-permissions,.account-agent-name {display:flex;align-items:center}
+.account-chart-head {gap:4px}
+.account-chart-head b {margin-right:auto;color:var(--ink-1);font-size:14px}
+.account-chart-head button {height:26px;font-size:12px}
+.account-delta {display:flex;align-items:baseline;gap:8px;margin:10px 0 16px}
+.account-delta strong {font-size:18px}
+.account-plot {min-height:162px;margin-right:56px;position:relative;flex:1}
+.account-plot svg {width:100%;height:100%;position:absolute;inset:0}
+.account-gridline {position:absolute;width:100%;border-top:1px solid var(--line-1)}
+.account-gridline span {position:absolute;left:100%;width:56px;text-align:right;transform:translateY(-55%);font-size:10px}
+.account-dates {position:absolute;inset:calc(100% + 6px) 0 auto;display:flex;justify-content:space-between;font-size:10px}
+.account-plot>.account-empty {position:absolute;inset:0;display:grid;place-items:center}
+.account-tabs {gap:22px;padding:0 20px;border-bottom:1px solid var(--line-1)}
+.account-tab-list {display:flex;align-items:center;gap:18px;min-width:0;overflow-x:auto;scrollbar-width:thin}
+.account-tab-list .sol-tab {gap:6px;flex:none;white-space:nowrap;height:46px}
+.account-tab-list small {color:var(--ink-3);font-variant-numeric:tabular-nums}
+.account-tabs>a {margin-left:auto;flex:none;text-decoration:none}
+.account-scroll,.account-manual {overflow-x:auto}
+.account-table,.account-legs table {width:100%;border-collapse:collapse;font-size:13px}
+.account-table:has(.ac-td) {min-width:900px}
+.account-table>thead {font-size:12px;color:var(--ink-3)}
+.account-table>thead th:first-child,.account-table>tbody>tr>.ac-td:first-child {padding-left:20px}
+.account-table>thead th:last-child {text-align:right;padding-right:20px}
+.account-table>tbody>tr,.account-event,.account-legs tbody tr,.account-manual {border-top:1px solid var(--line-1)}
+.account-table td>small {display:block;font-size:11px}
+.account-agent-name {gap:10px}
+.account-actions {gap:6px;justify-content:flex-end}
+.account-empty {text-align:center;color:var(--ink-3);font-size:13px;padding:26px 12px}
+.account-detail {display:grid;gap:12px;background:rgb(255 255 255 / .015)}
+.account-detail,.account-manual {padding:16px 20px}
+.account-detail header,.account-legs header,.account-event {display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:12px}
+.account-detail header,.account-legs header {margin-bottom:10px;color:var(--ink-3)}
+.account-legs table {font-size:12px}
+.account-legs :is(td,th) {text-align:left;padding:8px 4px}
+.account-legs th {font-weight:500;color:var(--ink-3)}
+.account-legs :is(td,th):last-child {text-align:right}
+.account-event {padding:9px 0}.account-event small {text-align:right}
+.account-detail a {text-decoration:none}
+.account-permissions {padding:14px 20px;gap:14px;color:var(--ink-2)}
+.account-permissions>span {flex:1}
+@media(max-width:960px){.account-summary{border-right:0;border-bottom:1px solid var(--line-1)}}
+@media(max-width:600px){.account-tabs{gap:10px;padding:0 10px}.account-table{min-width:650px}.account-table:not(:has(.ac-td)) .account-empty{text-align:left;padding-left:20px}.account-permissions{flex-wrap:wrap}}
+.account-page .account-phoenix {gap:8px;text-decoration:none;padding-inline:10px;color:var(--ink-1)}
+.account-phoenix img {object-fit:contain}
+.account-phoenix svg {color:var(--ink-3)}
+.account-agent-empty {border-top:1px solid var(--line-1);color:var(--ink-3);font-size:12px;padding:14px 20px}
+.account-holdings {min-width:0;padding:0 16px}
+.account-group-title {margin:0;padding:12px 16px 6px;font-size:13px;font-weight:600}
+.account-holdings>header {display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--ink-1);margin-bottom:8px}
+.account-holdings>header small {font-variant-numeric:tabular-nums;color:var(--ink-3)}
+.account-detail>.account-holdings {padding-top:0}
+.account-holdings-history {padding-block:8px}
+.account-position-row {position:relative}
+.account-agent-table[data-public] .agent-summary-row{position:relative}
+.account-agent-table[data-public] .account-agent-link::after{content:"";position:absolute;inset:0}
+.account-agent-table[data-public] .agent-summary-row :is(button,a:not(.account-agent-link)){position:relative;z-index:1}
+.acct-table td .account-position-link {color:inherit;text-decoration:none}
+.acct-table td .account-agent-link {color:inherit;text-decoration:none}
+.acct-table td .account-agent-link:is(:hover,:focus-visible) {color:var(--brand);text-decoration:underline}
+.account-position-link::after {content:"";position:absolute;inset:0}
+.account-position-row .pnl-share-trigger {position:relative;z-index:1}
+.account-position-row:hover .account-position-link,.account-position-link:focus-visible {text-decoration:underline;color:var(--brand)}
+.account-detail {overflow:hidden}
+.account-run-events {min-width:0}
+.account-agent-table .grid-agents-wrap {margin:0}
+.account-agent-table .grid-agents-table {width:100%;min-width:970px}
+.account-agent-table .agent-summary-row td {padding-block:16px}
+.account-agent-table .grid-col-activity {width:auto}
+.account-agent-table .grid-agent-actions {align-items:center}
+.account-agent-table .agent-details-row>td {text-align:left;padding:0;white-space:normal}
+.account-agent-table .account-event small {display:inline-flex;align-items:center;gap:8px;flex:none}
+@media(max-width:960px){
+  .account-agent-table .grid-agents-table,.account-agent-table tbody {display:block;min-width:0}
+  .account-agent-table thead {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  .account-agent-table .agent-summary-row {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 18px;padding:16px;border-bottom:1px solid var(--line-1)}
+  .account-agent-table .agent-summary-row td {padding:0;border:0;text-align:left;min-width:0;white-space:normal}
+  .account-agent-table .agent-summary-row .grid-agent-pnl {justify-content:start}
+  .account-agent-table .agent-summary-row td[data-label]::before {content:attr(data-label);display:block;font-size:11px;color:var(--ink-3);margin-bottom:4px}
+  .account-agent-table .agent-summary-row td:first-child,.account-agent-table .agent-summary-row td[data-label="Last activity"],.account-agent-table .agent-summary-row td:last-child {grid-column:1/-1}
+  .account-agent-table .grid-agent-liq {display:flex;gap:12px}
+  .account-agent-table .agent-details-row,.account-agent-table .agent-details-row>td {display:block}
+}
+.account-spot {display:flex;gap:12px;color:var(--ink-2);font-size:12px;padding:8px 0}
+.account-permissions {padding:8px 0;border-top:1px solid var(--line-1);font-size:12px}
+@media(max-width:640px){.account-tab-list {gap:12px}.account-holdings .acct-wrap {scrollbar-width:thin}}
+@media(max-width:480px){.account-page .fl-header {gap:8px}.account-page .fl-header .fl-netbtn {padding-inline:8px}.account-page .fl-netbtn span,.account-page .fl-netbtn svg {display:none}.account-page>main {padding-inline:12px!important}.account-page .account-tabs {gap:8px}}

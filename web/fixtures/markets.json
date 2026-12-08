@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "symbol": "SOL",
+      "markPrice": "71.06",
+      "fundingRate1h": "0.0000125",
+      "fundingApr": "0.109",
+      "dayVolumeUsd": "2070000",
+      "openInterestUsd": "6400000",
+      "maxLeverage": 25,
+      "collateral": {
+        "accepted": true,
+        "symbol": "SOL",
+        "marginDiscountBps": 2000,
+        "perTraderCap": "1000",
+        "globalRoom": "42127"
+      },
+      "asOf": "2026-12-03T08:00:00Z"
+    },
+    {
+      "symbol": "BTC",
+      "markPrice": "51935",
+      "fundingRate1h": "0.0000130",
+      "fundingApr": "0.114",
+      "dayVolumeUsd": "2070000",
+      "openInterestUsd": "6400000",
+      "maxLeverage": 40,
+      "collateral": {
+        "accepted": true,
+        "symbol": "cbBTC",
+        "marginDiscountBps": 2000,
+        "perTraderCap": "1",
+        "globalRoom": "42127"
+      },
+      "asOf": "2026-12-03T08:00:00Z"
+    },
+    {
+      "symbol": "ETH",
+      "markPrice": "1529.0",
+      "fundingRate1h": "0.0000120",
+      "fundingApr": "0.105",
+      "dayVolumeUsd": "2070000",
+      "openInterestUsd": "6400000",
+      "maxLeverage": 25,
+      "collateral": {
+        "accepted": true,
+        "symbol": "wETH",
+        "marginDiscountBps": 2500,
+        "perTraderCap": "35",
+        "globalRoom": "42127"
+      },
+      "asOf": "2026-12-03T08:00:00Z"
+    },
+    {
+      "symbol": "HYPE",
+      "markPrice": "59.44",
+      "fundingRate1h": "-0.0000040",
+      "fundingApr": "-0.035",
+      "dayVolumeUsd": "2070000",
+      "openInterestUsd": "6400000",
+      "maxLeverage": 10,
+      "collateral": {
+        "accepted": true,
+        "symbol": "wHYPE",
+        "marginDiscountBps": 3500,
+        "perTraderCap": "1000",
+        "globalRoom": "42127"
+      },
+      "asOf": "2026-12-03T08:00:00Z"
+    }
+  ]
+}

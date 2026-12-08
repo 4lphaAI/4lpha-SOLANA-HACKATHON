@@ -1,0 +1,142 @@
+.manual-ticket .ticket-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px;
+  overflow: visible;
+}
+.manual-ticket .ticket-controls { padding: 12px 0 0; gap: 12px; }
+.manual-ticket .ticket-pricing { padding: 0; }
+.manual-ticket .ticket-card > p,
+.manual-ticket .ticket-card > .manual-actions,
+.manual-ticket .ticket-card > .manual-review { margin-inline: 0; }
+.design-available, .design-hint, .design-slip, .stop-title, .funding-meta, .funding-cost {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.design-available { color: var(--ink-2); font-size: 12px; line-height: 1; }
+.design-available strong, .design-available small { color: var(--ink-1); font-size: inherit; }
+.design-available small { color: var(--ink-2); font-weight: 500; }
+.design-available button, .funding-wallet button, .funding-wallet a, .funding-cost button {
+  border: 0; background: transparent; color: var(--ink-2); cursor: pointer;
+}
+.design-available button { padding: 0 3px; color: var(--ink-2); font: 17px/1 var(--font-sans); }
+.ticket-mode-line { gap: 8px; }
+.ticket-choice { position: relative; min-width: 0; }
+.choice-trigger, .leverage-trigger {
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+  border: 0; border-radius: 6px; background: transparent; color: var(--ink-1);
+  font: 600 13px/1 var(--font-sans); cursor: pointer; white-space: nowrap;
+}
+.choice-trigger { min-height: 26px; padding: 0 7px; }
+.choice-trigger i { width: 6px; height: 6px; border: solid var(--ink-2); border-width: 0 1.5px 1.5px 0; transform: translateY(-2px) rotate(45deg); }
+.choice-trigger[aria-expanded=true] i { transform: translateY(2px) rotate(225deg); }
+.ticket-mode-line .choice-trigger, .leverage-trigger {
+  width: 100%; height: 30px; border: 1px solid var(--line-2);
+  font-weight: 500; background: var(--surface-input);
+}
+.leverage-trigger[aria-expanded=true] { border-color: var(--brand-line); background: var(--raised-3); }
+.choice-options {
+  position: absolute; z-index: 12; top: calc(100% + 5px); left: 0; width: max-content;
+  max-width: min(220px, 70vw); min-width: 100%; padding: 4px; border: 1px solid var(--line-2);
+  border-radius: 10px; background: var(--raised-2); box-shadow: 0 8px 24px #0007;
+}
+.choice-options button {
+  width: 100%; min-height: 32px; padding: 7px 10px; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  text-align: left; color: var(--ink-1); font: 500 13px/1.2 var(--font-sans); border: 0; border-radius: 6px; background: transparent; cursor: pointer;
+}
+.choice-options button[aria-pressed=true], .choice-options button:not(:disabled):hover { background: var(--raised-3); }
+.choice-options button:disabled { color: var(--ink-3); cursor: not-allowed; }
+.choice-options small { display: block; padding-top: 3px; color: var(--ink-2); font: 400 11px/1.35 var(--font-sans); }
+.design-input {
+  display: flex; align-items: center; gap: 8px; min-width: 0; height: 38px;
+  padding: 0 8px 0 12px; border: 1px solid var(--line-2); border-radius: 8px; background: var(--surface-input);
+}
+.design-input:focus-within { border-color: var(--brand); box-shadow: 0 0 0 3px var(--brand-tint); }
+.design-input > label { position: relative; flex: 1; min-width: 0; height: 100%; }
+.design-input > label > span { position: absolute; left: 0; top: 50%; transform: translateY(-50%); color: var(--ink-2); font: 500 13px/1 var(--font-sans); pointer-events: none; }
+.design-input > label:focus-within > span, .design-input > label[data-filled=true] > span { top: 4px; transform: none; font-size: 10px; }
+.design-input input, .slip-box input {
+  width: 100%; min-width: 0; border: none; outline: none; box-shadow: none; color: var(--ink-1); background: transparent;
+  font: 500 14px/1 var(--font-sans); font-variant-numeric: tabular-nums;
+}
+.design-input input { box-sizing: border-box; height: 100%; padding: 12px 0 0; }
+.design-input > small { color: var(--ink-2); font-size: 12px; }
+.design-input .choice-options { left: auto; right: 0; }
+.design-margin, .design-options, .design-stops { display: grid; gap: 8px; }
+.design-hint, .funding-meta { justify-content: space-between; flex-wrap: wrap; color: var(--ink-2); font-size: 11px; }
+.design-range { padding: 0 7px; cursor: pointer; touch-action: none; user-select: none; }
+.design-range[data-disabled=true] { cursor: default; touch-action: auto; }
+.range-bed { height: 18px; position: relative; }
+.range-track { position: absolute; top: 8px; width: 100%; height: 2px; background: var(--line-2); }
+.range-track i { display: block; height: 100%; background: var(--brand); }
+.range-track b, .range-thumb { position: absolute; top: 50%; box-sizing: border-box; }
+.range-track b { width: 8px; height: 8px; transform: translate(-50%,-50%) rotate(45deg); border: 1px solid var(--line-3); border-radius: 1px; background: var(--raised-3); }
+.range-track b[data-filled=true] { background: var(--brand); border-color: var(--brand); }
+.range-thumb { transform: translate(-50%,-50%); width: 14px; height: 14px; border: 2px solid var(--brand); border-radius: 50%; background: var(--void); box-shadow: 0 0 0 3px var(--brand-tint); }
+.range-bed input { position: absolute; inset: -4px -7px; width: calc(100% + 14px); height: 26px; margin: 0; opacity: 0; cursor: pointer; }
+.design-range:focus-within .range-thumb { outline: 2px solid var(--ink-1); outline-offset: 2px; }
+.design-range[data-disabled=true] { opacity: .6; }
+.range-labels { height: 12px; position: relative; margin-top: 3px; }
+.range-labels span { position: absolute; white-space: nowrap; transform: translateX(-50%); color: var(--ink-3); font: 500 10px/1 var(--font-sans); }
+.range-labels span:first-child { transform: translateX(-6px); }
+.range-labels span:last-child { transform: translateX(calc(-100% + 6px)); }
+.range-labels span[data-filled=true] { color: var(--ink-1); }
+.design-options { gap: 10px; }
+.design-options .ticket-option { font-size: 12px; gap: 8px; }
+.design-slip { justify-content: space-between; }
+.design-options .ticket-option input {
+  appearance: none; display: inline-grid; place-content: center; width: 14px; height: 14px;
+  border: 1px solid var(--ink-3); border-radius: 4px; background: transparent; cursor: pointer;
+}
+.design-options .ticket-option input:checked { background: var(--brand); border-color: var(--brand); }
+.design-options .ticket-option input:checked::before {
+  content: ''; width: 7px; height: 4px; border: solid var(--ink-inverse); border-width: 0 0 2px 2px; transform: translateY(-1px) rotate(-45deg);
+}
+.slip-box { display: flex; align-items: center; gap: 3px; padding: 4px 6px; color: var(--ink-2); background: var(--surface-input); border: 1px solid var(--line-2); border-radius: 5px; }
+.slip-box input { width: 38px; text-align: right; font-size: 12px; }
+/* Take profit and stop loss side by side; each trigger menu opens inward from the column's right edge. */
+.design-stops { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.stop-title { justify-content: space-between; margin-bottom: 4px; color: var(--ink-2); font: 500 12px/1 var(--font-sans); }
+.stop-title .choice-options { left: auto; right: 0; max-width: 190px; }
+.stop-title .choice-trigger { font-size: 11px; min-height: 20px; }
+.funding-design { box-sizing: border-box; width: min(440px, calc(100vw - 24px)); padding: 0 20px 20px; border-radius: 14px; box-shadow: 0 24px 64px #0009; }
+.funding-design[open] { display: flex; flex-direction: column; gap: 16px; }
+.funding-design .manual-funding-header { min-height: 52px; border-bottom: 1px solid var(--line-1); }
+.funding-design .manual-funding-header h2 { font-size: 15px; }
+.funding-design .manual-funding-header .funding-tab { display: flex; align-items: center; align-self: stretch; gap: 8px; border-bottom: 2px solid var(--brand); padding: 0 2px; margin-bottom: -1px; font: 600 14px/1 var(--font-sans); }
+.funding-design .manual-funding-header button { width: 28px; height: 28px; padding: 0; font: 400 23px/1 var(--font-sans); }
+.funding-wallet { display: flex; align-items: center; gap: 8px; padding: 14px 16px; background: var(--raised-2); border-radius: 10px; }
+.funding-wallet strong { flex: 1; font: 600 13px/1.3 var(--font-sans); }
+.funding-wallet a, .funding-wallet button { display: inline-flex; padding: 3px; }
+.funding-wallet svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.5px; }
+.funding-design p, .funding-design label { margin: 0; }
+.funding-amount { display: grid; gap: 8px; }
+.funding-amount > label { color: var(--ink-1); font: 600 13px/1 var(--font-sans); }
+.funding-input-row { display: flex; align-items: center; gap: 10px; height: 48px; padding: 0 8px; border-radius: 10px; background: var(--raised-2); border: 1px solid var(--line-2); }
+.funding-input-row:focus-within { border-color: var(--brand); }
+.funding-input-row .choice-trigger { background: var(--raised-3); border-radius: 99px; height: 30px; }
+.funding-input-row input { flex: 1; width: 100%; min-width: 0; padding: 0; border: 0; outline: 0; box-shadow: none; background: transparent; color: var(--ink-1); text-align: right; font: 500 16px/1 var(--font-sans); }
+.funding-max { background: var(--raised-3); color: var(--ink-1); height: 24px; border: 0; border-radius: 4px; padding: 0 8px; font: 600 11px/1 var(--font-sans); cursor: pointer; }
+.funding-meta { font-size: 12px; }
+.funding-cost { align-items: flex-start; justify-content: space-between; font-size: 12px; color: var(--ink-2); }
+.funding-cost summary { cursor: pointer; }
+.funding-cost p { margin-top: 6px; font-size: 12px; }
+.funding-cost button { padding: 0; font: 500 12px/1.4 var(--font-sans); }
+.funding-design .funding-refresh, .design-available button {
+  display: inline-grid; place-items: center; flex: none; width: 24px; height: 24px;
+  padding: 0; border: 0; border-radius: 4px; background: transparent; color: var(--ink-2); cursor: pointer;
+}
+.funding-design .funding-refresh:hover, .design-available button:hover { color: var(--ink-1); background: var(--raised-3); }
+.design-available button { width: 14px; height: 14px; }
+.trade-confirmation.fl-toast {
+  position: fixed; z-index: 100; right: max(12px, env(safe-area-inset-right));
+  bottom: max(12px, env(safe-area-inset-bottom)); width: max-content; max-width: calc(100vw - 24px);
+  padding: 9px 10px; gap: 8px; border-radius: 8px; align-items: flex-start;
+}
+.trade-confirmation strong, .trade-confirmation a { display: block; font: 600 12px/1.4 var(--font-sans); }
+.trade-confirmation a { color: var(--brand); font-size: 11px; font-weight: 500; }
+.trade-confirmation button { border: 0; padding: 0 3px; background: transparent; color: var(--ink-2); font-size: 18px; line-height: 1; cursor: pointer; }
+.funding-design > .fl-btn--primary { width: 100%; height: 44px; margin: 0; border-radius: 10px; }
+.funding-design > .fl-btn--primary:disabled { background: var(--raised-2); color: var(--ink-3); opacity: 1; }

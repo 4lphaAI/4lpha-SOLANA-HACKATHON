@@ -1,0 +1,10 @@
+{ "data": { "ok": true, "errors": [], "normalized": { "strategyId": "neutral-carry", "market": "SOL", "preset": "standard", "params": { "bufferBps": 2000 }, "amountMicro": "100000000" },
+  "summary": ["Swaps about 80 USDC into SOL inside your Phoenix account.", "Shorts the same amount of SOL.", "Keeps 20 USDC as a buffer."],
+  "permissions": [
+    { "kind": "allow", "text": "Trade the SOL perpetual on Phoenix from your account." },
+    { "kind": "allow", "text": "Swap between USDC and SOL inside your Phoenix account. 4lpha sets a slippage limit on every swap; the chain does not enforce it." },
+    { "kind": "allow", "text": "Keep at least 20 USDC of your deposit as a safety buffer." },
+    { "kind": "deny", "text": "Withdraw funds from your Phoenix account. Only your wallet can." },
+    { "kind": "info", "text": "You can revoke this at any time, on-chain, from your wallet." }
+  ],
+  "minimums": { "amountMicro": "50000000" }, "warnings": [] } }

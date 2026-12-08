@@ -1,0 +1,28 @@
+{
+  "asks": [
+    { "price": "71.17", "size": "8.0", "total": "160.5", "depth": "100%" },
+    { "price": "71.16", "size": "34.2", "total": "152.5", "depth": "95%" },
+    { "price": "71.15", "size": "3.5", "total": "118.3", "depth": "74%" },
+    { "price": "71.14", "size": "3.5", "total": "114.8", "depth": "72%" },
+    { "price": "71.13", "size": "7.6", "total": "111.3", "depth": "69%" },
+    { "price": "71.12", "size": "28.3", "total": "103.7", "depth": "65%" },
+    { "price": "71.11", "size": "25.9", "total": "75.4", "depth": "47%" },
+    { "price": "71.10", "size": "17.0", "total": "49.5", "depth": "31%" },
+    { "price": "71.09", "size": "12.7", "total": "32.5", "depth": "20%" },
+    { "price": "71.08", "size": "17.8", "total": "19.8", "depth": "12%" },
+    { "price": "71.07", "size": "2.0", "total": "2.0", "depth": "1%" }
+  ],
+  "bids": [
+    { "price": "71.05", "size": "24.3", "total": "24.3", "depth": "15%" },
+    { "price": "71.04", "size": "21.7", "total": "46.0", "depth": "29%" },
+    { "price": "71.03", "size": "6.1", "total": "52.2", "depth": "33%" },
+    { "price": "71.02", "size": "8.4", "total": "60.6", "depth": "38%" },
+    { "price": "71.01", "size": "25.6", "total": "86.2", "depth": "54%" },
+    { "price": "71.00", "size": "2.5", "total": "88.7", "depth": "55%" },
+    { "price": "70.99", "size": "2.9", "total": "91.6", "depth": "57%" },
+    { "price": "70.98", "size": "8.0", "total": "99.6", "depth": "62%" },
+    { "price": "70.97", "size": "10.0", "total": "109.7", "depth": "68%" },
+    { "price": "70.96", "size": "12.1", "total": "121.8", "depth": "76%" },
+    { "price": "70.95", "size": "4.4", "total": "126.2", "depth": "79%" }
+  ]
+}

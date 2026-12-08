@@ -1,0 +1,38 @@
+.wrap { position: relative; display: inline-flex; }
+.wrap :global(.sw-bar__new) { gap: var(--space-3); }
+
+.pop {
+  position: absolute;
+  right: 0;
+  top: calc(100% + var(--space-3));
+  z-index: 60;
+  width: min(576px, calc(100vw - 24px));
+  box-sizing: border-box;
+  padding: var(--space-6);
+  border: 1px solid var(--line-2);
+  border-radius: var(--radius-lg);
+  background: var(--raised);
+  box-shadow: var(--shadow-pop);
+}
+.head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: var(--space-5); }
+.title { font: var(--weight-semibold) var(--text-sm) / 1 var(--font-sans); color: var(--ink-1); }
+.fine { font: 400 11px/1 var(--font-mono); letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-subtle); }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, 168px); justify-content: center; gap: var(--space-6) 12px; }
+.opt { all: unset; box-sizing: border-box; display: flex; flex-direction: column; gap: var(--space-3); cursor: pointer; border-radius: var(--radius-md); }
+.opt:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; }
+.thumb { position: relative; display: block; width: 168px; height: 106px; overflow: hidden; border-radius: 10px; box-shadow: 0 0 0 1px var(--line-2); transition: box-shadow 160ms ease; }
+.opt:hover .thumb { box-shadow: 0 0 0 1px var(--line-3); }
+.on .thumb { box-shadow: 0 0 0 2px var(--brand); }
+/* A full-size backdrop drawn at 14 % so the preview matches what the pane will show. */
+.scale { position: absolute; left: 0; top: 0; width: 1200px; height: 760px; transform: scale(0.14); transform-origin: 0 0; }
+.label { font: var(--weight-medium) var(--text-xs) / 1 var(--font-sans); color: var(--ink-2); }
+.on .label { color: var(--ink-1); }
+
+/* Narrow screens: the picker becomes a full-width sheet under the bar, and the button keeps only its icon. */
+@media (max-width: 760px) {
+  .pop { position: fixed; left: 12px; right: 12px; top: 116px; width: auto; max-height: calc(100dvh - 132px); overflow-y: auto; }
+}
+@media (max-width: 560px) {
+  .lbl { display: none; }
+}

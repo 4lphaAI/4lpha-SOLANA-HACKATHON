@@ -1,0 +1,23 @@
+.section { width: 100%; min-width: 0; margin-top: 14px; }
+.section:first-child { margin-top: 0; }
+.heading { margin: 0 0 12px; text-align: center; font: 600 14px/1.3 var(--font-sans); }
+.list { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.card {
+  position: relative; display: grid; gap: 10px; width: 280px; max-width: 100%;
+  box-sizing: border-box; padding: 12px 14px; border: 1px solid var(--line-2);
+  border-radius: 10px; background: var(--raised); color: var(--ink-1); text-align: left;
+}
+.card:hover { border-color: var(--border-card-hover); }
+.header, .performance { display: flex; align-items: center; gap: 9px; }
+.identity { min-width: 0; flex: 1; }
+.card .title { color: inherit; font: 600 14px/1.2 var(--font-sans); text-decoration: none; }
+.title::after { content: ""; position: absolute; inset: 0; border-radius: 10px; }
+.title:focus-visible::after { outline: 2px solid var(--brand); outline-offset: 2px; }
+.setup { margin-top: 3px; color: var(--ink-3); font: 500 11px/1.3 var(--font-sans); overflow-wrap: anywhere; }
+.hire { position: relative; z-index: 1; flex-shrink: 0; }
+.performance { justify-content: space-between; }
+.spark { width: 38%; height: 30px; }
+.stats { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 6px; }
+.figure { display: flex; min-width: 0; flex-direction: column; align-items: flex-start; gap: 3px; font-variant-numeric: tabular-nums; }
+.figure strong { font: 700 20px/1.1 var(--font-sans); }
+.figure b { font: 600 13px/1.2 var(--font-sans); }

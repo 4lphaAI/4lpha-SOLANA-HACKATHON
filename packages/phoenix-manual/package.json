@@ -1,0 +1,8 @@
+{
+  "name": "@4lpha/phoenix-manual",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./index.ts", "./deposit": "./deposit.ts", "./solflare-order": "./solflare-order.ts", "./solflare-owner-op": "./solflare-owner-op.ts", "./solflare-swap": "./solflare-swap.ts", "./wallet-guards": "./wallet-guards.ts" },
+  "peerDependencies": { "@ellipsis-labs/rise": "0.12.1", "@solana/kit": "8.6.0" }
+}

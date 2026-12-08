@@ -1,0 +1,634 @@
+.manual-ticket {
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px;
+  min-width: 0;
+  color: var(--ink-1);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.ticket-card,
+.ticket-account {
+  min-width: 0;
+  background: #161b1f;
+  border: 1px solid var(--line-1);
+  border-radius: 10px;
+}
+.ticket-card {
+  overflow: hidden;
+}
+.ticket-fields {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.ticket-types {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #14191d;
+  border-bottom: 1px solid var(--line-1);
+}
+.ticket-types button {
+  height: 34px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: var(--ink-3);
+  font: 600 12px var(--font-sans);
+  cursor: pointer;
+}
+.ticket-types button[aria-pressed='true'] {
+  color: var(--ink-1);
+  border-color: var(--brand);
+  background: #20272b;
+}
+.ticket-controls {
+  padding: 12px 12px 0;
+  display: grid;
+  gap: 9px;
+}
+.ticket-available,
+.ticket-mode,
+.ticket-leverage-value,
+.ticket-rate,
+.ticket-account-heading,
+.ticket-account dl > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.ticket-available {
+  font-size: 11px;
+  color: var(--ink-2);
+}
+.ticket-available strong {
+  color: var(--ink-1);
+  font-family: var(--font-mono);
+}
+.ticket-available small {
+  font-family: var(--font-sans);
+  font-size: 10px;
+  color: var(--ink-3);
+}
+.ticket-mode-line,
+.ticket-stops,
+.ticket-directions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+.ticket-mode,
+.ticket-leverage-value {
+  background: #242b30;
+  border-radius: 5px;
+  min-height: 28px;
+  padding: 0 7px;
+  font-size: 10px;
+  color: var(--ink-2);
+}
+.ticket-mode select,
+.ticket-leverage-value output {
+  color: var(--ink-1);
+  font: 600 12px var(--font-mono);
+}
+.ticket-mode select {
+  border: 0;
+  min-width: 0;
+  width: 66px;
+  background: #242b30;
+  cursor: pointer;
+}
+.ticket-slider {
+  display: grid;
+  gap: 4px;
+}
+.ticket-slider input {
+  appearance: none;
+  height: 4px;
+  border: 0;
+  border-radius: 4px;
+  width: 100%;
+  margin: 5px 0;
+  cursor: pointer;
+}
+.ticket-slider input::-webkit-slider-thumb {
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--brand);
+  border-radius: 50%;
+  background: #18261b;
+}
+.ticket-slider input::-moz-range-thumb {
+  width: 9px;
+  height: 9px;
+  border: 2px solid var(--brand);
+  border-radius: 50%;
+  background: #18261b;
+}
+.ticket-slider > div {
+  display: flex;
+  justify-content: space-between;
+  color: var(--ink-3);
+  font: 10px var(--font-mono);
+}
+.ticket-amount {
+  display: block;
+  background: #242b30;
+  border: 1px solid var(--line-2);
+  border-radius: 6px;
+  padding: 5px 9px;
+  min-width: 0;
+}
+.ticket-amount:focus-within {
+  border-color: var(--brand);
+}
+.ticket-amount-label {
+  display: block;
+  font-size: 10px;
+  line-height: 1.35;
+  color: var(--ink-2);
+}
+.ticket-amount-value {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.ticket-amount-value input {
+  min-width: 0;
+  width: 100%;
+  height: 23px;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  color: var(--ink-1);
+  font: 500 15px var(--font-mono);
+  padding: 0;
+}
+.ticket-currency {
+  font: 600 11px var(--font-sans);
+  color: var(--ink-2);
+}
+.ticket-slip {
+  color: var(--ink-2);
+  font-size: 11px;
+}
+.ticket-slip summary {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 22px;
+  list-style: none;
+}
+.ticket-slip summary::-webkit-details-marker {
+  display: none;
+}
+.ticket-slip summary:before {
+  content: '▸';
+  color: var(--ink-3);
+  width: 9px;
+}
+.ticket-slip[open] summary:before {
+  content: '▾';
+}
+.ticket-slip summary strong {
+  margin-left: auto;
+  font: 500 11px var(--font-mono);
+  color: var(--ink-1);
+}
+.ticket-option {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ink-2);
+  font-size: 11px;
+  cursor: pointer;
+}
+.ticket-option input {
+  width: 12px;
+  height: 12px;
+  margin: 0;
+  accent-color: var(--brand);
+}
+.ticket-pricing {
+  padding: 12px;
+}
+.ticket-direction {
+  min-width: 0;
+  min-height: 37px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font: 600 12px var(--font-sans);
+  cursor: pointer;
+}
+.ticket-direction.buy {
+  background: #197653;
+  color: #f1fff7;
+}
+.ticket-direction.sell {
+  background: #a63745;
+  color: #fff4f4;
+}
+.ticket-direction:disabled {
+  cursor: default;
+}
+.ticket-direction.buy:disabled {
+  color: #65d8ab;
+  background: #183c31;
+  border-color: #26503f;
+}
+.ticket-direction.sell:disabled {
+  color: #f28a96;
+  background: #41262b;
+  border-color: #58323a;
+}
+.ticket-direction small {
+  font: 500 10px var(--font-mono);
+}
+.ticket-direction:not(:disabled):hover {
+  filter: brightness(1.14);
+}
+.ticket-entry {
+  margin-top: 7px;
+}
+.ticket-metrics {
+  table-layout: fixed;
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 10px;
+  line-height: 1.35;
+}
+.ticket-metrics th,
+.ticket-metrics td {
+  padding: 3px 0;
+}
+.ticket-metrics th:first-child {
+  width: 38%;
+  text-align: left;
+  color: var(--ink-2);
+  font: 400 11px var(--font-sans);
+}
+.ticket-metrics th:not(:first-child),
+.ticket-metrics td {
+  text-align: right;
+  font: 500 11px var(--font-mono);
+  overflow-wrap: anywhere;
+}
+.ticket-metrics thead {
+  border-bottom: 1px solid var(--line-1);
+}
+.ticket-metrics thead th {
+  padding-bottom: 5px;
+}
+.ticket-metrics .buy-ink {
+  color: var(--profit);
+}
+.ticket-metrics .sell-ink {
+  color: var(--loss);
+}
+.ticket-rate {
+  margin-top: 4px;
+  border-top: 1px solid var(--line-1);
+  padding-top: 6px;
+  color: var(--ink-2);
+  font-size: 11px;
+}
+.ticket-rate strong {
+  font: 500 11px var(--font-mono);
+}
+.ticket-card > p,
+.ticket-card > .manual-review,
+.ticket-card > .manual-actions {
+  margin: 7px 12px;
+}
+.manual-ticket .ticket-caption {
+  font-size: 10px;
+  color: var(--ink-3);
+  margin: 6px 0 0;
+}
+.ticket-estimate-error {
+  color: var(--warn);
+}
+.manual-actions {
+  display: grid;
+  gap: 6px;
+  padding-bottom: 5px;
+}
+.ticket-account {
+  padding: 10px 12px;
+}
+.ticket-account-heading {
+  font-size: 12px;
+  color: var(--ink-1);
+  margin-bottom: 5px;
+}
+.ticket-account-heading .fl-btn {
+  min-height: 25px;
+  height: 25px;
+}
+.ticket-account-toggle {color:var(--ink-1);border:0;background:none;padding:0;cursor:pointer;font:600 12px var(--font-sans);}
+.ticket-account-toggle span {color:var(--ink-3);font-size:10px;margin-left:3px;}
+.ticket-entry:first-child {margin-top:0;}
+.ticket-account dl {
+  margin: 0;
+}
+.ticket-account dl > div {
+  padding: 4px 0;
+  font-size: 11px;
+}
+.ticket-account dt {
+  color: var(--ink-2);
+}
+.ticket-account dd {
+  margin: 0;
+  font-family: var(--font-mono);
+  text-align: right;
+}
+.sol-trade-term > .ticket-panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+.ticket-panel-tabs {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 0 16px;
+  flex: none;
+  border-bottom: 1px solid var(--line-1);
+}
+.ticket-panel-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 0;
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  overscroll-behavior: contain;
+}
+.ticket-panel-content[hidden] {
+  display: none;
+}
+.ticket-panel-content > .manual-ticket {
+  flex: 0 0 auto;
+  padding: 0;
+}
+.ticket-panel-content { padding: 8px; }
+.ticket-copilot-content { display:flex;flex:1;flex-direction:column;gap:14px;min-width:0; }
+.ticket-panel > .ticket-account {
+  flex: none;
+  margin: 0 8px 8px;
+}
+.ticket-margin-allocation {
+  display: grid;
+  gap: 5px;
+}
+.ticket-margin-allocation > label {
+  font-size: 11px;
+  color: var(--ink-2);
+}
+.ticket-margin-allocation .fl-input {
+  height: 38px;
+  font-family: var(--font-mono);
+}
+@media (min-width: 1201px) and (min-height: 621px) {
+  .sol-trade-root .sol-trade-term {
+    grid-template-columns: minmax(0, 1fr) 250px 6px clamp(340px, var(--trade-ticket, clamp(365px, 28vw, 440px)), calc(100% - 576px));
+  }
+}
+@media (min-width: 961px) and (max-width: 1200px) and (min-height: 621px) {
+  .sol-trade-root .sol-trade-term {
+    grid-template-columns: minmax(0, 1fr) 6px clamp(340px, var(--trade-ticket, clamp(340px, 38vw, 410px)), calc(100% - 326px));
+  }
+}
+@media (max-width: 960px), (max-height: 620px) {
+  .sol-trade-term > .ticket-panel {
+    height: clamp(570px, 85svh, 800px);
+  }
+}
+@media (min-width: 961px) and (max-height: 900px) {
+  .manual-ticket {
+    padding: 6px;
+    gap: 6px;
+  }
+  .ticket-controls {
+    gap: 6px;
+  }
+  .ticket-pricing {
+    padding-top: 9px;
+  }
+}
+.manual-activity button {
+  background: var(--raised-2);
+  color: var(--ink-1);
+  border: 1px solid var(--line-2);
+  border-radius: 5px;
+  padding: 8px;
+}
+.manual-review {
+  border: 1px solid var(--line-2);
+  padding: 10px;
+  border-radius: 6px;
+}
+.manual-ticket p {
+  font-size: 12px;
+  line-height: 1.45;
+  margin: 3px 0;
+}
+.manual-ticket [role='alert'] {
+  color: var(--warn);
+}
+.manual-activity {
+  overflow: auto;
+  padding: 10px 16px;
+  font-size: 12px;
+  color: var(--ink-2);
+}
+.manual-activity > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 3px 0;
+}
+.manual-funding {
+  width: min(400px, calc(100vw - 32px));
+  max-height: 90dvh;
+  overflow: auto;
+  margin: auto;
+  padding: 20px;
+  background: var(--raised);
+  color: var(--ink-1);
+  border: 1px solid var(--line-2);
+  border-radius: 12px;
+}
+.manual-funding::backdrop {
+  background: rgb(0 0 0 / 0.6);
+}
+.manual-funding-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.manual-funding h2 {
+  font-size: 18px;
+  margin: 0;
+}
+.manual-funding p,
+.manual-funding label {
+  font-size: 13px;
+  line-height: 1.5;
+}
+.manual-funding p {
+  color: var(--ink-2);
+  margin: 10px 0;
+}
+.manual-funding label {
+  display: grid;
+  gap: 6px;
+  margin: 16px 0 4px;
+}
+.manual-funding input {
+  padding: 9px;
+  background: var(--raised-2);
+  color: var(--ink-1);
+  border: 1px solid var(--line-2);
+  border-radius: 5px;
+}
+.manual-funding [role='alert'] {
+  color: var(--warn);
+}
+.manual-funding > .fl-btn--primary {
+  width: 100%;
+  margin-top: 8px;
+}
+@media (min-width: 961px) and (max-height: 1050px) {
+  .ticket-controls {gap:5px;padding-top:8px;}
+  .ticket-slider {display:grid;grid-template-columns:20px minmax(0,1fr) 28px;align-items:center;gap:5px;margin:3px 0;}
+  .ticket-slider input {grid-column:2;grid-row:1;}
+  .ticket-slider > div {display:contents;}
+  .ticket-slider span:first-child {grid-column:1;grid-row:1;}
+  .ticket-slider span:last-child {grid-column:3;grid-row:1;text-align:right;}
+  .ticket-account dl {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 12px;}
+  .ticket-account dl>div {flex-wrap:wrap;padding:2px 0;}
+  .ticket-pricing {padding-top:8px;}
+  .ticket-metrics {margin-top:6px;}
+  .ticket-metrics th,.ticket-metrics td {padding-top:2px;padding-bottom:2px;}
+}
+
+/* Account tables (positions, open orders, history): display only. */
+.manual-activity > .acct-wrap { display: block; padding: 0; }
+.acct-wrap { overflow-x: auto; margin: 0 -16px; }
+.acct-table { width: 100%; min-width: 860px; border-collapse: collapse; font-size: 12px; font-variant-numeric: tabular-nums; }
+.acct-table th { padding: 8px 16px; color: var(--ink-3); font-weight: 500; text-align: right; white-space: nowrap; border-bottom: 1px solid var(--line-1); }
+.acct-table td { padding: 9px 16px; color: var(--ink-1); text-align: right; white-space: nowrap; border-bottom: 1px solid var(--line-1); }
+.acct-table .acct-l { text-align: left; }
+.acct-table tbody tr:hover td { background: var(--raised-1, rgba(255, 255, 255, 0.02)); }
+.acct-table td.acct-empty { text-align: left; color: var(--ink-3); border-bottom: none; padding: 14px 16px; }
+.acct-table td small { color: inherit; opacity: 0.8; font-size: 11px; }
+.acct-symbol { font-weight: 600; color: var(--ink-1); }
+.acct-market-mark {display:inline-flex;vertical-align:middle;margin-right:10px;margin-block:2px 4px}
+.acct-badge { display: inline-block; margin-left: 6px; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: 600; line-height: 1.2; color: var(--ink-2); background: var(--raised-2); }
+.acct-badge.acct-long { color: var(--profit); background: color-mix(in srgb, var(--profit) 14%, transparent); }
+.acct-badge.acct-short { color: var(--loss); background: color-mix(in srgb, var(--loss) 14%, transparent); }
+.acct-up { color: var(--profit) !important; }
+.acct-down { color: var(--loss) !important; }
+.acct-tpsl span { display: block; color: var(--ink-2); font-size: 11px; line-height: 1.4; }
+.acct-time { color: var(--ink-2) !important; }
+.acct-table td a { color: var(--ink-2); text-decoration: underline; text-underline-offset: 2px; }
+.acct-table td button, .acct-more { padding: 4px 10px !important; font-size: 12px; }
+.acct-more { margin-top: 10px; }
+.acct-note { margin: 4px 0; color: var(--ink-3); }
+
+/* Order review before Sign (Phoenix-style summary in 4lpha tokens). */
+.order-review { border: 1px solid var(--line-2); border-radius: 10px; background: var(--raised-2); padding: 12px; }
+.order-review-head { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; color: var(--ink-1); font: 600 14px/1.2 var(--font-sans); letter-spacing: -0.01em; }
+.order-review-head .num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.order-review-at { color: var(--ink-3); font-weight: 400; }
+.order-side { padding: 3px 8px; border-radius: 4px; font: 600 11px/1.2 var(--font-sans); color: var(--ink-2); background: var(--raised-3); }
+.order-side.long { color: var(--profit); background: color-mix(in srgb, var(--profit) 12%, transparent); }
+.order-side.short { color: var(--loss); background: color-mix(in srgb, var(--loss) 12%, transparent); }
+.order-review-rows { margin: 0; padding: 4px 10px; border: 1px solid var(--line-1); border-radius: 6px; background: var(--base); }
+.order-review-rows > div { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 5px 0; }
+.order-review-rows dt { color: var(--ink-2); font: 400 12px/1.3 var(--font-sans); }
+.order-review-rows dd { margin: 0; color: var(--ink-1); font: 500 12px/1.3 var(--font-mono); font-variant-numeric: tabular-nums; text-align: right; }
+.order-review-fees { margin-top: 8px; border: none; background: transparent; padding: 0 10px; }
+.order-review-fees dd { color: var(--ink-2); }
+.order-review-dim { color: var(--ink-3); }
+.order-review .order-review-note { margin: 8px 2px 0; color: var(--ink-2); font-size: 12px; }
+.order-review .order-review-note.warn { color: var(--warn); }
+
+/* Order review popup: modal scrim, 14px radius, 6px rise (design system layout and animation rules). */
+.order-modal-scrim { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 16px; background: rgb(0 0 0 / 0.72); }
+.order-modal { width: min(400px, 100%); max-height: calc(100vh - 32px); overflow: auto; padding: 18px; border: 1px solid var(--line-2); border-radius: 14px; background: var(--raised-2); box-shadow: var(--shadow-modal); animation: order-modal-rise 200ms var(--ease-out); }
+@keyframes order-modal-rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.order-modal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+.order-modal-head h2 { margin: 0; color: var(--ink-1); font: 600 16px/1.2 var(--font-sans); letter-spacing: -0.02em; }
+.order-modal-close { display: grid; place-items: center; width: 28px; height: 28px; padding: 0; border: none; border-radius: 6px; background: transparent; color: var(--ink-2); cursor: pointer; }
+.order-modal-close:hover { background: var(--raised-3); color: var(--ink-1); }
+.order-modal-close:disabled { opacity: 0.4; cursor: not-allowed; }
+.order-modal .order-review { padding: 0; border: none; background: transparent; }
+.order-modal .order-review-head { font-size: 15px; margin-bottom: 12px; }
+.order-modal-sign { height: 40px; margin-top: 16px; }
+.order-modal-foot { margin: 8px 0 0; color: var(--ink-3); font-size: 12px; text-align: center; }
+@media (max-width: 720px) {
+  .order-modal-scrim { place-items: end stretch; padding: 0; }
+  .order-modal { width: 100%; max-height: 90vh; border-radius: 14px 14px 0 0; }
+}
+@media (prefers-reduced-motion: reduce) { .order-modal { animation: none; } }
+.order-modal-state { padding: 4px 0; }
+.order-modal-state p { margin: 10px 0 0; color: var(--ink-2); font-size: 13px; line-height: 1.45; }
+.order-modal-state[role='alert'] p { margin-top: 0; color: var(--warn); }
+.order-modal-state[role='alert'] button { margin-top: 10px; }
+.order-modal-skeleton { display: grid; gap: 10px; padding: 12px 10px; border: 1px solid var(--line-1); border-radius: 6px; background: var(--base); }
+.order-modal-skeleton span { display: block; height: 10px; border-radius: 4px; background: var(--raised-3); animation: order-skeleton 1.6s var(--ease-in-out, ease-in-out) infinite; }
+.order-modal-skeleton span:nth-child(odd) { width: 72%; }
+@keyframes order-skeleton { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .order-modal-skeleton span { animation: none; } }
+
+.trade-source, .ticket-panel .ticket-account-toggle { display: inline-flex; align-items: center; gap: 6px; }
+.trade-divider { display: none; }
+@media (min-width: 961px) and (min-height: 621px) {
+  .trade-divider { display: block; padding: 0; border: 0; background: var(--line-1); touch-action: none; }
+  .trade-divider:hover, .trade-divider:focus-visible, .trade-divider:active { background: var(--ink-3); }
+  .trade-divider-v { cursor: col-resize; }
+  .trade-divider-h { flex: 0 0 6px; cursor: row-resize; }
+  .sol-trade-root .sol-trade-activity { flex-basis: clamp(100px, var(--trade-activity, 160px), calc(100dvh - 400px)); }
+}
+
+.ticket-analysis-detail { border-top: 1px solid var(--line-1); }
+.ticket-analysis-detail summary {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  padding: 10px 14px;
+  cursor: pointer;
+  color: var(--ink-2);
+  font-size: 12px;
+}
+.ticket-analysis-detail summary::-webkit-details-marker { display: none; }
+.ticket-analysis-detail[open] summary svg { transform: rotate(90deg); }
+.ticket-analysis-detail p { margin: 0; padding: 0 14px 12px; font-size: 13px; line-height: 1.5; }
+
+[data-copilot-side="long"] .ticket-direction.buy,
+[data-copilot-side="short"] .ticket-direction.sell {
+  outline: 2px solid currentColor;
+  outline-offset: 1px;
+}
+[data-copilot-side="long"] .ticket-direction.buy strong::before,
+[data-copilot-side="short"] .ticket-direction.sell strong::before {
+  content: "✓";
+  margin-right: 5px;
+}

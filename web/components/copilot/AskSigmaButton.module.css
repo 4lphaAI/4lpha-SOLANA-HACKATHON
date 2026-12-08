@@ -1,0 +1,147 @@
+/* Floating Sigma launcher dock */
+.dock {
+  position: fixed;
+  right: 20px;
+  bottom: 28px;
+  z-index: 210;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  touch-action: none;
+}
+
+@media (max-width: 640px) {
+  .dock { right: 12px; bottom: 16px; }
+}
+
+/* When drag positions the dock on the left half, reverse so tooltip shows to the right */
+.dockLeft {
+  flex-direction: row-reverse;
+}
+
+/* Transparent icon-only launcher - no border, no background box */
+.launcher {
+  position: relative;
+  display: inline-flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  background: transparent;
+  border-radius: 0;
+  overflow: visible;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  filter: drop-shadow(0 0 calc(var(--prox, 0) * 22px) color-mix(in srgb, var(--brand) 70%, transparent));
+  transform: none;
+  transition:
+    filter 120ms ease,
+    transform 260ms cubic-bezier(0.34, 1.56, 0.64, 1);
+  animation: launcherIn 420ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.launcher:hover {
+  transform: translateY(-3px) scale(1.04);
+}
+
+.launcher:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
+.launcherOpen {
+  transform: scale(0.92);
+}
+
+.launcherDragging {
+  transform: scale(1.06) !important;
+  cursor: grabbing !important;
+  transition: filter 120ms ease !important;
+}
+
+.launcherBusy {
+  animation: launcherIn 420ms cubic-bezier(0.34, 1.56, 0.64, 1) both, busyGlow 1.6s ease-in-out infinite;
+}
+
+.badge {
+  position: absolute;
+  top: 4px;
+  right: 6px;
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--brand);
+  border: 2px solid var(--void);
+}
+
+/* Hover tooltip */
+.tip {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border: 1px solid var(--line-2);
+  border-radius: 10px;
+  background: var(--raised);
+  color: var(--ink-1);
+  font: 500 12px/1 var(--font-sans);
+  box-shadow: var(--shadow-pop);
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateX(8px) scale(0.96);
+  transform-origin: right center;
+  transition:
+    opacity 160ms ease,
+    transform 220ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* Flip tooltip slide direction when dock is on the left side of the screen */
+.tipLeft {
+  transform: translateX(-8px) scale(0.96);
+  transform-origin: left center;
+}
+
+.tipOn {
+  opacity: 1;
+  transform: none !important;
+}
+
+@keyframes launcherIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.6);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes busyGlow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 4px var(--brand));
+  }
+  50% {
+    filter: drop-shadow(0 0 18px var(--brand));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .launcher,
+  .launcherBusy,
+  .tip {
+    animation: none;
+    transition: none;
+  }
+}
+
+/* The tooltip floats beside the launcher instead of sitting in the dock's flow. In flow it made the
+   dock wider than the mascot, so a dragged dock (positioned by its left edge) put the mascot to the
+   right of the cursor by the tooltip's width. */
+.tip { position: absolute; top: 0; bottom: 0; margin: auto 0; height: fit-content; right: calc(100% + 10px); }
+.tipLeft { right: auto; left: calc(100% + 10px); }

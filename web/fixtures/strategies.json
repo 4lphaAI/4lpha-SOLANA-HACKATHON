@@ -1,0 +1,96 @@
+{ "data": [
+  {
+    "id": "neutral-carry",
+    "name": "Arbitrage",
+    "enabled": true,
+    "tagline": "Holds spot and an equal short on Phoenix, and collects funding while staying neutral.",
+    "markets": ["SOL", "BTC", "ETH", "HYPE"],
+    "defaultMarket": "SOL",
+    "minAmountMicro": "50000000",
+    "maxAmountMicro": "2000000000",
+    "presets": [
+      { "id": "standard",     "label": "Standard",     "params": { "bufferBps": 2000 }, "bufferCoversRise": "0.25" },
+      { "id": "conservative", "label": "Conservative", "params": { "bufferBps": 3000 }, "bufferCoversRise": "0.43" },
+      { "id": "efficient",    "label": "Efficient",    "params": { "bufferBps": 1200 }, "bufferCoversRise": "0.14" },
+      { "id": "conservative-hype", "label": "Conservative (HYPE)", "params": { "bufferBps": 3500 }, "bufferCoversRise": "0.54", "markets": ["HYPE"] },
+      { "id": "standard-hype",     "label": "Standard (HYPE)",     "params": { "bufferBps": 2500 }, "bufferCoversRise": "0.33", "markets": ["HYPE"] }
+    ],
+    "presetsByMarket": { "HYPE": ["conservative-hype", "standard-hype"] },
+    "defaultPresetByMarket": { "HYPE": "standard-hype" },
+    "defaultPreset": "standard",
+    "fees": { "venueTakerBps": 3.5, "venueMakerBps": 0.5, "builderBps": null },
+    "rules": [
+      "Enters when the 7-day average funding is above 5 % a year.",
+      "Exits when the 3-day average turns negative after the minimum hold, or at once below -30 % a year over 24 hours."
+    ],
+    "risks": [
+      "Funding can fall or turn negative: the position earns nothing and you exit at a small loss.",
+      "A fast price move before rebalance can erode the USDC buffer and trigger a Phoenix auto-sale."
+    ],
+    "permissions": [
+      { "kind": "allow", "text": "Trade one perpetual market you choose on Phoenix from your account." },
+      { "kind": "allow", "text": "Swap collateral inside your Phoenix account to stay delta-neutral." },
+      { "kind": "deny",  "text": "Withdraw funds from your Phoenix account. Only your wallet can." }
+    ]
+  },
+  {
+    "id": "grid",
+    "name": "Grid",
+    "enabled": true,
+    "tagline": "Places resting limit orders across a price range and refills them on each fill, earning the spread.",
+    "markets": ["SOL", "BTC", "ETH", "HYPE"],
+    "defaultMarket": "SOL",
+    "minAmountMicro": "50000000",
+    "maxAmountMicro": "2000000000",
+    "presets": [
+      { "id": "tight",    "label": "Tight range (8 % each side, 24 levels)",    "params": { "halfWidthBps": 800, "levelsPerSide": 12 } },
+      { "id": "standard", "label": "Standard range (15 % each side, 30 levels)", "params": { "halfWidthBps": 1500, "levelsPerSide": 15 } },
+      { "id": "wide",     "label": "Wide range (25 % each side, 40 levels)",     "params": { "halfWidthBps": 2500, "levelsPerSide": 20 } }
+    ],
+    "defaultPreset": "standard",
+    "fees": { "venueTakerBps": 3.5, "venueMakerBps": 0.5, "builderBps": null },
+    "rules": [
+      "Places limit orders above and below the entry price at equal intervals.",
+      "A mandatory stop-loss sits 2 steps outside the range on each side.",
+      "Refills the filled side after each fill until the stop is hit or the user stops the agent."
+    ],
+    "risks": [
+      "A strong trend can carry price through the full range and trigger the stop, losing the preset worst-case amount.",
+      "In a flat market the agent earns the spread; in a trending market it underperforms a carry position."
+    ],
+    "permissions": [
+      { "kind": "allow", "text": "Place, cancel and refill limit orders inside the range you set." },
+      { "kind": "deny",  "text": "Withdraw funds from your Phoenix account. Only your wallet can." }
+    ]
+  },
+  {
+    "id": "regime",
+    "name": "Smart Switch",
+    "enabled": true,
+    "tagline": "Runs Grid in ranging markets and Arbitrage in trending markets, switching automatically.",
+    "markets": ["SOL", "BTC", "ETH", "HYPE"],
+    "defaultMarket": "SOL",
+    "minAmountMicro": "50000000",
+    "maxAmountMicro": "2000000000",
+    "presets": [
+      { "id": "auto", "label": "Auto", "params": {} }
+    ],
+    "defaultPreset": "auto",
+    "fees": { "venueTakerBps": 3.5, "venueMakerBps": 0.5, "builderBps": null },
+    "rules": [
+      "ADX(14, 4h) below 20: runs Grid (ranging market).",
+      "ADX above 25 and 7-day funding above 5 % a year: runs Arbitrage.",
+      "Otherwise: holds flat, no open positions.",
+      "3-bar confirmation before switching to reduce whipsaw."
+    ],
+    "risks": [
+      "Switches cost fees and can lag a fast regime change.",
+      "In 2023 to 2026 backtests, Smart Switch stayed below Arbitrage alone: labelled honestly."
+    ],
+    "permissions": [
+      { "kind": "allow", "text": "Trade one perpetual market you choose on Phoenix from your account." },
+      { "kind": "allow", "text": "Swap collateral inside your Phoenix account when running Arbitrage." },
+      { "kind": "deny",  "text": "Withdraw funds from your Phoenix account. Only your wallet can." }
+    ]
+  }
+] }

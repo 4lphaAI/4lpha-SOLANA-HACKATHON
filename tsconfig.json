@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "es2023",
+    "lib": ["es2023"],
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "types": ["node"],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "useUnknownInCatchVariables": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src/**/*.ts", "test/**/*.ts", "scripts/funding-sponsor.ts", "scripts/paper-carry.ts", "scripts/probe-chain-trader.ts", "scripts/executor-smoke.ts", "scripts/carry-worker.ts", "scripts/grid-worker.ts", "scripts/dca-worker.ts", "scripts/regime-worker.ts", "scripts/grid-draft.ts", "scripts/agent-supervisor.ts", "scripts/lib/**/*.ts", "scripts/probe-regime-candles.ts"]
+}

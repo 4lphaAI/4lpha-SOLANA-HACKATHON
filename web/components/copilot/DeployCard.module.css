@@ -1,0 +1,90 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  background: var(--raised);
+  border: 1px solid var(--line-1);
+  border-radius: 10px;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.glyph {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--brand) 12%, transparent);
+  color: var(--brand);
+  flex-shrink: 0;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1 1 0%;
+  min-width: 0;
+}
+
+.name {
+  font: 600 13px/1.2 var(--font-sans);
+  color: var(--ink-1);
+}
+
+.market {
+  font: 400 11px/1.3 var(--font-mono);
+  color: var(--ink-3);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font: 400 11px/1 var(--font-sans);
+  padding: 4px 8px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.badgePending {
+  color: var(--ink-2);
+  background: var(--surface);
+}
+
+.badgeOk {
+  color: var(--profit);
+  background: color-mix(in srgb, var(--profit) 10%, transparent);
+}
+
+.badgeErr {
+  color: var(--loss);
+  background: color-mix(in srgb, var(--loss) 10%, transparent);
+}
+
+.note {
+  margin: 0;
+  font: 400 11px/1.5 var(--font-sans);
+  color: var(--ink-3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spin {
+    animation: none;
+  }
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

@@ -1,0 +1,17 @@
+
+# Preserve the working-file hashes recorded by the Solflare deposit audit.
+/packages/phoenix-manual/solflare-deposit.ts text eol=lf
+/packages/phoenix-manual/deposit-simulation.ts text eol=lf
+/src/http/manual-orders.ts text eol=lf
+/src/http/manual-funding.ts text eol=lf
+/src/venue/phoenix/manual.ts text eol=lf
+/src/chain/deploy/service.ts text eol=crlf
+/src/chain/deploy/rpc.ts text eol=crlf
+/src/store/owner-ops.ts text eol=crlf
+/src/store/owner-ops-postgres.ts text eol=crlf
+/src/store/types.ts text eol=crlf
+/src/main.ts text eol=crlf
+/test/fixtures/phoenix/solflare-first-deposit.json text eol=lf
+/web/lib/manual/client.ts text eol=lf
+/web/lib/manual/deposit-check.ts text eol=lf
+/web/app/api/manual/check/route.ts text eol=lf

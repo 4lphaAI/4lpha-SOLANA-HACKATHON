@@ -1,0 +1,12 @@
+.filter { position: relative; margin-left: auto; }
+.trigger, .list button { display: flex; align-items: center; gap: 7px; font: 500 13px/1 var(--font-sans); color: var(--ink-1); cursor: pointer; }
+.trigger { height: 34px; padding: 0 10px; border: 1px solid var(--line-2); border-radius: 7px; background: var(--raised-2); }
+.trigger svg { color: var(--ink-3); }
+.trigger:hover, .trigger[aria-expanded="true"] { border-color: var(--line-3); }
+.trigger:focus-visible, .list button:focus-visible { outline: 2px solid var(--brand); outline-offset: 1px; }
+.bridge { position: absolute; z-index: 20; top: 100%; right: 0; padding-top: 4px; }
+.list { min-width: 124px; padding: 4px; border: 1px solid var(--line-2); border-radius: 9px; background: var(--raised); box-shadow: var(--shadow-modal); }
+.list button { width: 100%; height: 30px; padding: 0 7px; border: 0; border-radius: 5px; background: transparent; }
+.list button:hover, .list button:focus-visible { background: var(--raised-2); }
+.list button[aria-selected="true"] { background: var(--brand-tint); }
+.list button span { margin-left: auto; color: var(--brand); }

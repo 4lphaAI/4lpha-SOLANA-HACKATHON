@@ -1,0 +1,31 @@
+.pager {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+  align-items: center;
+  gap: 4px;
+  margin: 24px auto;
+  color: var(--ink-2);
+  font: 500 13px/1 var(--font-sans);
+}
+.pager .control, .pager .number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 34px;
+  box-sizing: border-box;
+  border-radius: 6px;
+  color: inherit;
+  text-decoration: none;
+}
+.control { gap: 5px; padding-inline: 9px; }
+.numbers { display: flex; gap: 2px; }
+.number { width: 34px; font-variant-numeric: tabular-nums; }
+.pager .number[aria-current="page"] { background: var(--brand-tint); color: var(--brand); box-shadow: inset 0 0 0 1px var(--brand-line); }
+.pager a:not([aria-current]):hover { color: var(--ink-1); text-decoration: underline; }
+.pager a:focus-visible { outline: 2px solid var(--brand); outline-offset: 1px; }
+.pager [aria-disabled="true"] { color: var(--ink-4); }
+@media (pointer: coarse) {
+  .pager .control, .pager .number { min-height: 42px; }
+  .number { width: 40px; }
+}
